@@ -1,0 +1,116 @@
+{
+  "description": "Raw schema-1 identities captured from the shipped v1.0.3 release before behavioral identity migration.",
+  "releaseSHA256": "f6322b18f28546399a88ffa58390fb56420f53ac50bc2e3a9985224847794fe8",
+  "schemaVersion": 1,
+  "replayVersion": 22,
+  "profiles": {
+    "PC": {
+      "id": "le9000sx-pc-ce1-2006",
+      "revision": "40341-P902K",
+      "fingerprint": "fnv1a32:32667554"
+    },
+    "PLB-2R": {
+      "id": "le9000sx-plb2r-ce1-2006",
+      "revision": "40341-P902K",
+      "fingerprint": "fnv1a32:6b2bf110"
+    }
+  },
+  "cases": {
+    "first-night": {
+      "id": "first-night",
+      "fingerprint": "fnv1a32:9e5b59a5"
+    },
+    "asymmetric-pd": {
+      "id": "asymmetric-pd",
+      "fingerprint": "fnv1a32:084f6c08"
+    },
+    "progressive-nylor": {
+      "id": "progressive-nylor",
+      "fingerprint": "fnv1a32:fc4897dd"
+    },
+    "rimless-trivex": {
+      "id": "rimless-trivex",
+      "fingerprint": "fnv1a32:92b35427"
+    },
+    "bifocal-glass": {
+      "id": "bifocal-glass",
+      "fingerprint": "fnv1a32:d31f9df1"
+    },
+    "acrylic-outline": {
+      "id": "acrylic-outline",
+      "fingerprint": "fnv1a32:fa4351bf"
+    },
+    "blank-too-small": {
+      "id": "blank-too-small",
+      "fingerprint": "fnv1a32:8807f690"
+    },
+    "wrong-pd-trial": {
+      "id": "wrong-pd-trial",
+      "fingerprint": "fnv1a32:e4c7e35e"
+    },
+    "passive-blocking": {
+      "id": "passive-blocking",
+      "fingerprint": "fnv1a32:cdcac6f4"
+    },
+    "bf-wrong-block": {
+      "id": "bf-wrong-block",
+      "fingerprint": "fnv1a32:fc5a56d8"
+    },
+    "progressive-asym": {
+      "id": "progressive-asym",
+      "fingerprint": "fnv1a32:b372ee16"
+    },
+    "guided-bevel": {
+      "id": "guided-bevel",
+      "fingerprint": "fnv1a32:67cb3d7e"
+    },
+    "guided-groove": {
+      "id": "guided-groove",
+      "fingerprint": "fnv1a32:08acf8e3"
+    },
+    "executive-bevel": {
+      "id": "executive-bevel",
+      "fingerprint": "fnv1a32:7fe12ef4"
+    },
+    "executive-groove": {
+      "id": "executive-groove",
+      "fingerprint": "fnv1a32:a4719ee7"
+    },
+    "glass-safety-bevel": {
+      "id": "glass-safety-bevel",
+      "fingerprint": "fnv1a32:ae53b8c6"
+    },
+    "groove-too-thin": {
+      "id": "groove-too-thin",
+      "fingerprint": "fnv1a32:ab4454bf"
+    },
+    "glass-groove-limit": {
+      "id": "glass-groove-limit",
+      "fingerprint": "fnv1a32:9e3aa5cf"
+    },
+    "frame-change-fit": {
+      "id": "frame-change-fit",
+      "fingerprint": "fnv1a32:b7a98412"
+    },
+    "frame-change-too-small": {
+      "id": "frame-change-too-small",
+      "fingerprint": "fnv1a32:29eb90bf"
+    },
+    "halfeye-centered": {
+      "id": "halfeye-centered",
+      "fingerprint": "fnv1a32:bc99a384"
+    },
+    "halfeye-offset": {
+      "id": "halfeye-offset",
+      "fingerprint": "fnv1a32:1286c5b6"
+    },
+    "bf-device-offset": {
+      "id": "bf-device-offset",
+      "fingerprint": "fnv1a32:bc085a44"
+    },
+    "synthetic-frame-curve": {
+      "id": "synthetic-frame-curve",
+      "fingerprint": "fnv1a32:794708fd"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "asset": {
+    "file": "src/media/night-road-v1/master.png",
+    "prompt": "src/media/night-road-v1/prompt.txt",
+    "sha256": "ea9496ec4340ed1929c052573c4d46a63e17f0726b0487b1db019aa58b1965ec"
+  },
+  "nativeWidth": 1585,
+  "nativeHeight": 992,
+  "width": 1440,
+  "height": 900,
+  "targets": [
+    {"id":"oncoming","uv":[0.568,0.515],"distanceM":25},
+    {"id":"tail-car","uv":[0.46,0.493],"distanceM":40},
+    {"id":"near-lamp","uv":[0.769,0.093],"distanceM":12},
+    {"id":"middle-lamp","uv":[0.68,0.238],"distanceM":28},
+    {"id":"road-sign","uv":[0.729,0.419],"distanceM":18},
+    {"id":"far-street","uv":[0.496,0.469],"distanceM":80}
+  ],
+  "lights": [
+    {"uv":[0.55,0.515],"radius":[5.0,1.7],"distanceM":25,"target":"oncoming","rgb":[22,20,16]},
+    {"uv":[0.593,0.515],"radius":[4.5,1.7],"distanceM":25,"target":"oncoming","rgb":[22,20,16]},
+    {"uv":[0.446,0.493],"radius":[3.6,1.8],"distanceM":40,"target":"tail-car","rgb":[12,0.22,0.06]},
+    {"uv":[0.471,0.493],"radius":[3.3,1.8],"distanceM":40,"target":"tail-car","rgb":[12,0.22,0.06]},
+    {"uv":[0.769,0.093],"radius":[15,3.8],"distanceM":12,"target":"near-lamp","rgb":[16,11,5]},
+    {"uv":[0.68,0.238],"radius":[10,2.8],"distanceM":28,"target":"middle-lamp","rgb":[16,11,5]},
+    {"uv":[0.642,0.307],"radius":[7,1.8],"distanceM":45,"rgb":[16,11,5]}
+  ],
+  "provenance": "Project-generated sharp scenery with separately authored visible-surface depth and relative linear emission. Distances are teaching assignments, not measurements recovered from the picture. No radiometric or driving-safety calibration.",
+  "limitations": ["Single-view 2.5-D geometry cannot reveal hidden surfaces.","The axial geometric PSF excludes diffraction, scatter, tear film, dark adaptation and neural vision.","Relative light output and a fixed display tone curve illustrate shape changes, not real-world glare severity."]
+}

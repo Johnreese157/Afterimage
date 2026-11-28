@@ -1,0 +1,1039 @@
+{
+  "contentVersion": "2.0.2-zh-20261110",
+  "sourceSha256": "b05be519b722b12652d089f50b92792af43e5206516134c93cebb6b7a781c115",
+  "topics": {
+    "ENTRY_FIRST": {
+      "title": "First visit · The unturned page",
+      "group": "Previous visits"
+    },
+    "ENTRY_RETURN": {
+      "title": "Second visit · The shop on paper",
+      "group": "Previous visits"
+    },
+    "RETURN_ARCHIVE_READY": {
+      "title": "Third visit · The answer that never comes",
+      "group": "Previous visits"
+    },
+    "ENTRY_AFTER": {
+      "title": "Fourth visit · A place at the table",
+      "group": "Previous visits"
+    },
+    "TOPIC_HUB": {
+      "title": "Something else to talk about",
+      "group": "Other passages"
+    },
+    "L_OPEN": {
+      "title": "Her own interests",
+      "group": "Other passages"
+    },
+    "REST_AFTER": {
+      "title": "Quiet after the filing",
+      "group": "Other passages"
+    },
+    "EXIT": {
+      "title": "Leaving the greenhouse",
+      "group": "Other passages"
+    }
+  },
+  "nodes": {
+    "ENTRY_FIRST": {
+      "title": "A first meeting",
+      "lines": [
+        "At the soft creak of the door, someone looks up from behind the plant stands. Sunlight passes through the glass and the thin leaves by the window, scattering pale green shadows across the red-brick path, still marked with water. On either side, freshly watered pots nestle among the foliage, and the scent of damp earth quietly fills the air.",
+        "She is holding a length of fine twine tied around a flowering stem, working loose a knot that has grown too tight. Her short, platinum-blonde hair stirs against her cheek as she turns; a slender braid runs from her forehead along her temple and disappears behind her ear. When she sees you in the doorway, her fingers pause on the knot.",
+        "‘Oh… do come in. Just give me a moment—this knot’s a little too tight. Let me loosen it first.’",
+        "Freed from the knot, the stem springs gently back into her palm. She settles it against its support, coils the remaining twine and puts it in a little box beside the table before turning to you. Water from the leaves has soaked into the cuff of her pale sleeve. She glances down at it, then lets her hand fall to her side.",
+        "‘I’m Iris Linden. I look after the plants here, and sort through some of the papers left over from earlier projects.’",
+        "There are two wooden chairs beside the round table. A half-read book lies on one; the other stands in the shadow of a plant stand, with only half its back showing. Her gaze rests briefly on the empty chair, then passes over your shoulder to the door, which is still ajar.",
+        "‘Have you come to look at the papers about the simulator? It’s quite all right if you’d simply like somewhere quiet to sit, though.’"
+      ],
+      "choices": {
+        "A": "‘I’ve come from the simulator. I’d like to see the project papers.’",
+        "B": "‘I was just looking for somewhere quiet to sit, if you don’t mind.’"
+      }
+    },
+    "FIRST_MACHINE": {
+      "title": "A visitor from the simulator",
+      "lines": [
+        "Iris nods and draws the chair out from beneath the plant stand, then retrieves the book from the other chair. She takes a folder from the stack of papers and slides it towards you. The corners of several paper slips peek out from inside.",
+        "‘The records are all in here. Please, sit down. I’ll clear a little space, and we can look through them together.’"
+      ]
+    },
+    "FIRST_REST": {
+      "title": "A chair to spare",
+      "lines": [
+        "Iris nods and makes room for the chair beside the table. Once you are seated, she gathers the loose sheets and sets them beside her without offering you the papers again. The greenhouse falls quiet, save for the occasional drop of water falling from a leaf into a tray.",
+        "‘Of course. You needn’t talk to keep me company.’ She sits down too, and spends a little while watching the leaf shadows on the glass. ‘Just let me know when you feel like it.’"
+      ],
+      "choices": {
+        "A": "‘That was a welcome rest. I am curious now, though—what were you sorting out?’",
+        "B": "‘Thank you. I feel much better for sitting down a while. I’ll be off now.’"
+      }
+    },
+    "I_ORDER": {
+      "title": "How she keeps things in order",
+      "lines": [
+        "As you reach for the papers, a draught slips through the half-open door and lifts two slips lying beside the folder. Instinctively, you catch them and gather them together. Iris reaches to take them, but her fingers stop short.",
+        "‘Thank you. Only… those two mustn’t go together. I’ve checked the one with a mark on the back, but not the other.’",
+        "She takes the slips from you and turns them over. One bears a tiny pencil mark; the other is blank. From the front, there is almost nothing to tell them apart.",
+        "‘Keeping them separate is how I remember where I’ve got to. If they get mixed up, I have to find my place all over again.’",
+        "She separates the slips, tucking one into the papers she has already checked and leaving the other beside the waiting pile. The breeze dies away. The sheets settle flat, and the only sound is the crisp snap of a paper clip closing.",
+        "‘There. They can stay here for now. There’s no hurry.’"
+      ]
+    },
+    "I_OPEN": {
+      "title": "Her days in the greenhouse",
+      "lines": [
+        "With the slips back in place, Iris brings the novel in front of her. As you settle at the table, she keeps her thumb between its pages, as though ready to return at any moment to the passage she left unfinished.",
+        "‘There aren’t usually so many papers here. I spend most mornings looking after the plants. It’s only when the afternoon light reaches the table that I bring these out and try to make sense of the faded handwriting.’",
+        "She makes to close the novel, but her eyes stray along the line beneath her thumb.",
+        "‘I’ve spent rather longer reading today. I meant to finish just one chapter, but this girl has received an invitation, and she won’t answer it or put it away. She’s tucked it into a recipe book instead. Every time she cooks, out it comes again.’",
+        "She cannot help a small laugh.",
+        "‘I could almost tell you what she’s been making for dinner by now, and I still don’t know whether she’ll reply.’",
+        "Noticing your eyes on the page, she closes the book. Yet as soon as her finger leaves it, she lifts the cover again to check where she was.",
+        "‘I do remember the page. I just… wanted to check.’",
+        "A smile touches her lips as she speaks, and she finally lays the novel beside her. The papers next to it are neatly stacked, except for one sheet lying crossways on top, neither filed away nor marked with a slip. It shows a row of flowerpots rather than a machine."
+      ]
+    },
+    "I_KEEP": {
+      "title": "A page still waiting to be filed",
+      "lines": [
+        "Your gaze settles on the sheet lying crossways. Noticing, Iris turns it towards you. There are no machine drawings on it, only a rough sketch of a row of flowerpots. Dates and annotations fill the gaps in inks of different shades, plainly written on different days.",
+        "‘These are old notes about the plant stands. Whenever someone moved a pot, or a new leaf appeared, they jotted it down here. But it’s all so scattered that I haven’t finished sorting it out. That’s why I keep this one separate.’",
+        "She draws out another sheet and lays it alongside the first. Both record the same move, but the dates differ. One does not even name a position: it simply says, ‘As before.’",
+        "‘But “before” doesn’t match anything on either side of it. The arrangements in the neighbouring entries are all different. I don’t know which one they meant.’",
+        "A small flower is drawn in the margin, with ‘At last, it’s flowered’ squeezed in beside it. The last stroke runs beyond the ruled line, as though the writer had forgotten to stop. Your eyes linger there, and Iris’s fingertip comes to rest beside the words.",
+        "‘No guessing needed for that one. Whoever wrote it had probably been waiting a long time.’",
+        "She turns the sheet over. The only thing on the otherwise blank back is a pencil mark that has been crossed out. After looking at it, she turns the page face up again.",
+        "‘I’ve checked the back already.’",
+        "She stacks the two sheets again but leaves them out of the folder, crossways on top as before. Her hand moves towards the novel, then turns back halfway to nudge a protruding corner into line."
+      ]
+    },
+    "FIRST_RECORD": {
+      "title": "Another set of records",
+      "lines": [
+        "With the plant-stand notes back in their old place, a diagram of the machine’s interface beside them catches your eye. You point to it and ask whether the simulator, too, began with an old set of notes.",
+        "‘At first, there really was just a machine manual. Then there were more and more things he wanted to make, and the records grew a page at a time. Eventually even this greenhouse became part of the project.’",
+        "Leaving the plant-stand notes where they are, she moves the folder of machine papers to the edge of the table. She lays out the earliest pages in order, with their text and diagrams facing the space between you.",
+        "‘But it didn’t begin as a game. To get back to the very beginning, we have to go back to when the developer was working in an optician’s shop.’"
+      ]
+    },
+    "T1_OPEN": {
+      "title": "It began with a wrong setting",
+      "lines": [
+        "A diagram of the machine’s interface is clipped to the earliest page. Iris turns it towards you. Boxes full of numbers occupy most of the drawing, making the buttons alongside them look small.",
+        "‘He was a sales assistant in an optician’s shop then, just beginning to learn how to edge lenses. He could follow the steps he’d been taught, one after another. But why a particular number belonged in a box, or what needed changing for a different lens—he didn’t really understand that.’",
+        "‘Then, at work, he did get a setting wrong. Looking back over what he’d done, he realised he remembered where every button was, but couldn’t explain where any of those numbers came from.’",
+        "She opens an explanatory sheet beside the diagram. The cost of a lens and the edging charge are listed separately, with a fine line between the two figures.",
+        "‘The notes put the cost of a lens at about 325 yuan. Having an employee edge it in-house saved an edging charge of 25 to 30 yuan.’",
+        "Her fingertip moves from the smaller figures back to the first.",
+        "‘A few tens of yuan saved, but one mistake could cost an entire lens. For both the employer and the employee, the risk was wildly out of proportion to the saving.’",
+        "She withdraws her hand, still looking at the boxes on the diagram. A little while passes before she speaks again.",
+        "‘Whenever I read this, I wonder whether anyone stopped him before the next lens went into the machine and asked: what makes you sure that setting is right? And there’s an even more important question—did they really need to be doing this themselves at all?’"
+      ],
+      "choices": {
+        "A": "‘If no one’s even explained where the numbers come from, a beginner shouldn’t be left to operate it alone.’",
+        "B": "‘But if you aren’t sure, you should ask first. The person operating it has a responsibility too.’"
+      }
+    },
+    "T1_A": {
+      "title": "Training needs more than a warning",
+      "lines": [
+        "‘Yes. Before letting him take over the machine, someone should at least have asked him to explain the steps and his reasons for them. Wherever he couldn’t explain, that was where they needed to stop. “Be more careful next time” doesn’t tell him why he entered the wrong number.’",
+        "She is more direct now. Her fingertip travels slowly backwards through the sequence on the diagram, coming to rest at the first box, as though looking for the point where that mistake might have been prevented.",
+        "‘What I’d like to know is whether anyone went through it again with him, from the beginning. Sooner or later, another lens would have to go into the machine. If all he remembered was that he’d made a mistake, without knowing how to judge what was right, “be careful” had taught him nothing.’"
+      ]
+    },
+    "T1_B": {
+      "title": "Knowing what you do not know",
+      "lines": [
+        "‘Yes, he should ask when he isn’t sure. But sometimes he doesn’t even know there’s anything to be unsure of. It worked when he followed the steps last time, so he assumes he can do the same again. Only when the result is wrong does he discover a question he’d never thought to ask.’",
+        "Her gaze moves slowly through the sequence on the diagram. At the end, she returns to one of the boxes. Nestled among familiar actions, that step looks no different from the others.",
+        "‘If I were teaching him, I wouldn’t just ask whether he remembered which button came next. I’d ask him to tell me why as he worked. Wherever he couldn’t, we’d stop. At least then we might catch the questions hidden by all those well-practised movements.’"
+      ]
+    },
+    "T1_C": {
+      "title": "Somewhere to make mistakes",
+      "lines": [
+        "The next sheet in the folder is remarkably brief. At the top, it says only ‘Manual’. Iris lays it beside the machine diagram. Compared with the increasingly thick development records that follow, it looks almost pitifully bare.",
+        "‘Later, he wanted somewhere he could practise as often as he needed. Enter a wrong value, and go back. Find something he didn’t understand, and stop to look at it again. Before putting a real lens into the machine, at least he could make a few mistakes that wouldn’t cost anything.’",
+        "Her eyes move from the diagram to the sparse notes.",
+        "‘The shop hadn’t asked him to do any of this. It was entirely an impulse of his own. The machine stayed at work when he went home, of course, but the questions came with him. So he began with the manual he could find.’",
+        "Iris smooths a crease along the bottom of the sheet with her fingertip. ‘Manual’ remains alone at the top.",
+        "‘He hadn’t thought of a cyberpunk city then, or a shop, or this greenhouse. There was just a manual in front of him, and a handful of numbers he couldn’t make sense of.’"
+      ]
+    },
+    "T2_OPEN": {
+      "title": "Understanding a page, operating a machine",
+      "lines": [
+        "In the open manual, the diagrams and explanations sit at opposite ends of the page. Iris moves it into the light and points out one of the number fields. Its explanation is buried in another column, forcing the eye back and forth between the button and the paragraph.",
+        "‘He compared the manual with the steps the experienced staff had taught him, and found that what he remembered best was simply “what to press next”. Why he should choose that option, or which setting mattered when the lens changed—he often had to turn through the pages again to piece together an explanation.’",
+        "‘So, with AI’s help, he first made the manual into an HTML guide he could read on his phone. It was easier to look things up, but the words were still in one place and the actual operation in another. What would happen to the lens when he changed a value? He still had to imagine it from a page of instructions.’",
+        "Iris places a fingertip on a button printed on the page and presses it gently. The paper does not respond.",
+        "‘But if the buttons were already there on the page, why couldn’t he press them? And when he did, why couldn’t the diagram beside them change?’",
+        "She draws her hand back. The printed button remains just as it was.",
+        "‘Once he’d thought of that, a convenient reference guide was no longer enough. He was beginning to want a page where he could try things for himself.’"
+      ]
+    },
+    "T2_C": {
+      "title": "A reason for every change",
+      "lines": [
+        "‘I think I’d have wanted to try it a few more times too. Turn the value up a little, see what changes in the drawing, then turn it back. Certainly easier to follow than flicking between the explanation and the diagram.’",
+        "Her fingertip leaves the printed button, follows a short stretch of the outline and stops where the result is shown.",
+        "‘But movement on a screen doesn’t make it right. Why that part changes when you press a button, and by how much—it all needs to come from the machine’s rules and the calculations. Otherwise, the smoother it looks, the easier it is to believe the mistakes.’",
+        "She looks at the space between the button and its result and lets out a quiet breath.",
+        "‘By then, he needed more than a manual with buttons added. He needed a program that could remember what he’d done and calculate a result from the inputs. And he had almost no experience of programming.’",
+        "You ask how he managed to make the first thing that actually responded. Iris turns to several development entries dated close together and lays them out in order."
+      ]
+    },
+    "T3_OPEN": {
+      "title": "The first response",
+      "lines": [
+        "The earliest development notes lie side by side. A button appearing, a click working, and the problems that followed occupy only a few lines. Iris pauses at ‘Click works’, and a smile slowly forms.",
+        "‘The first pleasure was very simple. He said there should be a button here, and a button appeared. Then he pressed it, and it actually responded.’",
+        "She reads the short entry again.",
+        "‘Something you’ve been imagining for days, and at last you can try it. Even that much is enough to make you happy.’",
+        "As she speaks, she fetches a botanical reference book from beside the table and opens it where several slips mark the pages. Similar leaf shapes are scattered across them; without the slips, it would be hard to find the ones she was comparing.",
+        "‘These, for instance. I’m always wanting to look at them together. By the time I reach the later one, I’ve forgotten exactly what the edge of the first leaf looked like.’",
+        "She marks out two columns on a clear patch of table.",
+        "‘If there were a button on a page that laid them out side by side, and tucked away the pictures I didn’t need…’",
+        "Only then does she notice that both her hands are arranging imaginary pictures on the bare table. The book is still open at the first page, its paper markers jutting out at uneven intervals.",
+        "‘…I’ve only just reached the first button, and I’ve already given it several more jobs.’"
+      ],
+      "choices": {
+        "A": "‘Turning an idea into something you can actually use is worth being pleased about in itself.’",
+        "B": "‘But the more convincing it looks, the easier it is to trust the mistakes hidden inside it, isn’t it?’"
+      }
+    },
+    "T3_A": {
+      "title": "Once an idea takes shape",
+      "lines": [
+        "‘Exactly. Even if it’s only one button at first, once the page responds, something you could only picture in your head has a shape you can keep working on.’",
+        "She looks down at the book still open on the table and tries to hold two different pages flat, one with each hand. The spine arches between them; however she adjusts her grip, one page keeps lifting beneath her fingers.",
+        "‘Though I expect you soon want more once you can see it. The pictures can sit side by side, but it would help if you could make them the same size. Enlarge just the tip of a leaf, hide the notes underneath so they don’t get in the way…’",
+        "As she speaks, she taps successive points along the margin, as though the imaginary buttons were already lined up there. At the fourth, she stops.",
+        "‘…You see? I haven’t even made the first one, and I’m already finding it inadequate.’"
+      ]
+    },
+    "T3_B": {
+      "title": "Smooth is not the same as checked",
+      "lines": [
+        "The hand sketching arrangements on the bare table slowly comes to rest. Iris closes the book, sets it aside and looks again at the machine diagram. Her earlier excitement over that first button begins to subside.",
+        "‘Yes. That would worry me too. Often, it isn’t a page that says “Correct” that convinces us. It’s a page that responds exactly as we expect. Press a button, and the numbers change at once; the drawing moves smoothly with them. The smoother it all feels, the less likely anyone is to stop and ask whether the calculation is right.’",
+        "She moves the diagram alongside the manual, placing their number fields side by side in the light. The lines on the paper look much alike; nothing shows which has actually been checked.",
+        "‘So a working button wasn’t the end of it. He had to take the same settings back to the manual and check them one by one. Where he could compare them with the real operation, he needed to do that too.’",
+        "‘Otherwise, what began as somewhere to make mistakes might only end up making those mistakes look more like answers.’"
+      ]
+    },
+    "T3_C": {
+      "title": "After the first button",
+      "lines": [
+        "Iris leaves the book beside the machine records instead of putting it away. A few slips show along its edges; the margins of the development notes are crowded with later additions too.",
+        "‘With the book, I’ve already thought of putting pictures side by side, enlarging them and hiding the notes. A little further, and I’d probably want to compare leaves from different seasons, date each observation—and still be able to find it all next time.’",
+        "Her fingertip rests on an unwritten slip. After a moment, she looks up at you.",
+        "‘All I meant to do was stop using so many bookmarks. Now I haven’t finished sorting out the book, and I’m making a list for a page that doesn’t exist.’",
+        "She closes the book and opens the later development records. The marginal notes grow denser: buttons need resetting, results need checking, and when a value changes, the user must be able to see why. A few pages further on, sketches of a counter and a shopfront peek out at the corners.",
+        "‘It was much the same for him. Once the first button worked, he had to ask whether it was reliable, whether people could understand it, and whether they could start again. As those questions came up, one by one, what he wanted to make grew beyond a machine standing on its own.’",
+        "‘If the machine was for working with, it needed somewhere around it for that work to happen. So an optician’s shop began appearing in the notes.’",
+        "By the time she finishes, the patch of sunlight cast through the window has moved halfway across a page. The novel is still where she left it. A slip sticking out between its pages flutters in the breeze."
+      ]
+    },
+    "I_CLOSE": {
+      "title": "Small things by the table",
+      "lines": [
+        "‘Let’s leave it there for today. I said you could come in for a rest, and I’ve kept you looking through papers with me all this time.’",
+        "She puts the machine diagram back in its folder and straightens the remaining sheets along the edge of the table. The plant-stand record with the uncertain date stays separate on top; she does not force it into either pile. After closing the folder, her hand lingers beside the novel. By the window, the breeze turns a new leaf towards the sun. Its pale green veins still curve softly through the tender surface.",
+        "‘No more project talk for now. The invitation in my book is still waiting for an answer. But the plant by the window has just opened a new leaf today.’",
+        "‘Which would you like to start with?’"
+      ],
+      "choices": {
+        "A": "‘What happened with the invitation? Has she still not replied?’",
+        "B": "‘Let’s look at the new leaf. Did you notice something about it?’"
+      }
+    },
+    "L_BOOK": {
+      "title": "The reply she has yet to write",
+      "lines": [
+        "Iris finds the marked page but does not speak straight away. She rereads the next few lines, as though checking that the story has not quietly made up anyone’s mind while the book was closed.",
+        "‘She still hasn’t replied. She’s read the invitation so often she could almost recite it. But whenever she lays out her writing paper, she gets no further than the salutation.’",
+        "‘She’s afraid she’ll regret saying no. But if she says yes, the other person will know she’s been waiting for this invitation all along.’",
+        "As she speaks, Iris’s fingers stray to her cuff. She undoes a button and fastens it again; a moment later, her fingers return to the same spot. She looks down and stops.",
+        "‘The girl in the book does that too. Whenever she can’t make up her mind, she fiddles with the buttons on her cuffs.’",
+        "‘…I really have been fretting over her for too long.’",
+        "She does not quite close the book. Instead, she straightens the marker and leaves the page open between you.",
+        "‘I suppose she thinks that as long as she doesn’t write, things can stay as they are. But the day of the party won’t wait for her.’",
+        "‘I haven’t read any further. And it isn’t only whether she goes that I want to know. When she finally writes that reply, will she admit she’s wanted to go all along?’"
+      ]
+    },
+    "L_GARDEN": {
+      "title": "A leaf not yet unfurled",
+      "lines": [
+        "Leaving the novel on the table, Iris leads you along the narrow path between the pots to the window. She lifts a broad leaf, revealing the pale green beneath: a new leaf, its edges still furled, nestled between the older leaf and the stem.",
+        "‘For the first three days, it hardly seemed to change. I thought I must have been mistaken. Then I realised the new leaf was tucked away inside. All I could see was a little colour behind the older one.’",
+        "One side of the new leaf curls inwards, its tip turned towards the window. Iris does not try to straighten it. She simply supports the older leaf so that you can see where it is growing.",
+        "‘I wanted this side facing the path. It would have looked tidier. But however I arranged it, it slowly turned back towards the window.’",
+        "‘I’ll leave it alone for now. Once it has fully opened, I can see where it needs to be.’",
+        "She crouches and presses a fingertip into the soil just inside the rim of the pot. A strand of short hair slips beside her cheek, and she tucks it behind her ear with her free hand.",
+        "‘It’s still damp lower down. No more water today.’",
+        "She rises and takes half a step aside, leaving you directly in front of the leaf. Sunlight filters through the delicate new growth, bringing out each fine vein.",
+        "‘It looks even paler from here.’",
+        "You watch a little longer before she gently lets the older leaf fall back into place. The new growth disappears into its shade, leaving only a thin line of green in the window light."
+      ]
+    },
+    "L_PAUSE": {
+      "title": "A little longer?",
+      "lines": [
+        "After a while, Iris turns her chair back towards the table. Reaching for the box of paper slips, her fingers touch the drawer beneath it. As though suddenly remembering something, she draws it open a little.",
+        "‘There are some old observation notes of mine in here. I kept them quite faithfully at first, then missed a few days. Looking back now, even I’m not sure what happened in between.’",
+        "Her hand stays on the edge of the drawer. She does not take anything out yet.",
+        "‘I can bring them out if you’d like to stay a little longer. Or we can leave them for next time, if you’re tired.’"
+      ],
+      "choices": {
+        "A": "‘Since you’ve remembered them, let’s have a look together.’",
+        "B": "‘Keep them for me. Next time, we can take our time and start with the first one.’",
+        "C": "‘Let’s leave the papers for now. Come and sit down too—we can both have a rest.’",
+        "D": "‘Let’s leave it there for today. I ought to be going.’"
+      }
+    },
+    "L_CHANGE": {
+      "title": "A dated blank",
+      "lines": [
+        "Iris takes a paper bag from the drawer and tips out scraps of various sizes. The dates are the clearest things on them; most of the rest is hurried shorthand. Some drawings stop halfway through for no apparent reason. She arranges the scraps by date and spends a moment deciphering them herself.",
+        "‘This is the leaf tip just beginning to show. Though I didn’t mark which way up it goes… I was holding it upside down.’",
+        "She turns the scrap around. The disconnected curves finally resolve into an outline. On the two scraps beside it, the same sentence appears: much the same as yesterday.",
+        "‘I was looking every day, so I thought it wasn’t changing. It’s only when I put drawings from a few days apart together that I can see how much it had opened.’",
+        "The last scrap bears only a date, with a wide blank beneath. Iris smiles at it, but does not pass it to you as she did the others.",
+        "‘I came back too late that day. All I could see in the glass was my own reflection, not the leaves. I wrote the date down first, thinking I’d fill it in the next day.’",
+        "Her fingertip rests on the blank space for a moment. In the end, she does not pick up the pencil.",
+        "‘Then I forgot. And I can’t fill it in now. What I remember is how it looked later, not what I actually saw that evening.’",
+        "She gathers the scraps in date order again. She neither removes the blank entry nor hides it at the back, but leaves it in its proper place. Folding the bag closed, she returns it to the back of the drawer."
+      ]
+    },
+    "L_DEFER": {
+      "title": "A marker for next time",
+      "lines": [
+        "Iris draws the paper bag halfway out of the drawer, then stops. From the little box beside the table, she chooses a pale green slip and writes ‘Next time’ on it. She clips it to the mouth of the bag and puts the bag back at the very front of the drawer.",
+        "‘All right. Next time, then. I won’t open it or put it away at the back. When you come again, we’ll start with the earliest date.’",
+        "Before the drawer closes, a narrow corner of the slip still shows beside the bag. The ink is not yet dry, and ‘Next time’ looks darker than the dates around it."
+      ]
+    },
+    "REST": {
+      "title": "Staying a while",
+      "lines": [
+        "Once the papers are back in their places, Iris moves the box of slips to the side nearest the wall, clearing the middle of the round table. She does not look for anything else to show you, but turns her chair a little towards the window and sits across from you.",
+        "A few wet patches on the red-brick path have yet to dry, darker than the bricks around them. Now and then, a drop falls from a leaf into a saucer with the faintest sound. Afterwards, only the breeze slipping through a gap in the window can be heard.",
+        "Iris rubs her shoulder and picks up the half-read novel. She opens it at the marker, but rests it on her lap rather than filling the newly cleared table again.",
+        "‘I’ll read a little more, then. You needn’t keep me talking. Just call me if something comes to mind.’"
+      ]
+    },
+    "REST_STAY": {
+      "title": "Quiet company",
+      "lines": [
+        "Iris reads slowly. Long stretches of silence often pass between the turning of one page and the next. When she finds a folded corner, she smooths it out with her fingertip; at a passage she marked earlier, she pauses to read it again.",
+        "A breeze comes through the half-open door and travels along the brick path. You shift in your seat, and the wooden chair scrapes softly against the bricks. Iris looks up at the sound. Her eyes rest on you for a moment; seeing that you are not getting up, she lowers her head and reads on.",
+        "A little later, she turns a page and her fingertip stops at a line. At first, the smile at her lips is scarcely there. Then it slowly becomes clear.",
+        "‘…She’s taken the letter out again.’",
+        "She is still looking at the page, her voice so soft she might be speaking to herself.",
+        "‘Still nothing after the salutation. But this time, she hasn’t put the paper away at once.’",
+        "Only after speaking does she look up, as though remembering someone else is sitting at the table. She leaves the book open, moving it a little to one side of her lap. The paper marker hangs down and sways gently against her skirt.",
+        "The light outside moves slowly across a pane of glass. Neither of you is in a hurry to say anything more."
+      ]
+    },
+    "REST_WIND": {
+      "title": "The light by the door",
+      "lines": [
+        "After another page, Iris pauses. The window’s bright pattern has slipped off the table, and leaf shadows lie slantwise across the bricks by the door. The last clear shaft of sunlight rests at the end of the path. Following it with her eyes, she realises how much time has passed.",
+        "‘Is it that late already? If you have other things to do, you needn’t sit here with me until it gets dark.’",
+        "You glance towards the door and say you should be going too. Iris nods without asking you to stay. She straightens the marker hanging from the book, closes the novel and gets up with you."
+      ]
+    },
+    "VISIT_ONE_END": {
+      "title": "Before the shop opens",
+      "lines": [
+        "At the doorway, you look back. Iris stands behind you, holding the door. Before turning away, she looks past the plant stands towards the two unfiled sheets on the round table.",
+        "‘Today we only reached the machine’s first response. How the counter appeared, and when the shop opened its doors—that’s still further on in the notes.’",
+        "She pauses, her hand remaining on the door.",
+        "‘If you’d like to come again, I’ll carry on from there.’",
+        "The hinge creaks behind you once more. Through the glass, you see Iris stand there a little longer. Only when your footsteps have passed along the path does she return to the table. Instead of picking up the novel, she draws the two crossways sheets towards her. The last light falls on the margin, and on the words that run beyond the line: ‘At last, it’s flowered.’ Her fingertip rests beside them. She does not write."
+      ]
+    },
+    "ENTRY_RETURN": {
+      "title": "Opening the door again",
+      "lines": [
+        "The second time you open the greenhouse door, the round table has moved. Iris is reading beside a plant stand. She looks up at the sound, and when she recognises you, slips the marker into her book, closes it and rises.",
+        "‘You’re here. That spot gets too much afternoon sun, so I’ve moved the table a little further among the plants. I brought your chair over too. It’s just here.’",
+        "You make your way around a few pots and draw the wooden chair up to the table. Its legs make the same soft scrape against the bricks as last time. Once you are settled, Iris does not immediately reach for the development records. Instead, she looks towards the middle of the table, where two small cards now stand upright."
+      ]
+    },
+    "RETURN_ORDER": {
+      "title": "Two piles, clearly labelled",
+      "lines": [
+        "The papers are still in two piles, but each now has a small card standing beside it. One says ‘Checked’, the other ‘To check’. One has accidentally been left facing Iris. Following your gaze, she picks it up and turns it to face you.",
+        "‘No guessing this time. Last time, I was only thinking about which side I took things from. I didn’t notice that from your side, the two piles looked exactly the same.’",
+        "A sheet has slipped halfway out of the ‘To check’ pile. You reach to push it back. Iris’s hand rises instinctively, but she does not stop you; instead, she holds down the pages above it, leaving a gap for the sheet.",
+        "‘Yes, that’s right. With the ones still to check. Thank you.’"
+      ]
+    },
+    "RETURN_PENDING": {
+      "title": "Kept for today",
+      "lines": [
+        "Iris opens the drawer beneath the table. The bag at the front still has its pale green marker clipped to it. The ink has long since dried, but ‘Next time’ remains clearly visible above the opening.",
+        "‘Still here. I’ve remembered before you had to ask this time.’",
+        "She pulls the drawer a little further out and moves the small box beside the bag to make room to lift it free. Then she withdraws her hand, as though leaving the actual keeping of her promise until you are comfortably seated."
+      ]
+    },
+    "SECOND_TABLE": {
+      "title": "Before the doors opened",
+      "lines": [
+        "Iris moves the two piles outwards, clearing a space in the middle of the table. You mention the shop sketch that was just visible at the edge of a page last time. Her hands pause, as though checking where she left the story, then she fetches the development folder from beneath the plant stand.",
+        "‘I remember. Last time, we only reached the machine’s first response. The shop doors hadn’t opened yet.’",
+        "‘Today, let’s pick up just before the counter first appeared in the plans. But first, you should see how much had to change before it could get that far.’",
+        "She unties the folder and unfolds the long pages clipped together in date order. The earliest lies beside your hand, the last on her side of the table. The space between them soon fills with twenty days of records."
+      ]
+    },
+    "T4_OPEN": {
+      "title": "Twenty days of records",
+      "lines": [
+        "Unfolded to their full length, the pages reach from one side of the round table to the other. Revision marks crowd the dated entries spanning twenty days: the same feature name is crossed out, rewritten, then appears again a few pages later. Iris stands on the far side, looking down to find the beginning.",
+        "‘From 17 October to 5 November 2026—twenty days, counting both ends. The records show roughly 5.5 billion tokens used, yet fewer than fifty thousand lines of code remained at the end.’",
+        "‘Those numbers measure quite different things. Much more of the time went into trying things, undoing them, and explaining again what he actually wanted to make.’",
+        "Your eyes follow the dates. New features sit among the repair notes: a single line at first, then whole passages of explanation. Some are crossed out, only to reappear a few pages later in a different form.",
+        "‘He couldn’t program when he began, and he had no complete blueprint. Often, he didn’t work out a feature before building it. He made something he could see, and only then discovered what he really needed.’",
+        "‘Whenever a new idea came along, parts he’d already finished had to change with it. Some changes survived. Others only showed him that a particular way wouldn’t work.’",
+        "Several pages are crossed out in their entirety, though the dense sequence of revision dates remains beneath. Iris lifts a corner, then lets it fall back.",
+        "‘These weren’t all sketches made in a few minutes, either. Some took days, only for him to find they didn’t fit once he tried integrating them into the project.’",
+        "‘Of course it hurt to delete them.’"
+      ],
+      "choices": {
+        "A": "‘Perhaps setting a clearer limit for this version early on would have saved so much reworking.’",
+        "B": "‘But on your first attempt, you don’t even know which parts will be hardest. How could you set the right limits from the start?’"
+      }
+    },
+    "T4_A": {
+      "title": "A boundary for this version",
+      "lines": [
+        "‘Yes. A boundary set earlier would at least have helped him decide what needed solving now, and which ideas could wait for the next version.’",
+        "‘Otherwise, every little gap looks like room for just one more thing. By the time it creates new problems, the parts already drawn in have to change as well.’",
+        "She glances at the slip resting on the folder. ‘Later’, it says, in her own handwriting. Her fingertip touches its corner, but she does not put it away yet.",
+        "‘Writing “later” is easy, though. Actually being willing to leave it until later is harder.’",
+        "‘A moment ago, I only wanted two pictures of leaves together. Then I added enlargement, dates and notes. So I think I understand him. It isn’t that you don’t know you should stop. Just before you do, there always seems to be time for one more little thing.’",
+        "This time, she does tuck the slip inside the folder. Its pale corner still shows, but it no longer lies across the records she is working on."
+      ]
+    },
+    "T4_B": {
+      "title": "Knowing the next question",
+      "lines": [
+        "‘Yes. Asking a beginner to map out the entire route is asking a great deal. Before he started, he didn’t even know where he would get stuck. He certainly couldn’t plan for every piece of reworking those twenty days would bring.’",
+        "She folds the first few pages of the long record back towards the centre of the table. The earliest aims are brief: make the button respond, make the value change, then check the changed result against the manual.",
+        "‘But not knowing where you’ll end up needn’t make every step a matter of luck. Before you start, you can at least ask: what am I trying to find out this time?’",
+        "‘Make a button respond, to see whether the page can handle an action. Check the same values against the manual, to see whether the calculation is wrong. Then let someone else try it, to find out whether the page makes sense without you explaining it aloud.’",
+        "Her fingertip follows the aims one by one. Each takes up very little space, yet together they have already carried those first pages somewhere new.",
+        "‘Answer one question, and the next begins to show itself. If you start by staring at the whole blank page, you could begin anywhere—which makes it harder to see where it’s most worth beginning.’"
+      ]
+    },
+    "T4_C": {
+      "title": "A shop around the machine",
+      "lines": [
+        "Further into the records, new words appear beside the machine settings: counter, orders, customers. Iris finds the earliest shop sketch, takes it out from between the long pages and places it in the middle of the twenty days of notes.",
+        "There are only a few strokes on the paper. The machine stands behind a counter, with a space left by the door. There is no city yet, and no one in the shop.",
+        "‘This is where it stopped being just a machine for practising settings.’",
+        "‘Once a lens is finished, someone has to receive it. Why has that person come in? What sort of glasses do they want? And once this order is finished, will they come back? Questions the machine itself couldn’t answer began to build a shop around it.’",
+        "She moves the folder and the other notes aside, leaving the sketch alone in the middle of the table. The line across the page was only a counter, but now it looks like a boundary: the machine behind it, the customers not yet drawn standing on the other side.",
+        "‘The city came later. For now, all that really existed on the paper was this counter.’"
+      ]
+    },
+    "T5_OPEN": {
+      "title": "The counter on the page",
+      "lines": [
+        "Iris unfolds the shop plan fully, weighs down its curling corners with two slips and moves the folder aside. Taking up a pencil, she taps beside the line in the middle, then shifts the scrap representing the door a little further out.",
+        "‘Here’s the counter, and there’s the door. I’d left the passage too narrow. If someone built it to this scale, the first customer would probably have to come in sideways.’",
+        "The little shop takes up half the table. She smiles and straightens the scrap. As the arrangement takes shape, her voice grows thoughtful again.",
+        "‘The first idea still centred on glasses. Choose frames and lenses for a customer, set up the machine, edge the lenses, then hand over the finished glasses.’",
+        "‘But once there was a shop, things beyond the machine followed. Where should the frames go? When should stock be replenished? How should prices be set? How would anyone know there was a shop here at all?’",
+        "Her pencil travels out through the shop door. Later annotations have already outgrown the sketch: streets gradually appear outside, and the streets become a cyberpunk city. Weather, policy, public safety and supply conditions could all affect a day’s business.",
+        "‘Still, I don’t think the other side of the counter should be only numbers.’",
+        "‘Suppose a regular comes in at about the same time each day and chats with you by the door. Then one day, he doesn’t come. Nor the next. If the page only told me “One fewer customer”, I’d still want to know where he’d gone.’",
+        "Her makeshift shop door remains at the corner of the table. Iris looks at the empty space for a while, as though waiting for someone the plan has not yet included.",
+        "‘Perhaps I’m getting ahead of myself. But if the page only says satisfaction has risen or fallen, I still want to know who’s unhappy, what happened to them, and whether I have a chance to put it right.’",
+        "‘If you could do only one part well to begin with, would you make the shop work as a business, or give the people at the counter names—and let them remember you?’"
+      ],
+      "choices": {
+        "A": "‘Get the shop running first. I’d like to see whether I can manage the orders, stock and time.’",
+        "B": "‘Bring the people at the counter to life first. I’d like them to remember me when they come back.’"
+      }
+    },
+    "T5_A": {
+      "title": "Waiting on both sides",
+      "lines": [
+        "Iris takes two slips from the box and places one at either end of the counter on the paper. One says ‘Delivery due today’; the other, ‘Order still outstanding’.",
+        "‘Then let’s start with these two. On one side, new stock is waiting to be accepted. Once it’s paid for, you can fill the shelves. On the other, an order is already overdue and still hasn’t been handed over.’",
+        "‘There isn’t enough money, or enough time left today, to deal with both. You have to decide which can’t wait any longer.’",
+        "She pushes both slips towards you, placing them at precisely the same distance. Her own hand stays in the middle of the counter, choosing neither for you.",
+        "‘And an order isn’t just an item on a list. The customer has already asked about the price and when it will be ready. They’re waiting for a definite answer.’",
+        "‘Take care of the delivery first, and they have to keep waiting. Finish the order first, and the gaps on the shelves stay until tomorrow. Whichever you choose, the other doesn’t disappear because you aren’t looking at it.’",
+        "Only two thin slips lie on the table, one to either side, yet each seems to carry something unfinished.",
+        "‘That’s the feeling I’d want. Once the doors open, stock runs down, payments fall due, and customers remember when you promised to get back to them.’",
+        "‘Not to keep you busy every moment. Just so that today’s decisions still mean something tomorrow.’"
+      ]
+    },
+    "T5_B": {
+      "title": "Remembering what was said",
+      "lines": [
+        "‘That’s the part I’d want to do first too. Not so everyone remembers every word, but so that things which really happened leave a trace.’",
+        "‘If you helped a customer choose frames last time, they needn’t ask who you are when you meet again. They could tell you how the glasses feel. Or remember that you promised to put aside a particular colour for them.’",
+        "Iris’s hand rests on the novel beside her. As her fingertip touches its marker, a smile slowly reaches her eyes.",
+        "‘It’s one of the things I love about novels. A remark that seemed casual at the time is remembered several chapters later. The author needn’t stop to tell us what happened before. When the characters meet again, the way they treat each other has already changed.’",
+        "‘If everyone goes back to being a stranger whenever the shop door opens, it doesn’t matter how many people there are. They’re only paper figures with different names.’",
+        "She does not open the novel. Her fingertip stays on the protruding marker, as though she can still remember the sentence waiting on that page.",
+        "‘What I really want to see is what someone says next time because they remember your last visit—and what they no longer need to ask.’"
+      ]
+    },
+    "T5_C": {
+      "title": "A plan is not an open shop",
+      "lines": [
+        "Together, you return the scraps arranged around the sketch to their box. Iris folds the shop plan along its old creases. The new notes still sit at its edges; not one has been moved to a place marked ‘Finished’.",
+        "‘If writing it in a plan meant opening for business, he’d already have a very lively shop here.’",
+        "She starts to return the plan to its folder, then stops. Underneath, the two unfiled plant-stand records have reappeared. Their dates still do not match, and ‘As before’ still points to no identifiable arrangement.",
+        "‘A plan can record what he wanted to make. It can’t prove he’s made it.’",
+        "Her fingertip moves from the shop sketch to the two sheets.",
+        "‘Records are much the same. Having it written down doesn’t mean I’ve understood it.’",
+        "You ask whether she still has no answer about the two dates. Iris nods.",
+        "‘Not yet. I know they record the same move. I still don’t know which arrangement “as before” refers to on each page.’",
+        "At last she puts the shop plan away, but leaves the two plant-stand records out. They lie crossways in the middle of the table, their corners curling as they did before. Iris leaves them untouched, with a small clear space between the papers and you."
+      ]
+    },
+    "I_RETURN_PLAN": {
+      "title": "What gives her pause",
+      "lines": [
+        "Iris lays the two sheets side by side again. One has ‘As before’ written beside the date; the other records the same move several days later. The crossed-out pencil mark on the back remains the only place she can be sure she has checked.",
+        "‘I’ve read the entries on either side. The dates don’t agree, and “as before” doesn’t tell me how things were arranged.’",
+        "‘What’s missing is which occasion the writer meant. But none of the remaining papers tells me that.’",
+        "She turns the page bearing ‘As before’ towards you, keeping a fingertip on its corner. The novel lies beside her, its marker only a few pages further on than last time.",
+        "‘I could add “perhaps it was like this”, or choose the explanation that seems most likely to me. But once it’s in the organised records, someone coming later might think it was what the original notes actually said.’",
+        "She looks up at you.",
+        "‘What would you do? Mark only what’s been checked and leave the contradiction as it is? Or say that two pages we can’t verify shouldn’t remain among the formal records?’"
+      ],
+      "choices": {
+        "A": "‘Write down only what you’ve checked, and leave what you can’t confirm as it is.’",
+        "B": "‘If they’re only going to mislead people, perhaps they shouldn’t stay in the formal records.’"
+      }
+    },
+    "I_RETURN_MARK": {
+      "title": "Writing down the uncertainty",
+      "lines": [
+        "Iris listens and gives a quiet nod. She takes a blank slip rather than writing on the original page. At the top she writes, ‘Dates conflict; original arrangement unconfirmed.’ Beneath it, in smaller letters: ‘Reverse checked.’",
+        "‘This way, I’m writing down only what I really know.’",
+        "‘It isn’t an answer. It just marks how far I’ve checked. If more papers turn up later, at least I’ll know where to carry on, instead of going through everything again.’",
+        "She clips the slip between the records and carefully compares the original text with her addition. At the second page, her pencil pauses above the paper. You are about to lean back in your chair when she suddenly looks up.",
+        "‘Could you stay a little longer? I’d like to make the other page clear too.’",
+        "‘It won’t take long.’"
+      ]
+    },
+    "I_RETURN_REFUSE": {
+      "title": "She holds on to the pages",
+      "lines": [
+        "‘I don’t want to remove these two.’",
+        "Her answer is immediate. Her hand stays on the corner of the page. After a while, she looks at you again.",
+        "‘Taking them out would make the records look tidier. But it would also make it look as though there had never been a contradiction here.’",
+        "‘Once I’ve forgotten why I removed them, what happens if a third record turns up? I won’t even have anything to compare it with.’",
+        "You explain that you were only suggesting one way of handling them, not proposing to take the originals from her. Iris is silent for a moment. Slowly, her fingers relax on the paper. She takes a blank slip from the box but does not write yet.",
+        "‘You’re right about one thing, though. Unconfirmed pages can’t stay mixed in with material people can rely on directly.’",
+        "‘I’ll move them here for now. Give me a little time. Until there’s new evidence, I’ll keep the originals just as they are.’",
+        "On the slip she writes, ‘To be checked; not yet reliable evidence.’ Then she moves the two sheets behind the ‘To check’ card. Neither filed nor discarded, they have, for the first time, a place that reflects what she actually knows about them."
+      ]
+    },
+    "I_ARCHIVE_HOLD": {
+      "title": "Once the note is written",
+      "lines": [
+        "Whichever approach she has taken, Iris reads every word of the new explanation, checking the dates, the original text and the places she has examined. Only when she is sure she has not written a guess as a fact does she put down the pencil and reach for the archive folder.",
+        "She slides the two records towards its opening. The little flower in the margin has barely entered the shadow when she stops. She draws the pages back a little. The explanation is still clipped in place; the status of both originals is now clear. Yet they remain on the table.",
+        "‘The explanation is clear now. But I don’t want to file them away today.’",
+        "‘Not because I still want to choose an answer for them. It’s just… putting “I don’t know” into the archive is harder than I thought it would be.’",
+        "The novel is still beside her. Iris reaches for its protruding marker, but only straightens it. She does not open the book."
+      ],
+      "choices": {
+        "A": "‘Then leave them out for now. I’ll sit with you a little longer.’",
+        "B": "‘All right. Leave them here for today. I’ll come again.’"
+      }
+    },
+    "HOLD_COMPANY": {
+      "title": "A page she cannot turn today",
+      "lines": [
+        "You settle back in your chair. Iris looks at you but does not suggest you go. She draws her own chair closer and rests the novel on her lap. Her other hand stays at the edge of the table, near the two records.",
+        "She opens the book at the marker and begins where she left off. Wind moves through the plant stands, carrying leaf shadows slowly across the paper. A shadow passes over an entire line, yet her fingertip has not moved. After a while, she reads the same paragraph again. Still she does not turn the page.",
+        "‘I don’t think I’m getting past this page today.’",
+        "She closes the novel with the marker in the same place. This time, she does not immediately find another task for her hands. She sets the book beside her and sits quietly.",
+        "‘Then I won’t force it.’",
+        "‘You needn’t say anything either. Just stay a little longer.’",
+        "The breeze still moves between the doorway and the leaves. Occasionally it lifts a corner of the explanatory slip, then lays it gently down. Neither of you reaches to hold it. Only when the breeze dies of its own accord does the greenhouse grow still again."
+      ]
+    },
+    "VISIT_TWO_END": {
+      "title": "Next time, the rest of the story",
+      "lines": [
+        "Iris walks with you along the brick path to the door. Before leaving, you glance back at the table. The shop plan is folded along its old creases, but the two plant-stand records remain out. A narrow corner of the new explanation shows between them.",
+        "‘The shop’s story is still at the counter. And with these two pages, I’ve only got as far as “unconfirmed”.’",
+        "She follows your gaze to the table and pauses.",
+        "‘But perhaps that’s a good place to stop today. Not everything we haven’t understood needs an answer on the same day.’",
+        "You suggest leaving the story beyond the shop door until next time. Iris turns back to you and nods earnestly.",
+        "‘All right. Next time, I’ll start from when the doors open.’",
+        "‘If I find anything new about these pages, I’ll tell you too. And if I haven’t, I’ll say so.’",
+        "The hinge sounds softly behind you. Iris stays beside the path until you turn once more to look through the glass. Then she returns to the round table, first aligning the two records and their explanatory slip, then straightening the chair you used. She pushes it towards the table, but does not tuck it back beneath the plant stand."
+      ]
+    },
+    "RETURN_ARCHIVE_READY": {
+      "title": "The bookmark is still near the beginning",
+      "lines": [
+        "The third time you open the greenhouse door, the two plant-stand records are still clipped to the new explanation, lying flat on the archive folder. Iris is reading at the round table. At the creak of the hinge, her finger pauses between the lines. She looks up and recognises you, but does not hurry to clear the table as she did at your first meeting.",
+        "‘You’re here. I promised to carry on from when the shop doors opened. I remember.’",
+        "You sit in the wooden chair she has left out. Iris replaces the marker, closes the novel and sets it where it will not cover the records. The marker is still in the first half, only a few pages further on than last time. Beneath the papers, the folder bears a shallow impression from their weight. Evidently, they have never been put inside since your second farewell."
+      ]
+    },
+    "RETURN_COST": {
+      "title": "Looking at the end for something missed earlier",
+      "lines": [
+        "Iris draws a checklist from beneath the development records and passes it to you. The checked entries sit neatly at the top, each with a tick beside it. Only the final two spaces remain empty, corresponding to the two uncertain records.",
+        "‘Last time, you said that setting limits earlier might prevent some of the reworking. I tried setting one for this search: leave the checked material alone for now, and look only at the last two unfinished points.’",
+        "Her fingertip travels down the row of ticks and stops before the two blank spaces.",
+        "‘It did save quite a lot of time. And I knew exactly where I’d got to.’",
+        "‘But when I reached the end, the problem was still there. What’s missing may not be in those last two pages at all. It may be an unclear reference further back. Looking only at the unticked boxes won’t find it.’",
+        "She returns the checklist to the top of the pile. The ticks remain, and she has not forced anything into the two empty spaces.",
+        "‘So I have no new answer this time. I can’t pretend I’ve found something simply because I’ve looked again.’",
+        "She moves the shop plan to the middle of the table.",
+        "‘Let me keep my other promise first. The shop is still waiting.’"
+      ]
+    },
+    "RETURN_SHOP": {
+      "title": "An order waiting for its lenses",
+      "lines": [
+        "Iris takes two slips from the shop plan and places them at opposite ends of the drawn counter again. One still says ‘Order still outstanding’. The other no longer stands for a delivery: she turns it over and writes, ‘Out of stock.’",
+        "‘Last time, you chose the business first. Thinking about it afterwards, I realised I’d left out something more awkward.’",
+        "‘Money and time aren’t the only things that decide whether an order can be filled. If the missing stock is the very lens this pair of glasses needs, putting the order first in the queue won’t get it across the counter.’",
+        "She lays ‘Out of stock’ over the old order. Beneath the two overlapping slips, only a corner bearing the promised date remains visible.",
+        "‘The user has to find out when it can arrive, and decide what to tell the waiting customer. But if every enquiry gets nothing better than “soon”, the simulator has simply copied the most helpless part of real life.’",
+        "‘The customer isn’t waiting for “soon”. They’re waiting for a date they can make a decision on.’",
+        "She writes no estimated arrival date on the paper, but puts both slips back into the plan as they are. You ask whether the shop was ever actually built.",
+        "‘No. Later, he left the optician’s where he’d been working.’",
+        "Her fingertip pauses at the edge of the folder.",
+        "‘By the time he looked at these plans again, the circumstances he could draw on had changed.’"
+      ]
+    },
+    "RETURN_PEOPLE": {
+      "title": "Recognised before a word",
+      "lines": [
+        "Iris picks up the novel. Her thumb rests at the marker, but she does not open it yet.",
+        "‘Last time, you chose the people in the shop first. I thought of that again while I was reading.’",
+        "‘There’s a minor character who hasn’t appeared for a long time. We aren’t even given his name. But he always clears his throat before speaking. When he came back several chapters later, I recognised him before the text said who he was.’",
+        "She laughs softly, looking past the novel towards the still-empty shop sketch in the middle of the table.",
+        "‘If the people in the shop could leave traces like that, the game wouldn’t need their names to remind the user every time. Remembering someone means more than saying “welcome back”.’",
+        "‘They could remember something left unfinished last time. And the user could recognise them first from a habit, or the way they speak.’",
+        "You ask whether the developer ever put those people into the shop. The smile slowly leaves Iris’s lips.",
+        "‘No. Later, he left the optician’s where he’d been working.’",
+        "‘When he opened the plan again, the people he used to see every day—the ones he could always ask another question—were no longer there beside him.’"
+      ]
+    },
+    "T6_OPEN": {
+      "title": "No longer able to look again tomorrow",
+      "lines": [
+        "Iris takes several later records from the back of the folder and lays them on the table. There are fewer diagrams, but similar notes recur in the margins: check at the shop, ask about the handover, watch the procedure again. The slips that served as counter and doorway stay in their box.",
+        "‘Leaving cost him more than access to the machine. It took away a ready way of checking a question.’",
+        "‘Before, if something puzzled him, he could go back the next day and look again. If he couldn’t remember a procedure, he could ask someone nearby. If the notes didn’t match the actual operation, he could compare them on the spot.’",
+        "Your gaze follows the margin. ‘Next time’ still sits beside several unfinished items, but there are no new dates after it, and no added conclusions.",
+        "‘He no longer needed to practise for that job, but much of the plan was still unfinished. When he wrote these notes, he probably assumed he could always go back tomorrow, or next week, and check.’",
+        "Her fingertip rests on one of the notes: ‘Look again at the shop.’",
+        "‘After he left, though, “go back to the shop” was no longer a step he could take.’",
+        "You turn further through the papers. They grow emptier until only a few untested ideas remain. Iris does not hurry you. She waits until you have finished reading, then turns one sheet over."
+      ]
+    },
+    "T6_A": {
+      "title": "Experience beyond the documents",
+      "lines": [
+        "‘Of course he could keep looking for information. The principles of refraction and lens edging could be checked in manuals, textbooks or with other practitioners.’",
+        "‘But not everything he knew had come from a document.’",
+        "She takes two blank slips and writes ‘Can be checked in references’ on one, ‘Needs checking on site’ on the other. Then she sorts the later records between them.",
+        "‘How that particular shop usually handled a step, which exceptions came up most often; how customers described discomfort, how long an order actually took—those things might never have been fully written down.’",
+        "‘Even another shop might give him a different procedure. He couldn’t simply use it to fill the gaps here.’",
+        "The pages that can be checked against a manual soon go to one side. The other pile grows thicker. Many sheets bear only a single unanswered question.",
+        "‘Before, a doubt meant looking a little more closely the next day. Now every doubt needed its own search for evidence. And if he couldn’t find any, he had to admit that what he had was still only an idea.’",
+        "She straightens the slip marked ‘Needs checking on site’.",
+        "‘So the question was no longer simply whether he could keep making the shop. It was which parts he could honestly make with the information and experience he still had.’",
+        "‘As for the rest, he had to decide again what to keep, and where to stop.’"
+      ]
+    },
+    "T6_C": {
+      "title": "Keeping what had taken shape",
+      "lines": [
+        "The later records become noticeably thinner. Running the city, complex character interactions and procedures that needed checking back at the shop remain on the planning pages; they do not go into production. The working lens-edging simulator is kept separately. Iris takes out the earliest complete playtest record and puts it in front of you.",
+        "‘He didn’t delete what he’d already made along with the rest. The features he could check against the manual, and had run repeatedly, stayed. What still needed the shop’s practical experience remained in the plans.’",
+        "The shop, customers and city that had kept expanding outwards are folded back into the depths of the folder. Only the machine built from a manual remains on the table.",
+        "‘That brought the scope back to where it began.’",
+        "‘But when he tried what remained from beginning to end, he found another problem. This version knew how the machine ought to work. It had never asked why someone would want to keep playing.’",
+        "She opens the playtest record. Whether the operation is correct, whether the values match, whether the procedure can be completed—all have answers. Only ‘Would you want to open it again?’ appears on no checklist.",
+        "‘Only after all that work did he realise that most of what he wanted from a game had never been on the original list of features.’"
+      ]
+    },
+    "T7_OPEN": {
+      "title": "No second wage",
+      "lines": [
+        "At the end of the playtest notes is a complaint that belongs to no checklist. Iris reads it, then turns the page towards you.",
+        "‘He wrote: “It’s like finishing work and starting another shift. I’ve simulated the job, all right. Pity there’s no second wage.”’",
+        "Half a beat later, she laughs aloud, her eyes crinkling.",
+        "‘If someone deliberately muddled the files I’d finished sorting and asked me to do them again in my time off, I don’t think I’d be pleased either.’",
+        "The smile fades. She looks at the shop plan inside the folder and smooths its exposed corner without unfolding it.",
+        "‘The work itself isn’t the problem. If the aim is to practise edging lenses, repeating the operation and correcting mistakes are precisely what makes it useful.’",
+        "‘But once the customers, choices and changes from one day to the next were put away, all that remained was the same procedure over and over. As a game, it needed another reason for someone to want to do it again.’"
+      ],
+      "choices": {
+        "A": "‘You came to play and ended up back at work. That’s hard to look forward to in a game.’",
+        "B": "‘But if someone does want to practise lens edging, there’s still value in what remains.’"
+      }
+    },
+    "T7_A": {
+      "title": "What experience are you looking for?",
+      "lines": [
+        "‘If a game promises you a shop to run, then after all that time at the machine, of course you’ll look up and ask: did any customers come today? Who were those glasses for? What will be waiting in the shop when I come back tomorrow?’",
+        "Iris glances at the shop plan in the folder. The counter, customers and changes the next day might bring are still on paper. They do not appear in the version that remains.",
+        "‘The procedure he actually built only sends you back to the machine when you finish.’",
+        "‘So before making it, you need to think beyond which features to build. What is the moment you want the user to keep looking forward to?’",
+        "‘Getting the settings right and growing more confident with the controls? Or ending the day still wondering why a particular customer never came back?’",
+        "She lays the playtest record alongside the shop plan. Neither document is wrong. They simply point towards different works.",
+        "‘Reading these playtest notes, I think the second experience may have been what he wanted all along. But it never got beyond the paper.’"
+      ]
+    },
+    "T7_B": {
+      "title": "Useful, and still disappointing",
+      "lines": [
+        "‘Yes. If the aim is to help a learner get used to the settings, observe changes in the values and make mistakes without wasting a lens before touching the real machine, what remains has a very clear use.’",
+        "She moves the machine diagram to the centre of the table without immediately reaching for the shop plan beside it.",
+        "‘The problem isn’t that it’s useless. It’s that he wanted more than a practice tool.’",
+        "‘Something can genuinely help people and still disappoint the person who made it. Those aren’t contradictory judgements.’",
+        "Her eyes do return to the shop sketch peeking out of the folder, but she does not draw it out again.",
+        "‘Missing the shop he never built doesn’t make the simulator worthless. It’s just that only then did he realise he still hadn’t found a way to turn his experience at work into something he actually wanted to play.’"
+      ]
+    },
+    "T7_C": {
+      "title": "This time, he left it out",
+      "lines": [
+        "Iris turns the playtest record over. The next page still lists unresolved problems in the current version, but there is no new feature list beside them, and no arrow pointing back to the counter, customers or city. The bottom of the page is blank. This time, no new idea rushes to fill it.",
+        "‘He hadn’t forgotten the shop. The plan was still in the folder. He simply stopped trying to put it back into this version.’",
+        "She lays the playtest notes over the shop plan. Both are still kept, but they are no longer treated as the same unfinished task. From this page onwards, the records stop expanding outwards. The developer turns to the simulator that remains, and begins dealing with the problems that actually belong to it."
+      ]
+    },
+    "T8_OPEN": {
+      "title": "Finishing what was there",
+      "lines": [
+        "The remaining pages contain no new features. Each lists only existing problems: inconsistent calculations, disconnected steps, buttons that still fail to respond in certain circumstances. Dates of repairs follow each entry. Fix one, test it again, leave a tick. Some need two rounds of changes before they can finally be crossed off.",
+        "‘He spent another day or more fixing these problems one by one. Joined up what needed joining, checked what still went wrong, and brought this version to a finished state.’",
+        "Earlier entries always followed a finished feature immediately with another idea. These pages do not. After the final test, only the results remain, with no new arrows reaching into the margins.",
+        "‘It hadn’t become the shop he’d imagined. But for the first time, it was a version you could take all the way from beginning to end.’",
+        "‘When it was finished, he gave it to other people to try. This time, what needed testing wasn’t a button or a procedure. It was whether he really could leave this version here.’",
+        "Iris reaches the last page. Her fingertips rest at its edge, but she does not turn it yet."
+      ]
+    },
+    "T8_A": {
+      "title": "The signature on the last page",
+      "lines": [
+        "‘By this point, he felt he’d finally learnt something. He also felt it had taken far too much time to get there.’",
+        "‘He left both feelings on the last page.’",
+        "Iris does not hurry to close the records. The shop, customers and city remain in the earlier plans. Only the repaired machine simulator and a completed playtest record have made it to the end.",
+        "‘I don’t know whether he opened this version again afterwards. If he did, I don’t know what he looked at first: what he’d finished, or what never made it in.’",
+        "There is no full name at the foot of the page, nor any explanation of the signature to follow up. Just one letter: V. It sits below a passage of notes, separated from the text by a long stretch of blank paper."
+      ],
+      "choices": {
+        "A": "‘Who is this “V”? Did he leave a name anywhere else?’",
+        "B": "‘One letter isn’t enough to identify him. Let’s put the completed record away for now.’"
+      }
+    },
+    "T8_AUTHOR": {
+      "title": "The signature he left",
+      "lines": [
+        "‘I’d like to know too. But in the whole record, this “V” is the only thing that could count as a signature.’",
+        "She turns the last page towards you. Beside the letter is a passage of notes. Iris reads it silently for a moment, then aloud from the page.",
+        "‘“If you keep generating code with AI but never try to understand why it works, and refuse to check the results, then however many lines you produce, you cannot yet claim to have mastered the technology.”’",
+        "She lays the sheet back on the table, a slight crease between her brows. The forceful words sit beside that brief letter like a conclusion he no longer wishes anyone else to write for him.",
+        "‘When I read “never try to understand”, I always feel he’s rebuking more than a way of working. He’s rebuking his earlier self too.’",
+        "‘But these later records show that he’d already begun to change. He checked results, kept a record of mistakes, and admitted which ideas he no longer had the means to finish.’",
+        "She looks again at the letter at the foot of the page, without trying to guess a name from its strokes.",
+        "‘“V” could be a name, an alias, or simply a mark he chose to leave. The papers don’t tell me which, so I can’t decide for him.’",
+        "‘All I can confirm is that someone left those words on the same page as the finished version, and wrote that letter beneath them in his own hand.’"
+      ]
+    },
+    "T8_C": {
+      "title": "When the telling is done",
+      "lines": [
+        "Iris returns the final page to the folder, arranging the records by date and section before moving the whole collection to the other side of the table. The buttons, counter and city that once spread across it are all back within the pages. She smooths the edge of the folder with her palm and lets out a quiet breath.",
+        "‘There. At last, I’ve told it all.’",
+        "The window light has long since left the tabletop and now falls slantwise between the chair legs and the bricks. With the folder moved, three thinner sheets remain: the two original plant-stand records and the new explanation between them. Iris flexes her fingers, stiff from writing. When her eyes return to the papers, she does not put them away. This time, she draws them towards her of her own accord."
+      ]
+    },
+    "ARCHIVE_REACH": {
+      "title": "Turning to the back again",
+      "lines": [
+        "Iris reads the new explanation, then checks the dates on the two originals in turn. The note already says ‘Reverse checked’, yet her fingers pass the little flower in the margin and turn one page over. The crossed-out pencil mark is still where it was. Another look has given it no new meaning.",
+        "You remember her turning to this side on your first visit. Iris puts the original face up again. After a while, her eyes return to ‘Reverse checked’.",
+        "‘I know it’s quite clear here.’",
+        "‘But as long as there’s no answer, I keep feeling that perhaps I’ve still overlooked something.’",
+        "The novel lies beside her elbow, a length of marker showing between its closed pages. You are still across the round table. Iris does not turn the sheet again. Her hand rests at its edge as she waits for you to speak."
+      ],
+      "choices": {
+        "A": "‘Would you like me to go through the earlier records with you again?’",
+        "B": "‘The note says you’ve checked the back. You’ve just looked again too. Stop for a moment.’"
+      }
+    },
+    "ARCHIVE_HELP": {
+      "title": "Two people, back in the same place",
+      "lines": [
+        "After a moment’s hesitation, Iris pushes the page marked ‘As before’ towards you and points to the gap between the preceding entry and the next.",
+        "‘Here. If we could find the same arrangement on the previous page, perhaps we’d know which occasion it means.’",
+        "Together, you work backwards through the dates. The rows of pots are roughly drawn in similar positions, but the handwriting grows denser further back. Finding a tiny mark in a margin, you turn the sheet towards Iris. She leans closer, examines the original, then checks the explanation clipped between the pages. Her pencil stays poised above the paper without touching it.",
+        "‘We checked this last time.’",
+        "You turn the sheet face up again. Iris slowly straightens and aligns the originals with the explanation. The three pages return to their previous order. The dates have not changed; ‘As before’ still has no certain reference.",
+        "‘We started here, and we’ve come back to the same place.’",
+        "She looks at ‘Reverse checked’ in the explanation, her voice a little calmer now.",
+        "‘But this time, at least I can be sure it isn’t because I missed a side of the page.’"
+      ]
+    },
+    "ARCHIVE_DIRECT": {
+      "title": "An answer given too quickly",
+      "lines": [
+        "Iris’s fingertips stop at the corner of the page. She looks up at you, as though she had not expected those words just then.",
+        "‘I know.’",
+        "The answer comes so quickly that even she pauses. She stops turning pages and slowly lays the sheet flat.",
+        "‘I know I’ve checked the back. And I know the note makes that quite clear.’",
+        "‘But once I put them away, someone opening these papers later may see nothing but “unconfirmed”. They won’t know that someone waited a long time and finally saw a flower open.’",
+        "She turns the page face up. The little flower reappears in the margin, its final stroke still straying across the ruled line to touch ‘At last, it’s flowered.’",
+        "‘I’m not still trying to find an answer about the date.’",
+        "Her voice lowers.",
+        "‘I just don’t know how to make the uncertainty clear and still let someone see that a particular moment happened here.’",
+        "Only then does Iris look at you again, as though hearing her own earlier tone for the first time. She does not immediately apologise. You remain across the table. That too-quick ‘I know’ lingers between you."
+      ]
+    },
+    "ARCHIVE_MARGIN": {
+      "title": "The words in the margin",
+      "lines": [
+        "The two records remain open between you. Instead of comparing their dates again, you turn your eyes to the words running beyond the margin’s ruled line: ‘At last, it’s flowered.’",
+        "The little flower beside them is clumsily drawn: petals larger on one side than the other, the last stroke even touching the writing. Yet the words seem to have been written in haste, as though the flower might close again if the writer were any slower.",
+        "‘Those words can’t prove the date, or tell us which arrangement “as before” refers to.’",
+        "Her fingertip slowly settles on the blank paper beside the words. It does not return to the conflicting dates.",
+        "‘But they can show that, at some point, whoever wrote this page saw a flower open—and wanted very much to keep that moment.’",
+        "‘I don’t have to guess that part for them.’",
+        "Iris rereads the explanation between the originals. This time, she reaches the very end before putting the page down.",
+        "‘No more searching today.’",
+        "‘I’ll make clear what’s been checked, leave what we can’t confirm as it is, and keep these words exactly as they were written.’",
+        "She reaches for the novel and opens it at the marker. She has read the first few lines more than once.",
+        "‘I’ve been stuck in this chapter for too long as well. If I keep starting at the same place, I’ll forget what actually happened before it.’",
+        "The novel stays open beside her. Her other hand reaches across the table and finally picks up the archive folder."
+      ]
+    },
+    "I_ARCHIVE_DECISION": {
+      "title": "Putting these papers away",
+      "lines": [
+        "Iris places the explanation first, so that ‘Dates conflict; original arrangement unconfirmed’ can be read without disturbing the originals. The two plant-stand records follow in their existing order. Neither the little flower nor ‘At last, it’s flowered’ has been cut away or written over.",
+        "She clips the three pages together, dates the front of the folder and adds a line: ‘Originals retained; not sufficient to establish the arrangement.’",
+        "‘Not because there’s an answer now.’",
+        "She presses the folder closed and rests her palm on it for a while.",
+        "‘Because I finally know how to keep the unanswered part with the rest.’",
+        "She slides the folder into its allotted compartment beside the plant stand. When she withdraws her hands, a long-absent patch of clear table remains. No pages are missing; there is simply nothing waiting to be checked yet again.",
+        "She pulls out her chair, sits down and reopens the novel at the marker. After reading the first few lines, she looks up at you, still opposite her.",
+        "‘You’re not in a hurry to go, are you?’",
+        "‘I’ve been stopped at this passage for a long time. If you’d like, I could read to you from here.’"
+      ],
+      "choices": {
+        "A": "‘Yes. I’d like to hear you read.’",
+        "B": "‘You carry on. I’d like to read quietly for a while too.’"
+      }
+    },
+    "READ_TOGETHER": {
+      "title": "A passage read aloud",
+      "lines": [
+        "You nod. Iris turns the novel towards the space between you and finds the line below the marker. When she speaks again, her voice is softer than when she was discussing the records.",
+        "‘“She opened the recipe book at the soup recipe, but the invitation slipped out first. Bending to retrieve it, she brushed a grain of salt from the paper. Only then did she remember that her reply still ended at the salutation.”’",
+        "Iris pauses and looks up at you. You laugh first; her eyes crinkle in response, and the tension still held in her voice slowly eases.",
+        "‘Dinner after dinner, and she still hasn’t managed the second line.’",
+        "She reads on. When you cannot tell who a sentence refers to, you ask. Iris moves the book further between you so you can see the lines on either side, then follows the original sentence with a fingertip and reads it again, without rushing to speak for the character. At the chapter’s end, her voice gradually falls quiet. After the final sentence, only the soft movement of leaves in the breeze remains.",
+        "Iris moves the marker to the next page. Her hand rests on the open book for a moment before she closes it. This time, the marker is no longer in the same chapter."
+      ]
+    },
+    "I_AFTER_REST": {
+      "title": "Finishing a chapter in company",
+      "lines": [
+        "Iris nods and moves the little box towards the wall. The space left by the filing remains clear between you, enough for two open books.",
+        "‘There’s more room here. You can put your book on the table too.’",
+        "You both read. Now and then, Iris turns back a couple of pages to check a sentence she did not understand earlier. Once it makes sense, she smooths a corner and reads on. There are no records to verify, no dates to judge. Sometimes, the two books turn a page in quick succession, one sound following the other before quiet returns.",
+        "After a while, Iris’s fingertip reaches the end of the chapter. She takes out the long-unmoved marker and places it at the start of the next. Only then does she look up.",
+        "‘Finished.’",
+        "You look up from your book too. She has closed the novel, with a trace of a smile still lingering at her lips. The marker shows in its new place, a whole chapter further on than when you arrived."
+      ]
+    },
+    "VISIT_THREE_END": {
+      "title": "At last, the next chapter",
+      "lines": [
+        "When you are ready to leave, Iris walks with you to the door. The novel rests on the cleared round table, its marker showing at the start of the next chapter. The small box sits towards the wall, leaving room between them for another book.",
+        "‘The next chapter has an intriguing title. Just seeing it made me want to keep reading.’",
+        "She looks at you, then adds:",
+        "‘If I finish it first, I won’t tell you what happens when we next meet.’",
+        "She glances towards the table. This time, her gaze does not return to the filed plant-stand records, and she does not go over to check where the folder is.",
+        "‘But that’s enough for today. It’s getting dark, and I still need to put away the watering can and the pruning tools.’",
+        "The wind outside has grown cooler. A few steps on, you look back. Iris has still left the door half-open for you. From within the greenhouse comes the soft click of a box closing, then the sound of the watering can being returned to its shelf. The novel on the table has not been opened again. Its next chapter waits quietly for another suitable moment."
+      ]
+    },
+    "ENTRY_AFTER": {
+      "title": "A fourth visit",
+      "lines": [
+        "The fourth time you open the greenhouse door, Iris is putting a freshly washed, empty pot by the window. Water beads still cling to its rim. Only the novel and the box of slips remain on the round table; papers have not reclaimed the space cleared last time.",
+        "‘You’re here. Your chair hasn’t moved. Sit down—I’ll just dry my hands.’",
+        "You pull out the familiar wooden chair. Its legs scrape softly over the bricks and come to rest in their old place by the table.",
+        "Iris hangs the cloth back on the plant stand and comes to her chair, but does not sit straight away. She looks at you first, as though a sentence has been waiting there for days."
+      ]
+    },
+    "AFTER_HELP": {
+      "title": "Remembering how far you looked",
+      "lines": [
+        "Iris picks up a narrow slip beside the box. It is not an original plant-stand record, but an archive index she wrote afterwards.",
+        "‘After we went through the earlier pages together last time, I added this: “Rechecked together; no new evidence found.”’",
+        "She turns the slip towards you. The line sits beneath ‘Reverse checked’, adding no certainty to the earlier conclusion.",
+        "‘Two people looking doesn’t make “as before” any more reliable. But someone coming to it later ought to know how far we got, so they needn’t start again from the same mark.’",
+        "You ask whether she will keep looking today. Iris returns the slip to its box and shakes her head.",
+        "‘No. Today, there’s something that has moved on, and I’d like to show you.’",
+        "At last, she draws out her chair and sits beside you. The novel is still closed, and the new leaf rests quietly in the window light. She looks from one to the other, as though deciding which change to begin with."
+      ]
+    },
+    "AFTER_DIRECT": {
+      "title": "An apology, a little late",
+      "lines": [
+        "Iris rests a hand on the back of her chair for a while without sitting. When you look up, she is watching you.",
+        "‘When you reminded me last time, I said, “I know.” It came out too quickly. And it sounded too much like telling you to stop speaking.’",
+        "You say you only wanted her to pause because she kept circling back to the same place.",
+        "‘I understand. I didn’t want to stop, so I pushed back at you for saying what I didn’t want to hear. But that wasn’t your fault.’",
+        "She does not look towards the compartment holding the records, or use the two old pages to explain herself.",
+        "‘I’m sorry.’",
+        "You make room for her at the table. Only then does Iris sit down, leaving the apology where it is instead of covering it with more reasons.",
+        "‘Today, I’d like to show you something else. Something that has moved on.’",
+        "She rests both hands on the table and leaves the compartment beside the plant stand alone. Following her gaze, you see that the bookmark and the new leaf by the window have both moved beyond where they were last time."
+      ]
+    },
+    "RETURN_BOOK": {
+      "title": "A promise not to spoil the story",
+      "lines": [
+        "Iris picks up the novel and shows you the bookmark. It has passed the chapter finished on your last visit and moved a few pages further.",
+        "‘I remember promising not to tell you what happens next. So I’ll only say something that isn’t part of the plot: I was half wrong about that girl.’",
+        "Her thumb holds the edge of the pages. She does not turn back without asking. You ask which half was wrong.",
+        "‘If you don’t mind hearing a little beyond the chapter we finished, I can show you the line. If you’d rather not know, I’ll just say the people in the book were more patient than I was this time.’",
+        "Her thumb stays against the page edges. The book is still closed as she looks up and waits for your answer."
+      ],
+      "choices": {
+        "A": "‘I don’t mind. I’d like to hear it. Which line changed your mind?’",
+        "B": "‘Don’t tell me yet. I’d like to get there myself.’"
+      }
+    },
+    "BOOK_LATER": {
+      "title": "Leaving the story for later",
+      "lines": [
+        "‘All right. I won’t say any more.’",
+        "Iris puts the book back on the table, withdrawing her fingers from between the pages and straightening the marker as she does.",
+        "‘Tell me what you think when you get there. This time, I won’t fret over her.’"
+      ]
+    },
+    "L_RETURN_BOOK": {
+      "title": "Seeing the character differently",
+      "lines": [
+        "‘I thought she was still deciding whether to go. But her clothes were already laid out. I read that line the first time too—I was just so busy fretting over her that I didn’t see it.’",
+        "She points out the sentence. It sits among the character’s succession of excuses, with no special emphasis from the author.",
+        "‘So perhaps it isn’t making the decision that frightens her. It’s admitting she made it long ago.’",
+        "Iris turns briskly back to the new bookmark.",
+        "‘Once the letter is posted, she finally takes the clothes out to try them on. And there she stands, fiddling with her cuff buttons again. I still want to fasten them for her and hurry her out of the door. Only now I know she is moving forward. She just needs to stop and make sure at every step.’",
+        "You tease her for seeming more impatient than the character. Iris closes the novel and laughs with you.",
+        "‘Impatient I may be, but I don’t want to make up her mind for her any more.’",
+        "‘I still dislike the person who keeps deciding things for her, though. He’s arranged the day before she’s even agreed. That isn’t helping. It’s taking away something she ought to be allowed to say for herself.’"
+      ]
+    },
+    "RETURN_GARDEN": {
+      "title": "The new leaf, revisited",
+      "lines": [
+        "As you talk, the window light moves across the edge of the table. Iris follows it towards the window, suddenly remembers something and gets up, beckoning you over.",
+        "‘Do you remember the new leaf hiding behind the older one on your first visit?’",
+        "She remembers where you stood and first steps half a pace aside. The leaf that once curled among the older growth has fully opened, its tip reaching beyond the edge that used to conceal it.",
+        "‘Look from here. The edges have unfurled, and the colour’s deeper than before.’",
+        "You say it is much larger than you remember. Iris lifts an older leaf out of the way, then soon lets go, allowing it to face the light again.",
+        "‘I look every day, so all I see is a little change each time. It was only when I laid the earlier outlines over one another that I saw how much those little changes had added up to.’",
+        "She takes a few scraps from beneath the windowsill. The leaf outline is more open in each successive drawing; in the earliest, it is still scarcely beyond the stalk.",
+        "‘Sometimes you’re too close to see a change clearly. Coming back after a while, you noticed before I did that it wasn’t the same leaf any more.’",
+        "You stand looking a little longer. Iris neither plucks the new leaf nor adjusts its direction. She only returns an empty watering can obstructing the path to the space beneath the plant stand.",
+        "Back at the round table, the space in the middle is still large enough for two open books."
+      ]
+    },
+    "AFTER_WINDOW": {
+      "title": "Room for a book between you",
+      "lines": [
+        "The washed pot by the window has dried. Iris picks it up, holds its base to the light and runs a fingertip around the rim to check that no soil remains in the crevices.",
+        "‘I meant to put it away. Once I’d washed it, though, I thought I might plant something else in it.’",
+        "She names two or three possibilities, then shakes her head at each without rushing to decide.",
+        "‘I haven’t chosen what yet. I’ll leave it in the sun for now. When I do want to plant something, I needn’t choose just anything for the sake of filling it quickly.’",
+        "She returns the empty pot to the window and comes back for her book. You steady the little box as her sleeve nudges it. Iris glances at it and gestures for you to move it towards the wall.",
+        "‘Over there, please. Leave this bit in the middle. An open book fits here nicely, where we can both see.’",
+        "She sets the novel between you. The marker still shows, but she does not hurry to open it. You watch the leaf shadows move across the table, occasionally talking about some small thing before you. At last, the clear space need not be filled with papers.",
+        "You sit like this a while longer. The leaf shadows slowly cross the table. Only when the wind outside nudges the half-open door with a soft creak do you realise how late it has grown."
+      ]
+    },
+    "FINAL_LEAVE": {
+      "title": "Your chair will still be here",
+      "lines": [
+        "Iris places the bookmark where she has just been reading and closes the novel. You know your way between the pots now. She does not rise to lead you as she did at your first meeting, but stays by the table and glances towards the door.",
+        "‘Take care on your way home. Your chair will still be here next time.’",
+        "You ask where you should look for it if she moves the table back one day. Iris turns towards the window, as though giving the possibility serious thought.",
+        "‘Then look for the table too. There’ll always be room for you to sit—and somewhere to put your book.’",
+        "You open the door and step out. A few paces on, you look back just as she reaches to catch a page lifted by the breeze. The folder rests quietly in its compartment; by the window, the empty pot holds the last of the light.",
+        "Iris smooths the page and reads a few lines. Then she turns it, carrying on beyond the bookmark."
+      ]
+    },
+    "TOPIC_HUB": {
+      "title": "Something else to talk about",
+      "lines": [
+        "Iris gathers the things on the table to one side, clearing its centre again. She looks at you without hurrying you, waiting for you to decide where to begin.",
+        "‘What would you like to talk about next?’"
+      ],
+      "choices": {
+        "A": "‘I’d like to start with that first manual.’",
+        "B": "‘Let’s leave the project for now. Tell me how you look after this place.’",
+        "C": "‘Let’s look at what you’re reading, and the plants by the window too.’",
+        "D": "‘Nothing for now. Let’s just sit here a while.’",
+        "E": "‘That’s enough for today. I should be going.’"
+      }
+    },
+    "L_OPEN": {
+      "title": "Her own interests",
+      "lines": [
+        "Iris picks up the novel and comes around the table, turning its cover towards you. The dark corners are a little worn, and a small length of marker shows above the pages.",
+        "‘I’m still reading this one. The people in it keep saving things for later that they ought to say straight away. I complain about their roundabout ways, then want to know when they’ll finally reach the answer for themselves.’",
+        "Her gaze moves from the cover to the window. Leaves overlap in the light through the glass, some still pale with new growth.",
+        "‘There’s always something new by the window too. It just changes more slowly. Which would you like to look at first?’"
+      ],
+      "choices": {
+        "A": "‘The book first. What have you been reading about?’",
+        "B": "‘The plants first. What’s changed by the window?’",
+        "C": "‘Neither just yet. Let’s sit quietly for a while.’"
+      }
+    },
+    "REST_AFTER": {
+      "title": "Quiet after the filing",
+      "lines": [
+        "Iris opens the novel in the middle of the table, using a slip to hold down a curling page corner. You watch the leaf shadows moving slowly by the window while she reads. Whenever a patch of light falls across the lines, she waits for it to move before continuing.",
+        "The compartment beside the plant stand is quietly closed. The filed records stay inside; only the novel and the box of slips remain on the table.",
+        "After a while, Iris reaches the next page and moves the marker. Then she closes the book and flexes the fingers that have been holding its spine.",
+        "‘I ought to put the tools away. Stay a little longer if you like. You needn’t wait for me.’"
+      ],
+      "choices": {
+        "A": "‘I’m ready to go too. See you next time.’"
+      }
+    },
+    "EXIT": {
+      "title": "Leaving the greenhouse",
+      "lines": [
+        "Seeing that you are ready to leave, Iris stops what she is doing and clears your way to the door.",
+        "‘All right. Take care on your way home.’",
+        "She walks with you to the doorway and holds the door. Instead of finding another subject, she simply gives you a small smile.",
+        "‘Whenever you feel like sitting here again, just come in.’"
+      ]
+    }
+  }
+}

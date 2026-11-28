@@ -1,0 +1,55 @@
+{
+  "entryVersion": "1.0.0",
+  "displayVersion": "1.0.0",
+  "entryFile": "FE-100-LAB-v1.0.0.html",
+  "schemaVersion": 1,
+  "replayVersion": 23,
+  "profileId": "le9000sx-plb2r-ce1-2006",
+  "branding": {
+    "manufacturer": "IRIS PRECISION",
+    "series": "V",
+    "model": "FE-100"
+  },
+  "cases": 24,
+  "topics": 51,
+  "demonstrations": 35,
+  "parameters": 24,
+  "menus": [
+    {
+      "id": "COUNTER",
+      "label": "Process counter",
+      "implemented": true
+    },
+    {
+      "id": "DRESSING",
+      "label": "Wheel dressing",
+      "implemented": true
+    },
+    {
+      "id": "SIZE_ADJUST",
+      "label": "Size adjustment",
+      "implemented": true
+    },
+    {
+      "id": "BEVEL_ADJUST",
+      "label": "Bevel adjustment",
+      "implemented": true
+    },
+    {
+      "id": "AXIS_ADJUST",
+      "label": "AXIS adjustment",
+      "implemented": true
+    },
+    {
+      "id": "PD_ADJUST",
+      "label": "PD adjustment",
+      "implemented": true
+    },
+    {
+      "id": "SFB_SETTINGS",
+      "label": "Groove & SFB adjustment",
+      "implemented": true
+    }
+  ],
+  "releaseSha256": "1269ef97671abe450a626343aba7bb447ac0f092f3912a66478c8e94bded6094"
+}

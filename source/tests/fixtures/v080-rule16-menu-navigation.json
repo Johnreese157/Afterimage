@@ -1,0 +1,135 @@
+{
+  "format": "LE9000-LAB-PRACTICE",
+  "schemaVersion": 1,
+  "replayVersion": 16,
+  "practiceMode": "guided",
+  "profile": {
+    "id": "le9000sx-pc-ce1-2006",
+    "revision": "40341-P902K",
+    "fingerprint": "fnv1a32:32667554"
+  },
+  "case": {
+    "id": "first-night",
+    "fingerprint": "fnv1a32:9e5b59a5"
+  },
+  "events": [
+    {
+      "type": "MENU"
+    },
+    {
+      "type": "MENU"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "ADJUST",
+      "direction": 1
+    },
+    {
+      "type": "MENU"
+    },
+    {
+      "type": "MENU"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "SELECT"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "ADJUST",
+      "direction": 1
+    },
+    {
+      "type": "SELECT"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "CURSOR"
+    },
+    {
+      "type": "SELECT"
+    },
+    {
+      "type": "CURSOR",
+      "direction": -1
+    },
+    {
+      "type": "ADJUST",
+      "direction": 1
+    },
+    {
+      "type": "SELECT"
+    }
+  ]
+}

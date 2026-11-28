@@ -1,0 +1,625 @@
+{
+  "time": "2026-11-24T18:25:45.995Z",
+  "passed": 53,
+  "total": 53,
+  "checks": [
+    {
+      "id": "U01-units-state",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "U02-thin-lens-independent",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "U03-Snell-intersections",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "U04-cylinder-axis",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "U05-vertex-distance",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "U06-spaced-coupled-systems",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "O01-Navarro-published-power",
+      "passed": true,
+      "measures": {
+        "equivalentPowerD": 60.41557386895207,
+        "publishedRoundedD": 60.4,
+        "toleranceD": 0.05,
+        "backFocalM": 0.016403976263645474,
+        "cornealIndex": 1.376,
+        "publisherHTMLDiscrepancy": true
+      }
+    },
+    {
+      "id": "O02-AL-fixed-anterior",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "O03-distance-and-infinity",
+      "passed": true,
+      "measures": {
+        "halfMetreRmsM": 0.0000033638252120032105,
+        "tenMetreRmsM": 0.00003716745682123112,
+        "infinityRmsM": 0.00003896065015641865
+      }
+    },
+    {
+      "id": "O04-response-capacity",
+      "passed": true,
+      "measures": {
+        "limitedResponseD": 1,
+        "capacityD": 1,
+        "unlimitedResponseD": 4.089345183530181
+      }
+    },
+    {
+      "id": "O05-objective-age-curve",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "O06-ADD-fixed-eye",
+      "passed": true,
+      "measures": {
+        "withoutAddRmsM": 0.00004026110883947059,
+        "withAddRmsM": 0.0000023244478069426517
+      }
+    },
+    {
+      "id": "O07-PSF-energy-direction-convergence",
+      "passed": true,
+      "measures": {
+        "samples": [
+          193,
+          769
+        ],
+        "rmsM": [
+          0.00002299105372781768,
+          0.000023024781252650695
+        ],
+        "relativeDifference": 0.0014648358419966367
+      }
+    },
+    {
+      "id": "O08-physical-display-boundary",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "S02-known-depths-and-UV",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "S03-continuous-depth",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "S04-S05-one-response-directional-LUT",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "S06-linear-light-roundtrip",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "S08-S09-scene-validation",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "L01-back-vertex-prescription",
+      "passed": true,
+      "measures": {
+        "maxErrorD": 0
+      }
+    },
+    {
+      "id": "L02-entire-decentered-cutout",
+      "passed": true,
+      "measures": {
+        "minM": 0.002,
+        "maxM": 0.010218046680842847,
+        "maxAtM": [
+          -0.026,
+          0.019
+        ],
+        "invalidCornerRejected": true
+      }
+    },
+    {
+      "id": "L03-volume-convergence-and-plate",
+      "passed": true,
+      "measures": {
+        "plateVolumeM3": 0.0000025132741228719477,
+        "relativeVolumeChange": 2.220446049250313e-15,
+        "maxThicknessChangeM": 1.0408340855860843e-17
+      }
+    },
+    {
+      "id": "L04-material-provenance",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "L05-L06-geometry-authority",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "A01-revision-stale-result",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "A02-A04-immutable-complete-snapshot",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "M01-design-zones",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "M02-quarter-wave-film",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "M03-photo-labelled-time-law",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "M04-Malus-and-unpolarised",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "M05-M06-filter-and-asphere-boundaries",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "I02-catalogue-completeness",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "O02-corrector-movement-preserves-eye",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "S03-LUT-interpolation-error",
+      "passed": true,
+      "measures": {
+        "maxAngularOffsetErrorRad": 3.901075049070444e-9,
+        "budgetRad": 0.00003
+      }
+    },
+    {
+      "id": "S07-angular-versus-physical-target",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "S09-reject-incomplete-and-nonfinite-scene",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "S02-template-anchor-continuity",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "L01-geometry-comparison-preserves-BVP",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "N01-naked-reference-default",
+      "passed": true,
+      "measures": {
+        "rmsM": 0.0000037087847962271915,
+        "axialM": 0.024003976263645477
+      }
+    },
+    {
+      "id": "N02-nine-interactive-presets-domain",
+      "passed": true,
+      "measures": [
+        {
+          "id": "emmetropia",
+          "rmsM": 0.0000037087847962271915
+        },
+        {
+          "id": "lowMyopia",
+          "rmsM": 0.0000300644237496337
+        },
+        {
+          "id": "moderateMyopia",
+          "rmsM": 0.00007482727111058458
+        },
+        {
+          "id": "highMyopia",
+          "rmsM": 0.0001478839297633039
+        },
+        {
+          "id": "hyperopia",
+          "rmsM": 6.61417677146488e-7
+        },
+        {
+          "id": "astigmatism",
+          "rmsM": 0.000017493906264591475
+        },
+        {
+          "id": "presbyopia",
+          "rmsM": 0.00004332124014654205
+        },
+        {
+          "id": "myopicPresbyopia",
+          "rmsM": 0.000013334907234988887
+        },
+        {
+          "id": "highMyopicAstigmatism",
+          "rmsM": 0.00016853082634042435
+        }
+      ]
+    },
+    {
+      "id": "N03-dormant-correction-has-no-optical-effect",
+      "passed": true,
+      "measures": {
+        "presets": 9,
+        "exactPointAndPathEquality": true
+      }
+    },
+    {
+      "id": "N04-internal-cylinder-persists-and-rotates",
+      "passed": true,
+      "measures": {
+        "focalLinesM": [
+          0.023230597754846535,
+          0.02393142517214443
+        ],
+        "covarianceM2": [
+          1.0073792010634422e-10,
+          2.301095408750119e-13,
+          2.0677848912865185e-10
+        ]
+      }
+    },
+    {
+      "id": "N05-capacity-independent-of-static-refraction",
+      "passed": true,
+      "measures": {
+        "hyperopicResponseD": 1.7741788852316631,
+        "limitedResponseD": 0.5
+      }
+    },
+    {
+      "id": "N06-very-near-full-ray-domain",
+      "passed": true,
+      "measures": [
+        {
+          "id": "emmetropia",
+          "distanceM": 0.05,
+          "rmsM": 0.00034434098417480995
+        },
+        {
+          "id": "emmetropia",
+          "distanceM": 0.1,
+          "rmsM": 0.000170582628283201
+        },
+        {
+          "id": "emmetropia",
+          "distanceM": 0.135,
+          "rmsM": 0.00012548427286237127
+        },
+        {
+          "id": "emmetropia",
+          "distanceM": 0.2,
+          "rmsM": 0.00008359129912548021
+        },
+        {
+          "id": "lowMyopia",
+          "distanceM": 0.05,
+          "rmsM": 0.00032563648734580436
+        },
+        {
+          "id": "lowMyopia",
+          "distanceM": 0.1,
+          "rmsM": 0.00014796111812701127
+        },
+        {
+          "id": "lowMyopia",
+          "distanceM": 0.135,
+          "rmsM": 0.00010184707651273693
+        },
+        {
+          "id": "lowMyopia",
+          "distanceM": 0.2,
+          "rmsM": 0.00005901302654460134
+        },
+        {
+          "id": "moderateMyopia",
+          "distanceM": 0.05,
+          "rmsM": 0.0002940879750541737
+        },
+        {
+          "id": "moderateMyopia",
+          "distanceM": 0.1,
+          "rmsM": 0.00010980741329392883
+        },
+        {
+          "id": "moderateMyopia",
+          "distanceM": 0.135,
+          "rmsM": 0.00006198391204229206
+        },
+        {
+          "id": "moderateMyopia",
+          "distanceM": 0.2,
+          "rmsM": 0.000017599970373971225
+        },
+        {
+          "id": "highMyopia",
+          "distanceM": 0.05,
+          "rmsM": 0.00024261373017840825
+        },
+        {
+          "id": "highMyopia",
+          "distanceM": 0.1,
+          "rmsM": 0.00004757343137578911
+        },
+        {
+          "id": "highMyopia",
+          "distanceM": 0.135,
+          "rmsM": 0.000003627114959614842
+        },
+        {
+          "id": "highMyopia",
+          "distanceM": 0.2,
+          "rmsM": 0.00005016440041159726
+        },
+        {
+          "id": "hyperopia",
+          "distanceM": 0.05,
+          "rmsM": 0.00027408341493135235
+        },
+        {
+          "id": "hyperopia",
+          "distanceM": 0.1,
+          "rmsM": 0.00010908345904502889
+        },
+        {
+          "id": "hyperopia",
+          "distanceM": 0.135,
+          "rmsM": 0.00006626050823352676
+        },
+        {
+          "id": "hyperopia",
+          "distanceM": 0.2,
+          "rmsM": 0.000026482413107785317
+        },
+        {
+          "id": "astigmatism",
+          "distanceM": 0.05,
+          "rmsM": 0.0003400931991946982
+        },
+        {
+          "id": "astigmatism",
+          "distanceM": 0.1,
+          "rmsM": 0.00016933608070233267
+        },
+        {
+          "id": "astigmatism",
+          "distanceM": 0.135,
+          "rmsM": 0.00012521372543134813
+        },
+        {
+          "id": "astigmatism",
+          "distanceM": 0.2,
+          "rmsM": 0.00008451960729924534
+        },
+        {
+          "id": "presbyopia",
+          "distanceM": 0.05,
+          "rmsM": 0.0003323323643283816
+        },
+        {
+          "id": "presbyopia",
+          "distanceM": 0.1,
+          "rmsM": 0.00015902130078500844
+        },
+        {
+          "id": "presbyopia",
+          "distanceM": 0.135,
+          "rmsM": 0.00011403939942514367
+        },
+        {
+          "id": "presbyopia",
+          "distanceM": 0.2,
+          "rmsM": 0.00007225486586542094
+        },
+        {
+          "id": "myopicPresbyopia",
+          "distanceM": 0.05,
+          "rmsM": 0.0002811349492443298
+        },
+        {
+          "id": "myopicPresbyopia",
+          "distanceM": 0.1,
+          "rmsM": 0.00009733653256363836
+        },
+        {
+          "id": "myopicPresbyopia",
+          "distanceM": 0.135,
+          "rmsM": 0.00004963987610853889
+        },
+        {
+          "id": "myopicPresbyopia",
+          "distanceM": 0.2,
+          "rmsM": 0.000005486764079757498
+        },
+        {
+          "id": "highMyopicAstigmatism",
+          "distanceM": 0.05,
+          "rmsM": 0.0002240281558284014
+        },
+        {
+          "id": "highMyopicAstigmatism",
+          "distanceM": 0.1,
+          "rmsM": 0.000034259753934462175
+        },
+        {
+          "id": "highMyopicAstigmatism",
+          "distanceM": 0.135,
+          "rmsM": 0.000029939559100793412
+        },
+        {
+          "id": "highMyopicAstigmatism",
+          "distanceM": 0.2,
+          "rmsM": 0.00007234467503230078
+        }
+      ]
+    },
+    {
+      "id": "N07-near-projection-does-not-rewrite-scene",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "N08-matched-AB-and-reversible-removal",
+      "passed": true,
+      "measures": {
+        "automaticResponsesD": [
+          1.7741788852316631,
+          0
+        ]
+      }
+    },
+    {
+      "id": "N09-legacy-file-contract-and-validation",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "N10-near-correction-differs-from-original",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "R01-portable-image-pool-and-legacy",
+      "passed": true,
+      "measures": {
+        "deduplicatedScenes": 3,
+        "images": 2,
+        "maximumBytes": 80000000
+      }
+    },
+    {
+      "id": "R02-incomplete-procedural-rejected",
+      "passed": true,
+      "measures": {
+        "invalidCombinations": 12
+      }
+    },
+    {
+      "id": "R03-reflection-baseline-and-attenuators",
+      "passed": true,
+      "measures": [
+        {
+          "material": "cr39",
+          "uncoated": 0.9220911912699543,
+          "ar": 0.9716692883656214
+        },
+        {
+          "material": "trivex",
+          "uncoated": 0.914156937783438,
+          "ar": 0.9763728354412616
+        },
+        {
+          "material": "pc",
+          "uncoated": 0.8999373288139757,
+          "ar": 0.9834264715536626
+        },
+        {
+          "material": "mr8",
+          "uncoated": 0.8978767580283925,
+          "ar": 0.9843172702195971
+        },
+        {
+          "material": "mr7",
+          "uncoated": 0.8806627198535601,
+          "ar": 0.9906192529492405
+        },
+        {
+          "material": "mr174",
+          "uncoated": 0.8615747803256327,
+          "ar": 0.9955097256965957
+        }
+      ]
+    },
+    {
+      "id": "R04-optical-key-invalidation",
+      "passed": true,
+      "measures": {}
+    },
+    {
+      "id": "R05-surface-reference-and-locales",
+      "passed": true,
+      "measures": {}
+    }
+  ],
+  "inputs": {
+    "src/domain.js": "861806b21ef782cc1c5003fd1ab3ce3dd34c78c616a06e8db9e55dcc39c35218",
+    "src/optics.js": "29158c01a9949edd660f36719ebbf0d4a71b21e16d8317d043a2d14cfa1c6262",
+    "src/lens.js": "e5bbe51a2b1d29b7ac5ec7079f93656798b43518488f171d0aec30a6aac5ed1f",
+    "src/scene-office.js": "1b566aae15fa843eb7cd54227ea8d40b50a76915b1ec584df10515456dbb6f10",
+    "src/scene-office-art.js": "1f7297da9de70c40ee0a5192651788a76b18e41f5a268fe7ec9ce5b220366f29",
+    "src/scene-office-depth.js": "69ec3ec92416739fdde478dfe4b1e45196aa14814cd92f076840775a9b7b4fd6",
+    "src/scene-environments.js": "bb86d786bda6aec640d549be333b3cc9b8e74e7cca6c2a1631bd0058ec4bd817",
+    "src/scene.js": "eea11fbb1e87d6a5cd6e547a1bd4333aa575910e6b219610a1c6e15440f611dd",
+    "src/files.js": "8381ef5ed279fbb5de1365af284bb346e2c21823e5ef73ba8a299ffab68bcaff",
+    "src/render-light.js": "129825feaab69b1380bf4eee45034e432de161c633cb3bbb494afc5dd296e2bd",
+    "src/render-cpu.js": "7256a7f7fb0c2fbd3efd66d6351ce80dab3fbbc28485dcced166aeff80054ee0",
+    "src/render.js": "f7d59a030971fe5aa4b1c52dc2d61536d0238679570c13af0822558f18dc3b3e",
+    "src/locale.js": "c49a68d067595e910ba81de3de4ce69818dd1c427222fbfac0dc19320a398b05",
+    "src/ui.js": "d4a4374a841d07d0e7c1d041aadd19fb6a3c08ead7c0027a04809bde58509079",
+    "data/models.json": "a18a4bbd64c03a7c15affa8bb260abd484d62fcb2910c5ec8282667471e8eb00",
+    "data/materials.json": "3a7f727f717eaefeaec5540862e64fdbddd558c3762df78c920bf12accd7abff",
+    "data/sources.json": "64fd4844f62c921798b70b5587ea09ad9c82cf4a8a2c19c9e0c6d9687ce1bb88",
+    "data/office-art.json": "10344d97d87ff0ef67d588ad2aa902315383a9f680e1cf822009a0b751c44440",
+    "data/office-depth.json": "28321d95981b0c47b3b8e97c5d458cd7cd50aa9723900a2346a9663ad5cae7e6",
+    "data/night-road.json": "21f674300ab40714dd809a5029fd1022e3367bb960d67c109aaec342b638602b",
+    "data/night-depth.json": "70de40f71577d47692f6c4c5ca5324bc4374eaafbc2e4ed465d7242d8bf96333",
+    "src/media/workshop-v3/master.png": "09301a3309669f021f6cd41b046370ce6fc21c554141a820911e78ecc648c0f6",
+    "src/media/night-road-v1/master.png": "ea9496ec4340ed1929c052573c4d46a63e17f0726b0487b1db019aa58b1965ec",
+    "tests/numeric.cjs": "9a2c4f622437c18c2003106fb06593db3c0ddcb9d647565cb1a0f49e5181640b",
+    "tests/repair-numeric.cjs": "4cd7fa2115e3154f8ac4847a0faad2bb6b3114f073709163aec4517e67c1abec",
+    "tests/browser.cjs": "f28d6cab18b8faaf935b64c4a1c1ee28dbfd7d1ab5f1e14de72894e149be6933",
+    "tests/repair-browser.cjs": "49898337deff3633f860bbc0ad889100656082bc02f4fd3f469acb438f61bef4"
+  }
+}

@@ -1,0 +1,34 @@
+'use strict';
+const {Host,ROOT,OUT}=require('./host.cjs');
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const guard=fs.readFileSync(path.join(ROOT,'desktop/src-tauri/src/close-guard.js'),'utf8');
+const h=new Host('native'),r={checks:[]};let settings;
+(async()=>{try{
+ await h.start();await h.onboarding();await h.eval('AfterimageNative.preferences.flush()');
+ settings=path.join(h.res.profile,'savedat/settings.json');
+ const slot=await h.eval('LAB.shell.status().slotId');
+ const save=path.join(h.res.profile,'savedat/saves',slot+'.json'),before=fs.readFileSync(save);
+ const old=fs.readFileSync(settings);
+ // Windows chmod removes the write attribute on this driver's own file only.
+ fs.chmodSync(settings,0o444);
+ await h.eval('LAB.locale.set("en")');
+ await h.wait('!AfterimageNative.preferences.status().busy&&!!AfterimageNative.preferences.status().error');
+ assert.equal(await h.eval('AfterimageNative.preferences.status().dirty'),true);
+ assert.deepEqual(fs.readFileSync(settings),old);
+ assert.deepEqual(fs.readFileSync(save),before);
+ assert.equal(await h.eval('document.getElementById("afterimage-preference-storage").hidden'),false);
+ assert.match(await h.eval('document.getElementById("afterimage-preference-storage").textContent'),/Preferences could not be saved/i);
+ await h.shot('settings-write-refused');
+ assert.equal(await h.eval(guard),2);await h.oneWindow('cancel unsaved preferences after write refusal');
+ r.checks.push('actual Windows read-only settings preserve old settings and saves, show error and retain close protection');
+ fs.chmodSync(settings,0o666);
+ await h.click('#afterimage-preference-storage button');
+ await h.wait('!AfterimageNative.preferences.status().busy&&!AfterimageNative.preferences.status().dirty&&!AfterimageNative.preferences.status().error');
+ assert.equal(JSON.parse(fs.readFileSync(settings,'utf8')).values.language,'en');
+ assert.deepEqual(fs.readFileSync(save),before);
+ assert.equal(await h.eval(guard),1);
+ assert.equal(fs.existsSync(path.join(h.res.profile,'savedat/meta/pending.json')),false);
+ r.checks.push('retry completes journal and clears dirty only after native acknowledgement');
+ assert.deepEqual(h.errors,[]);r.passed=true;
+}catch(e){r.failure=e.stack;console.error(e.stack);process.exitCode=1;
+}finally{if(settings&&fs.existsSync(settings))fs.chmodSync(settings,0o666);r.errors=h.errors;r.cleanup=await h.finish(r.passed?'passed':'failed');fs.writeFileSync(path.join(OUT,'native-settings-failure.json'),JSON.stringify(r,null,2));}})();

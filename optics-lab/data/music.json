@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "rainy-june",
+      "title": "Nenastny Iyun (Rainy June)",
+      "author": "Alexandr Zhelanov",
+      "defaultSection": "menu-page",
+      "sources": [
+        {
+          "file": "src/media/music/rainy-june.ogg",
+          "mime": "audio/ogg",
+          "sha256": "f49eeac80a28c09a4a23c9f24d5141f9bd3b22fc9038e1f421d8f60d3e51231b",
+          "bytes": 2697001
+        }
+      ],
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://opengameart.org/content/nenastny-iyun-rainy-june",
+      "attributionUrl": "https://www.youtube.com/@AlexandrZhelanovsMusic",
+      "modification": "WAV transcoded to Ogg Vorbis quality 5; no edit, trim or gain change.",
+      "original": {
+        "file": "../BGM/nenastny_iyun.wav",
+        "sha256": "022e9a82ec47d6ab75c6d86e4e39e1f9f1715f2d46c8249a8dbb94f0a57cabe6",
+        "bytes": 40284900
+      },
+      "credits": {
+        "artistUrl": "https://www.youtube.com/c/AlexandrZhelanovsMusic",
+        "converted": true
+      }
+    },
+    {
+      "id": "neon-drive",
+      "title": "Neon Drive – Retro Synth Game Music",
+      "author": "HitCtrl",
+      "defaultSection": "simulations-page",
+      "sources": [
+        {
+          "file": "src/media/music/neon-drive.ogg",
+          "mime": "audio/ogg",
+          "sha256": "f6344597f088c916376c4c0ced15c00775d162a18771a3cef16a13d47ba23882",
+          "bytes": 2948463
+        }
+      ],
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourceUrl": "https://opengameart.org/content/neon-drive-retro-synth-game-music",
+      "attributionUrl": "",
+      "modification": "WAV transcoded to Ogg Vorbis quality 5; no edit, trim or gain change.",
+      "original": {
+        "file": "../BGM/neon_drive_-_retro_synth_game_music.wav",
+        "sha256": "6506e047a220a8ed2d716279da6947bbf929ab8550d0bb284cb87d4f5264585d",
+        "bytes": 28224044
+      },
+      "credits": {
+        "composer": "Hitctrl",
+        "attribution": "HitCtrl Game Music",
+        "converted": true
+      }
+    },
+    {
+      "id": "speedier-than-photons",
+      "title": "Speedier Than Photons",
+      "author": "Joth",
+      "defaultSection": "optical",
+      "sources": [
+        {
+          "file": "src/media/music/Speedier Than Photons.mp3",
+          "mime": "audio/mpeg",
+          "sha256": "6defd6a92118adce94bb5cfdba37938540333d28199513717d50692531fdbd88",
+          "bytes": 2047916
+        }
+      ],
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://opengameart.org/content/speedier-than-photons",
+      "attributionUrl": "",
+      "modification": "Unmodified audio bytes.",
+      "original": {
+        "file": "../BGM/Speedier Than Photons.mp3",
+        "sha256": "6defd6a92118adce94bb5cfdba37938540333d28199513717d50692531fdbd88",
+        "bytes": 2047916
+      },
+      "credits": {
+        "title": "Speedier than Photons",
+        "artistUrl": "https://opengameart.org/users/joth"
+      }
+    },
+    {
+      "id": "vaporware",
+      "title": "Vaporware",
+      "author": "The Cynic Project",
+      "defaultSection": "garden-page",
+      "sources": [
+        {
+          "file": "src/media/music/003_Vaporware_2.mp3",
+          "mime": "audio/mpeg",
+          "sha256": "1697fa1b7ed6f3fe1eca4daa4f9d1a2eb3db8fe40a0f3c283529ab47e57b5b38",
+          "bytes": 6604773
+        }
+      ],
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://opengameart.org/content/calm-piano-1-vaporware",
+      "attributionUrl": "https://cynicmusic.com/",
+      "modification": "Unmodified audio bytes.",
+      "original": {
+        "file": "../BGM/003_Vaporware_2.mp3",
+        "sha256": "1697fa1b7ed6f3fe1eca4daa4f9d1a2eb3db8fe40a0f3c283529ab47e57b5b38",
+        "bytes": 6604773
+      },
+      "credits": {
+        "title": "Vaporware (Calm Piano 1)",
+        "attribution": "The Cynic Project / cynicmusic.com / pixelsphere.org"
+      }
+    }
+  ]
+}

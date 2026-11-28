@@ -1,0 +1,6 @@
+{
+  "source": "tauri 2.12.5 crate: scripts/bundle.global.js",
+  "url": "https://github.com/tauri-apps/tauri",
+  "sha256": "a3b7a940291799a812e00653bc3ddbe087063627bffa9d8d97a4e33debe9e358",
+  "usage": "Official JS API enclosed in private native initialization closure; only three constrained bridge functions exposed."
+}

@@ -1,0 +1,30 @@
+{
+  "saveVersion": 1,
+  "storyId": "le9000_garden",
+  "contentVersion": "1.3.1",
+  "hasVisitedGarden": true,
+  "cursor": {
+    "nodeId": "ENTRY_FIRST",
+    "lineIndex": 1,
+    "phase": "lineReady"
+  },
+  "readNodeIds": [],
+  "completedTopicIds": [],
+  "logs": [
+    {
+      "kind": "line",
+      "nodeId": "ENTRY_FIRST",
+      "lineIndex": 0
+    },
+    {
+      "kind": "line",
+      "nodeId": "ENTRY_FIRST",
+      "lineIndex": 1
+    }
+  ],
+  "preferences": {
+    "typing": true,
+    "muted": true,
+    "volume": 0.35
+  }
+}

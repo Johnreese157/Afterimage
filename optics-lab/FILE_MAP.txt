@@ -1,0 +1,69 @@
+OPTICS LAB — independent maintenance map, 2026-11-01
+spec/: read-only copy of all ten files from the user's execution pack.
+Pack SHA256: 4a84c56fbed1bed348a0b9bc16bcd83cbebf97f4c6944b908ab23034fc862b31
+Original parent entry SHA256:
+fa03d8b9cca4f59b802243b9f6ecf4b73f71262600b4f933fce632a98899e354
+Rollback ref: refs/backup/20261101-before-optics-lab (worktree not reset).
+
+src/domain.js: input schema, SI units, state revisions, immutable A/B snapshots.
+src/optics.js: paraxial reference, conic/Snell tracing, accommodation, PSF/provenance.
+src/lens.js: surfaces, prescription/geometry constraints, volume, material effects.
+src/scene.js: source artwork, imported image/depth, calibration, projection.
+src/render.js: shared LUT, linear-light GPU/CPU optical effects, resource release.
+src/ui.js: controls, OL01–05, explanations, diagrams, imports/exports, comparisons.
+src/locale.js: Chinese, British English and Japanese text.
+src/styles.css + shell.html: responsive application and three theme tokens.
+data/models.json: authoritative model registry (MODEL_REGISTRY logical role).
+data/materials.json: six named material records with missing data marked explicitly.
+data/sources.json: scientific references, page/table locators and access date.
+
+tools/build.py: deterministic single HTML, embedded code/data, no npm or CDN.
+tools/package.py: hash-gated independent source ZIP and bounded test harness.
+tools/check_package.py: fresh managed extraction, rebuild and offline acceptance.
+tests/load.cjs + numeric.cjs: 53 analytic/numerical/property acceptance groups.
+tests/browser.cjs: 42 real offline Edge acceptance groups and screenshots.
+tests/eye-view.cjs: 8 focused eye-view interaction/geometry/layout groups.
+audits/20261101-eye-view: eye-view screenshots, 54-case before/after numerical comparison and hash-bound report.
+evidence/numeric.json, browser.json: current hash-bound verification evidence.
+evidence/*.png: retained visual evidence; failure-* are diagnosis, not acceptance.
+evidence/navarro-mirror-challenge.html: failed PDF retrieval, not scientific proof.
+dist/OPTICS-LAB.html + manifest.json: independent offline user entry and identity.
+dist/OPTICS-LAB-source.zip: complete independent source/HTML/evidence package.
+README.md: three-language quick start, maintenance, JSON scene contract, licensing.
+DECISIONS.txt: assumptions, provenance discrepancy and implementation choices.
+VALIDATION_REPORT.md: REQ mapping, actual test coverage and unverified environments.
+HANDOFF.txt + IMPLEMENTATION_STATUS.json: final status and remaining limitations.
+
+Commands (this directory):
+python tools/build.py
+node tests/numeric.cjs
+node tests/browser.cjs
+python tools/package.py
+
+Test-only support: repository source/artifacts*.py and tests/browser-*.cjs.
+Independent ZIP includes a copy under test-support; not shipped into application.
+Disposable profiles/downloads/extraction are resource-managed. Evidence persists.
+User experiment JSON is outside disposable test scope and is never auto-deleted.
+
+Parent integration only:
+source/src/shell.html: ordinary menu link 06; settings/support/garden 07/08/09.
+source/src/locale-data.js + locale-ja.js: new entry wording.
+source/tests/garden-browser.cjs: real new-tab navigation and numbering regression.
+source/build.py: copy independent dist to source/release/optics-lab/dist.
+source/package.py: gate/package independent bytes and evidence alongside parent.
+source/OPTICS-LAB.md: parent-facing maintenance note.
+No parent device, player, session, optical or teaching algorithm is imported.
+
+裸眼增量：NAKED-EYE.md；默认正视裸眼，九预设，5–20 cm独立目标，固定条件矫正对照；schema 2继续读取旧 schema 1。回滚备份为 ../backups/OPTICS-LAB-before-naked-eye-20261101.zip。
+
+2026-11-03 structural eye upgrade (current additive architecture)
+data/structural-eye.json: explicit defaults, ranges, units, increments and teaching boundary.
+src/eye-model.js: biconic compiler, analytic normals/intersections, aperture/separation checks, response domain.
+src/eye-refraction.js: 4x4 paraxial transport, baseline Rx and uncoupled cardinal planes.
+src/structural-experiments.js: 13 controlled experiment state sequences; no second Store.
+src/structural-copy.js / structural-learning-copy.js: trilingual functional and guide text.
+src/learning-view.js: accepted-result predicates and bounded experiment evidence records.
+tests/structural-eye.cjs / structural-combinations.cjs: structural numerical acceptance.
+tests/reference-regression.cjs / upgrade-baseline.cjs: frozen pre-upgrade numerical/browser reference.
+audits/20261103-structural-eye-upgrade/: current tests, fixtures, screenshots and reports.
+Rollback: backup/optical-structural-20261103 (5a7fb4fd0bec10298f63dfd01dca6f9f59110cbb).

@@ -1,0 +1,13 @@
+{
+  "three": "0.180.0",
+  "esbuild": "0.25.11",
+  "source": "https://www.npmjs.com/package/three/v/0.180.0",
+  "inputs": {
+    "entry.js": "3686ddee4537942b85745edc1228bbe4b56c03cef9c70fa98ec192c815da1c6b",
+    "build.cjs": "50352ad52eef36e3dee96daa8ed6d815f4e58431963bd935a13832a1dab147b5",
+    "package.json": "f4db5a6a6d90ef2b63ac4fca3cba6c7b9cebc824def34ca61bb00390fba18652",
+    "package-lock.json": "9ccca8a88704c73c0ae61e75fb235117bfc3910809b4e034f774dee4616fb592",
+    "THREE-LICENSE.txt": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+    "three-runtime.js": "c685759c0bbab10af7504190efad8c5c22c816f596b76d424a3468e5b1557c43"
+  }
+}

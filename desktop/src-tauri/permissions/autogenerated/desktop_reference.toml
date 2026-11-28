@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-desktop-reference"
+description = "Enables the desktop_reference command without any pre-configured scope."
+commands.allow = ["desktop_reference"]
+
+[[permission]]
+identifier = "deny-desktop-reference"
+description = "Denies the desktop_reference command without any pre-configured scope."
+commands.deny = ["desktop_reference"]

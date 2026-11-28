@@ -1,0 +1,37 @@
+{
+  "product": "Afterimage",
+  "version": "1.0.0",
+  "platform": "windows-x64",
+  "tag": "desktop-v1.0.0",
+  "sourceSnapshotRevision": "2bd1e2da343c13b38601ba0a0e4d54546519cdce",
+  "productGitRevision": "f025125f3199752f07f41040e960ba204c8341fc",
+  "releaseVerificationRevision": "30c0de902b400130514e7e4b117188292f6c6880",
+  "package": {
+    "bytes": 47323492,
+    "sha256": "b664f2edb03e7c3367de2de09d7bfdbf54b4fc407e9232ce11fea3b5d592855e",
+    "files": [
+      "Afterimage.exe",
+      "README.txt",
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "name": "Afterimage-1.0.0-windows-x64.zip"
+  },
+  "executableInPackage": {
+    "name": "Afterimage.exe",
+    "bytes": 53380608,
+    "sha256": "8b375d945763a4578156b0136c81c3b1715f6174c19574e77c889e3a1a247edc"
+  },
+  "documentsInPackage": {
+    "README.txt": "5f2fe4b1506e0d201ca2cb62520201b43b04698bc32c0e3616e19cb41d2707f6",
+    "LICENSE.txt": "588b03be97916d513cfd75e3ae07eae2df8f7e7a6624b3c2e1c1b0533402ac93",
+    "THIRD_PARTY_NOTICES.txt": "864d43bb3876c16ce495a411c3b1614019cd157e463e7f9256ce932224f02047"
+  },
+  "independentHtml": {
+    "FE-100-LAB-v1.0.0.html": "1269ef97671abe450a626343aba7bb447ac0f092f3912a66478c8e94bded6094",
+    "optics-lab/dist/OPTICS-LAB.html": "687c6979b2127e3f8c79a745d7cd231ef9820e5faab2185a9dff81213d3c5149"
+  },
+  "webview2": "Required; preinstalled; not bundled",
+  "signature": "Unsigned",
+  "provenanceNote": "The source and validation revisions refer to retained private development history; they are not ancestors of the curated public repository. The public tag identifies its own snapshot commit. The ZIP is the original tested artifact, not rebuilt for GitHub."
+}

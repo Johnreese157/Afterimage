@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "applicationVersion": "1.0.0",
+  "date": "2026-11-03",
+  "phase": "G7-structural-eye-upgrade",
+  "status": "complete-with-documented-model-boundaries",
+  "scope": "Independent Optical Lab and host navigation association",
+  "release": {
+    "path": "dist/OPTICS-LAB.html",
+    "sha256": "3e3fa262b3a4d8480cc75767b1513f8128e4fd53b5d9b8d3778b6c3f5e28679c",
+    "bytes": 8437317
+  },
+  "stateSchema": 4,
+  "imagePoolContainerSchema": 3,
+  "eyeModels": [
+    "reference-v1",
+    "structural-v2"
+  ],
+  "rollback": {
+    "ref": "backup/optical-structural-20261103",
+    "commit": "5a7fb4fd0bec10298f63dfd01dca6f9f59110cbb"
+  },
+  "requirements": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16"
+  ],
+  "newExperiments": [
+    "X01",
+    "X02",
+    "X03",
+    "X04",
+    "X05",
+    "X06",
+    "X07",
+    "X08",
+    "X09",
+    "X10",
+    "X11",
+    "X12",
+    "X13"
+  ],
+  "report": "audits/20261103-structural-eye-upgrade/README.md",
+  "evidence": "audits/20261103-structural-eye-upgrade/delivery.json",
+  "inputReuseChain": "audits/20261103-structural-eye-upgrade/final-input-chain.json",
+  "history": "audits/20261103-structural-eye-upgrade/prior-implementation-status.json",
+  "notCertified": [
+    "host full suite",
+    "new source ZIP",
+    "other browsers/hardware",
+    "clinical prediction",
+    "independent native-language review"
+  ],
+  "buildCommands": [
+    "python tools/build.py"
+  ],
+  "verification": "Full module regression followed by affected-entry retries; final presentation changes use the recorded input-hash chain, not an invented last-hash full run."
+}

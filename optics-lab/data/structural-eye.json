@@ -1,0 +1,15 @@
+{
+ "id":"structural-v2","version":"1.0","reference":"NAV1985 / NAV-CHECK",
+ "definition":"Centred biconic four-interface extension of the existing reference eye. Ranges are supported teaching inputs, not population normal ranges. Local tangent retinal receiver; uniform virtual entrance pupil.",
+ "accommodation":"Apply the existing reference eye's accommodation increments to the entered relaxed base. This extension to arbitrary bases is an educational approximation, not a physiological fit.",
+ "fields":{
+  "structAxialM":[0.024003976263645477,0.021,0.029,0.00005],
+  "structCorneaFrontXM":[0.00772,0.0068,0.009,0.00005],"structCorneaFrontYM":[0.00772,0.0068,0.009,0.00005],"structCorneaFrontQ":[-0.26,-1,0.5,0.05],
+  "structCorneaBackXM":[0.0065,0.0058,0.008,0.00005],"structCorneaBackYM":[0.0065,0.0058,0.008,0.00005],"structCorneaBackQ":[0,-1,0.5,0.05],
+  "structCorneaAxisRad":[0,0,3.141592653589793,0.017453292519943295],"structCorneaThicknessM":[0.00055,0.0004,0.0008,0.00001],"structChamberM":[0.00305,0.002,0.004,0.00005],
+  "structLensFrontXM":[0.0102,0.008,0.014,0.00005],"structLensFrontYM":[0.0102,0.008,0.014,0.00005],"structLensFrontQ":[-3.1316,-5,-1,0.05],
+  "structLensBackXM":[-0.006,-0.008,-0.005,0.00005],"structLensBackYM":[-0.006,-0.008,-0.005,0.00005],"structLensBackQ":[-1,-3,-0.5,0.05],
+  "structLensAxisRad":[0,0,3.141592653589793,0.017453292519943295],"structLensThicknessM":[0.004,0.003,0.005,0.00005],"structLensIndex":[1.42,1.40,1.44,0.001]
+ },
+ "validity":"Both principal biconic radii and full declared central aperture are checked, including radial extrema of layer separation. Invalid combinations are rejected even when individual values lie in range. Corneal optical semi-aperture 5.5 mm, crystalline 4 mm; outer crystalline closure is schematic. Accommodation uses the continuous valid component containing zero, up to 10 D and the selected capacity."
+}

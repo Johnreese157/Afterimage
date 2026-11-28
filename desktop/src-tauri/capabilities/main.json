@@ -1,0 +1,7 @@
+{
+  "identifier": "main-desktop-settings",
+  "description": "Only the local main window may use display/close operations, fixed-root savedat and settings commands, or open explicit references. Save commands additionally require the main archive document.",
+  "windows": ["main"],
+  "local": true,
+  "permissions": ["allow-desktop-display", "allow-desktop-close", "allow-desktop-reference", "allow-desktop-locale", "allow-desktop-close-wait", "allow-desktop-close-response", "allow-desktop-storage", "allow-desktop-settings"]
+}

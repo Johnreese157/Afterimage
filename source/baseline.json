@@ -1,0 +1,20 @@
+{
+  "source": "LE-9000-LAB-v0.6.0.html",
+  "library_file_id": "libfile_9e11bd24626c8191bfe58649ff81775c",
+  "version": 5,
+  "sha256": "9ed5ef9dfcb38756ce9a2aadaedd8b5b5e09237e82db641e361f0752df4248be",
+  "bytes": 603043,
+  "modules": [
+    "curves",
+    "data",
+    "machining",
+    "workorders",
+    "engine",
+    "session",
+    "practice",
+    "diagrams",
+    "assessment",
+    "app"
+  ],
+  "method": "Split original embedded modules without changing their contents; incremental fixes follow."
+}

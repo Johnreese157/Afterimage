@@ -1,0 +1,352 @@
+{
+  "version": 2,
+  "description": "Content-based development checkpoints with explicit impact ownership. Full release inventory and acceptance remain unchanged.",
+  "docsOnly": [
+    "CHANGELOG.md",
+    "source/CHANGELOG.md",
+    "VERIFICATION-POLICY.md",
+    "source/VERIFICATION-POLICY.md",
+    "DEPENDENCY-AUDIT-2026-10-26.md"
+  ],
+  "full": [
+    "AGENTS.md",
+    ".gitattributes",
+    ".gitignore",
+    "source/*.py",
+    "source/*.cjs",
+    "source/project.json",
+    "source/baseline.json",
+    "source/verification-policy.json",
+    "source/baseline/**",
+    "source/tests/test_*.py",
+    "source/tests/fixtures/**",
+    "source/tests/load.cjs",
+    "source/tests/dom-harness.cjs"
+  ],
+  "rules": [
+    {
+      "paths": [
+        "source/tests/player-progress.cjs"
+      ],
+      "suites": [
+        "player-progress",
+        "player-browser"
+      ]
+    },
+    {
+      "paths": [
+        "source/src/lcd.js",
+        "source/src/locale-ui.js",
+        "source/src/locale-data.js",
+        "source/src/locale-ja.js",
+        "source/src/locale.js"
+      ],
+      "suites": [
+        "$browser",
+        "lcd-flow",
+        "lcd-profile",
+        "lcd-processes",
+        "menu-completion",
+        "locale",
+        "ui-integration",
+        "manual-audit"
+      ]
+    },
+    {
+      "paths": [
+        "source/src/styles.css",
+        "source/src/shell.html"
+      ],
+      "suites": [
+        "$browser",
+        "ui-integration"
+      ]
+    },
+    {
+      "paths": [
+        "source/tests/browser.cjs",
+        "source/tests/onboarding-browser.cjs",
+        "source/tests/browser-handshake.cjs"
+      ],
+      "suites": [
+        "$browser"
+      ]
+    },
+    {
+      "paths": [
+        "source/src/workspace.js"
+      ],
+      "suites": [
+        "workspace-browser",
+        "shell-browser",
+        "visual-layout",
+        "themes-browser",
+        "locale-browser",
+        "workorder-layout",
+        "learning-layout",
+        "workflow-sticky",
+        "release-journey",
+        "ui-integration",
+        "handling-browser",
+        "handling-process-browser",
+        "tracing-browser",
+        "guidance-browser",
+        "learning",
+        "demos-browser",
+        "async-browser",
+        "security-browser"
+      ]
+    },
+    {
+      "paths": [
+        "source/src/handling-view.js"
+      ],
+      "suites": [
+        "handling-browser",
+        "handling-order-browser",
+        "handling-process-browser",
+        "maintenance-browser",
+        "workspace-browser",
+        "themes-browser",
+        "locale-browser",
+        "visual-layout",
+        "render-efficiency",
+        "ui-integration"
+      ]
+    },
+    {
+      "paths": [
+        "source/src/tracing-view.js"
+      ],
+      "suites": [
+        "tracing-browser",
+        "workspace-browser",
+        "themes-browser",
+        "locale-browser",
+        "visual-layout",
+        "render-efficiency",
+        "ui-integration"
+      ]
+    },
+    {
+      "paths": [
+        "source/src/maintenance-view.js"
+      ],
+      "suites": [
+        "maintenance-browser",
+        "workspace-browser",
+        "themes-browser",
+        "locale-browser",
+        "visual-layout",
+        "ui-integration"
+      ]
+    },
+    {
+      "paths": [
+        "source/src/step-guide.js"
+      ],
+      "suites": [
+        "step-guide",
+        "step-guide-browser"
+      ]
+    },
+    {
+      "paths": [
+        "source/src/step-guide-view.js"
+      ],
+      "suites": [
+        "step-guide-browser",
+        "player-browser",
+        "locale-browser",
+        "workspace-browser"
+      ]
+    }
+  ],
+  "suiteEntries": {
+    "async-browser": "source/tests/async-browser.cjs",
+    "async-state": "source/tests/async-state.cjs",
+    "bevel-adjustment": "source/tests/bevel-adjustment.cjs",
+    "bevel-adjustment-browser": "source/tests/bevel-adjustment-browser.cjs",
+    "demos": "source/tests/demos.cjs",
+    "demos-advanced": "source/tests/demos-advanced.cjs",
+    "demos-advanced-browser": "source/tests/demos-advanced-browser.cjs",
+    "demos-browser": "source/tests/demos-browser.cjs",
+    "diagrams": "source/tests/diagrams.cjs",
+    "diagrams-browser": "source/tests/diagrams-browser.cjs",
+    "edge-browser": "source/tests/browser.cjs",
+    "geometry-evidence": "source/tests/geometry-evidence.cjs",
+    "geometry-evidence-browser": "source/tests/geometry-evidence-browser.cjs",
+    "groove-assessment": "source/tests/groove-assessment.cjs",
+    "guidance": "source/tests/guidance.cjs",
+    "guidance-browser": "source/tests/guidance-browser.cjs",
+    "handling-browser": "source/tests/handling-browser.cjs",
+    "handling-order": "source/tests/handling-order.cjs",
+    "handling-order-browser": "source/tests/handling-order-browser.cjs",
+    "handling-process-browser": "source/tests/handling-process-browser.cjs",
+    "lcd-flow": "source/tests/lcd-flow.cjs",
+    "lcd-flow-browser": "source/tests/lcd-flow-browser.cjs",
+    "lcd-menu-browser": "source/tests/lcd-menu-browser.cjs",
+    "lcd-processes": "source/tests/lcd-processes.cjs",
+    "lcd-processes-browser": "source/tests/lcd-processes-browser.cjs",
+    "lcd-profile": "source/tests/lcd-profile.cjs",
+    "lcd-profile-browser": "source/tests/lcd-profile-browser.cjs",
+    "learning": "source/tests/learning.cjs",
+    "learning-layout": "source/tests/learning-layout.cjs",
+    "lifecycle": "source/tests/lifecycle.cjs",
+    "locale": "source/tests/locale.cjs",
+    "locale-browser": "source/tests/locale-browser.cjs",
+    "maintenance": "source/tests/maintenance.cjs",
+    "maintenance-browser": "source/tests/maintenance-browser.cjs",
+    "manual-audit": "source/tests/manual-audit.cjs",
+    "menu-completion": "source/tests/menu-completion.cjs",
+    "menu-completion-browser": "source/tests/menu-completion-browser.cjs",
+    "panel-alignment": "source/tests/panel-alignment.cjs",
+    "player-progress": "source/tests/player-progress.cjs",
+    "player-storage": "source/tests/player-storage.cjs",
+    "player-browser": "source/tests/player-browser.cjs",
+    "polishing": "source/tests/polishing.cjs",
+    "polishing-browser": "source/tests/polishing-browser.cjs",
+    "power-cycle": "source/tests/power-cycle.cjs",
+    "power-cycle-browser": "source/tests/power-cycle-browser.cjs",
+    "rc-closure": "source/tests/rc-closure.cjs",
+    "rc-closure-browser": "source/tests/rc-closure-browser.cjs",
+    "readability": "source/tests/readability-browser.cjs",
+    "regression": "source/tests/regression.cjs",
+    "release-journey": "source/tests/release-journey-browser.cjs",
+    "render-efficiency": "source/tests/render-efficiency-browser.cjs",
+    "render-projections": "source/tests/render-projections-browser.cjs",
+    "repair-style": "source/tests/repair-style-browser.cjs",
+    "save-system": "source/tests/save-system.cjs",
+    "security": "source/tests/security.cjs",
+    "security-browser": "source/tests/security-browser.cjs",
+    "shell-browser": "source/tests/shell-browser.cjs",
+    "size-adjustment": "source/tests/size-adjustment.cjs",
+    "size-adjustment-browser": "source/tests/size-adjustment-browser.cjs",
+    "themes-browser": "source/tests/themes-browser.cjs",
+    "tracing": "source/tests/tracing.cjs",
+    "tracing-browser": "source/tests/tracing-browser.cjs",
+    "ui-integration": "source/tests/ui-integration.cjs",
+    "visual-layout": "source/tests/visual-layout-browser.cjs",
+    "workflow-sticky": "source/tests/workflow-sticky-browser.cjs",
+    "workorder-layout": "source/tests/workorder-layout.cjs",
+    "workspace-browser": "source/tests/workspace-browser.cjs",
+    "step-guide": "source/tests/step-guide.cjs",
+    "step-guide-browser": "source/tests/step-guide-browser.cjs",
+    "garden": "source/tests/garden.cjs",
+    "garden-browser": "source/tests/garden-browser.cjs",
+    "learning-tools": "source/tests/learning-tools.cjs",
+    "learning-tools-browser": "source/tests/learning-tools-browser.cjs"
+  },
+  "regions": [
+    {
+      "path": "source/src/styles.css",
+      "start": "\n.top-nav {",
+      "end": "\n.theme-preview {",
+      "suites": [
+        "workspace-browser",
+        "shell-browser",
+        "visual-layout",
+        "themes-browser",
+        "locale-browser",
+        "workorder-layout",
+        "learning-layout",
+        "workflow-sticky",
+        "release-journey",
+        "ui-integration"
+      ]
+    },
+    {
+      "path": "source/src/styles.css",
+      "start": "\n.workspace-toolbar{",
+      "end": "\n.workspace-grid{",
+      "suites": [
+        "workspace-browser",
+        "shell-browser",
+        "visual-layout",
+        "themes-browser",
+        "locale-browser",
+        "workorder-layout",
+        "learning-layout",
+        "workflow-sticky",
+        "release-journey",
+        "ui-integration"
+      ]
+    },
+    {
+      "path": "source/src/styles.css",
+      "start": "\n@media(max-width:1099px){\n  .site-header,",
+      "end": "\n@media(max-width:700px){",
+      "suites": [
+        "workspace-browser",
+        "shell-browser",
+        "visual-layout",
+        "themes-browser",
+        "locale-browser",
+        "workorder-layout",
+        "learning-layout",
+        "workflow-sticky",
+        "release-journey",
+        "ui-integration"
+      ]
+    },
+    {
+      "path": "source/src/shell.html",
+      "start": "    <nav class=\"top-nav\"",
+      "end": "  </header>",
+      "suites": [
+        "workspace-browser",
+        "shell-browser",
+        "visual-layout",
+        "themes-browser",
+        "locale-browser",
+        "workorder-layout",
+        "learning-layout",
+        "workflow-sticky",
+        "release-journey",
+        "ui-integration"
+      ]
+    },
+    {
+      "path": "source/src/app.js",
+      "start": "  workspaceUI=LAB.workspace.create({",
+      "end": "  // Live labels bypass DOM translation;",
+      "suites": [
+        "workspace-browser",
+        "shell-browser",
+        "visual-layout",
+        "themes-browser",
+        "locale-browser",
+        "workorder-layout",
+        "learning-layout",
+        "workflow-sticky",
+        "release-journey",
+        "ui-integration",
+        "handling-browser",
+        "handling-process-browser",
+        "tracing-browser",
+        "guidance-browser",
+        "learning",
+        "demos-browser",
+        "async-browser",
+        "security-browser"
+      ]
+    },
+    {
+      "path": "source/src/workspace.js",
+      "start": "    const menus=el('nav','workspace-menus',bar);",
+      "end": "    const status=el('div','workspace-status',flowGroup)",
+      "suites": [
+        "workspace-browser",
+        "shell-browser",
+        "visual-layout",
+        "themes-browser",
+        "locale-browser",
+        "workorder-layout",
+        "learning-layout",
+        "workflow-sticky",
+        "release-journey",
+        "ui-integration"
+      ]
+    }
+  ]
+}

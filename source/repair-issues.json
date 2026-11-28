@@ -1,0 +1,270 @@
+{
+  "targetSha256": "4d1c2661024d3a7662b17eaacb704a758575e7a19ea45f741fdc3aa2e3f948b9",
+  "displayVersion": "0.9.0",
+  "replayVersion": 20,
+  "automatedVerificationComplete": false,
+  "verificationComplete": false,
+  "verificationScope": "automatic regression and clean unpack; manual/multi-browser acceptance remains unverified",
+  "issues": [
+    {
+      "id": "FIX-01",
+      "title": "身份和原样基线",
+      "classification": "CONFIRMED",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "static-checks"
+      ]
+    },
+    {
+      "id": "FIX-02",
+      "title": "重启原子性",
+      "classification": "CONFIRMED",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "power-cycle",
+        "power-cycle-browser"
+      ]
+    },
+    {
+      "id": "FIX-03",
+      "title": "关联生命周期",
+      "classification": "CONFIRMED",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "lifecycle",
+        "async-state",
+        "async-browser",
+        "tracing",
+        "demos",
+        "demos-advanced"
+      ]
+    },
+    {
+      "id": "FIX-04",
+      "title": "历史规则显式迁移（含真实 17/18 样本）",
+      "classification": "CONFIRMED",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "power-cycle",
+        "regression"
+      ]
+    },
+    {
+      "id": "FIX-05",
+      "title": "输入及 CSP 安全加固",
+      "classification": "HARDENING",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "security",
+        "security-browser",
+        "static-checks"
+      ]
+    },
+    {
+      "id": "FIX-06",
+      "title": "限定控件差量渲染",
+      "classification": "CONFIRMED",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "render-projections",
+        "render-efficiency",
+        "handling-process-browser",
+        "tracing-browser"
+      ]
+    },
+    {
+      "id": "FIX-07",
+      "title": "格式化、契约及有限解耦",
+      "classification": "HARDENING",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "ui-integration",
+        "regression",
+        "static-checks"
+      ]
+    },
+    {
+      "id": "FIX-08",
+      "title": "语义颜色和减少动态效果",
+      "classification": "CONFIRMED",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "repair-style",
+        "themes-browser",
+        "panel-alignment",
+        "workorder-layout"
+      ]
+    },
+    {
+      "id": "FIX-09",
+      "title": "自动事实及可验证索引",
+      "classification": "CONFIRMED",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "static-checks"
+      ]
+    },
+    {
+      "id": "FIX-10",
+      "title": "最终构建、全套验证和交接（含 RC-03）",
+      "classification": "CONFIRMED",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": false,
+      "verificationStatus": "NOT_RUN_OR_INCOMPLETE",
+      "evidence": [
+        "save-system",
+        "polishing",
+        "diagrams",
+        "security",
+        "lifecycle",
+        "power-cycle",
+        "geometry-evidence",
+        "menu-completion",
+        "tracing",
+        "maintenance",
+        "guidance",
+        "regression",
+        "ui-integration",
+        "manual-audit",
+        "demos",
+        "demos-advanced",
+        "async-state",
+        "lcd-flow",
+        "lcd-profile",
+        "lcd-processes",
+        "handling-order",
+        "size-adjustment",
+        "bevel-adjustment",
+        "rc-closure",
+        "shell-browser",
+        "polishing-browser",
+        "diagrams-browser",
+        "rc-closure-browser",
+        "readability",
+        "render-projections",
+        "repair-style",
+        "security-browser",
+        "power-cycle-browser",
+        "geometry-evidence-browser",
+        "menu-completion-browser",
+        "tracing-browser",
+        "maintenance-browser",
+        "guidance-browser",
+        "edge-browser",
+        "themes-browser",
+        "handling-browser",
+        "handling-order-browser",
+        "handling-process-browser",
+        "workorder-layout",
+        "panel-alignment",
+        "learning",
+        "learning-layout",
+        "demos-browser",
+        "demos-advanced-browser",
+        "async-browser",
+        "lcd-flow-browser",
+        "lcd-profile-browser",
+        "lcd-processes-browser",
+        "lcd-menu-browser",
+        "render-efficiency",
+        "workflow-sticky",
+        "size-adjustment-browser",
+        "bevel-adjustment-browser",
+        "static-checks"
+      ]
+    },
+    {
+      "id": "RC-01",
+      "title": "测量阶段毛坯不足警示",
+      "classification": "CONFIRMED",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "rc-closure",
+        "rc-closure-browser",
+        "lcd-processes"
+      ]
+    },
+    {
+      "id": "RC-02",
+      "title": "90 mm 普通加工边界",
+      "classification": "CONFIRMED",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "rc-closure",
+        "geometry-evidence"
+      ]
+    },
+    {
+      "id": "RC-04",
+      "title": "键盘滚动前置条件和有界等待（旧偶发根因仍待观察）",
+      "classification": "CONFIRMED",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "workorder-layout"
+      ]
+    },
+    {
+      "id": "RC-05",
+      "title": "有限故障教学范围说明",
+      "classification": "CONFIRMED",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "guidance",
+        "guidance-browser"
+      ]
+    },
+    {
+      "id": "RC-06",
+      "title": "标准件校准、复验与独立补偿",
+      "classification": "CONFIRMED",
+      "implementationStatus": "IMPLEMENTED",
+      "actuallyVerified": true,
+      "verificationStatus": "PASSED",
+      "evidence": [
+        "rc-closure",
+        "rc-closure-browser",
+        "tracing",
+        "maintenance"
+      ]
+    }
+  ],
+  "notVerified": [
+    "manual double-click",
+    "browser toolbar zoom 100/125/150",
+    "Chrome",
+    "Firefox",
+    "Safari",
+    "physical equipment"
+  ],
+  "missingOptionalMaterials": [
+    "independent audit report",
+    "Engineering Atlas",
+    "original audit evidence ZIP"
+  ]
+}

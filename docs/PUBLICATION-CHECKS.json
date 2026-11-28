@@ -1,0 +1,760 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Asia/Singapore",
+  "maintenanceSnapshotRevision": "2bd1e2da343c13b38601ba0a0e4d54546519cdce",
+  "scope": "Publication source export and existing-byte delivery; no EXE rebuild or new distribution ZIP.",
+  "sourceFiles": 543,
+  "sourceManifestVerified": true,
+  "productAndTestSourceIdentical": true,
+  "privacyScan": {
+    "unresolvedFindings": 0,
+    "reviewedSyntheticLiterals": 4,
+    "scope": "Selected publication bytes and known credential/path patterns; not a proof of absence of every possible secret. Private Git history is excluded, not rewritten."
+  },
+  "build": {
+    "mainHtmlSha256": "1269ef97671abe450a626343aba7bb447ac0f092f3912a66478c8e94bded6094",
+    "opticalHtmlSha256": "687c6979b2127e3f8c79a745d7cd231ef9820e5faab2185a9dff81213d3c5149",
+    "bothMatchOriginalDelivery": true
+  },
+  "executedThisPreparation": {
+    "pythonTests": 109,
+    "pythonPassed": 109,
+    "formalGroups": 74,
+    "runtimeSuites": 73,
+    "staticGroups": 1,
+    "formalPassed": true,
+    "node": "v24.12.0",
+    "python": "3.14.2",
+    "formalDurationSeconds": 1244.0599482999999,
+    "initialFullRunStatus": "FAILED",
+    "recovery": {
+      "status": "PASSED",
+      "fullRunStatus": "FAILED",
+      "retriedSuites": [
+        "async-browser"
+      ],
+      "retryDurationSeconds": 3.002,
+      "reusedUnchangedRuntimeSuites": 72,
+      "staticGroupReused": true,
+      "allFormalGroupsPassed": 74,
+      "assertionsUnchanged": true,
+      "reason": "Eight assertions passed initially; Edge BITS temporary-file cleanup failed with WinError 32. The unchanged suite passed serial retry including cleanup.",
+      "retryReportSha256": "97e27377247772bfc8609031cd3ed1f62bedf00b962b52173433be50569d6dfc",
+      "metadata": {
+        "command": [
+          "C:\\Python314\\python.exe",
+          "package.py",
+          "--metadata-only"
+        ],
+        "startedUtc": "2026-11-28T20:03:11.171405+00:00",
+        "status": "PASSED",
+        "exitCode": 0,
+        "durationSeconds": 1.701
+      }
+    }
+  },
+  "suiteResults": {
+    "save-system": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 22,
+      "report": "test-results/save-system.json"
+    },
+    "polishing": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 17,
+      "report": "test-results/polishing.json"
+    },
+    "diagrams": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 24,
+      "report": "test-results/diagrams.json"
+    },
+    "security": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 6,
+      "report": "test-results/security.json"
+    },
+    "lifecycle": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/lifecycle.json"
+    },
+    "power-cycle": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 7,
+      "report": "test-results/power-cycle.json"
+    },
+    "geometry-evidence": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/geometry-evidence.json"
+    },
+    "menu-completion": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 10,
+      "report": "test-results/menu-completion.json"
+    },
+    "tracing": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 25,
+      "report": "test-results/tracing.json"
+    },
+    "maintenance": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 17,
+      "report": "test-results/maintenance.json"
+    },
+    "guidance": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 10,
+      "report": "test-results/guidance.json"
+    },
+    "regression": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 28,
+      "report": "test-results/regression.json"
+    },
+    "ui-integration": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/ui-integration.json"
+    },
+    "manual-audit": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 17,
+      "report": "test-results/manual-audit.json"
+    },
+    "demos": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 7,
+      "report": "test-results/demos.json"
+    },
+    "demos-advanced": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 11,
+      "report": "test-results/demos-advanced.json"
+    },
+    "async-state": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/async-state.json"
+    },
+    "lcd-flow": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/lcd-flow.json"
+    },
+    "lcd-profile": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 6,
+      "report": "test-results/lcd-profile.json"
+    },
+    "lcd-processes": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 9,
+      "report": "test-results/lcd-processes.json"
+    },
+    "handling-order": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 10,
+      "report": "test-results/handling-order.json"
+    },
+    "size-adjustment": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/size-adjustment.json"
+    },
+    "bevel-adjustment": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/bevel-adjustment.json"
+    },
+    "rc-closure": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 10,
+      "report": "test-results/rc-closure.json"
+    },
+    "groove-assessment": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 14,
+      "report": "test-results/groove-assessment.json"
+    },
+    "player-progress": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 19,
+      "report": "test-results/player-progress.json"
+    },
+    "player-storage": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 13,
+      "report": "test-results/player-storage.json"
+    },
+    "locale": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 23,
+      "report": "test-results/locale.json"
+    },
+    "step-guide": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 10,
+      "report": "test-results/step-guide.json"
+    },
+    "garden": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/garden.json"
+    },
+    "learning-tools": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 16,
+      "report": "test-results/learning-tools.json"
+    },
+    "shell-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 45,
+      "report": "test-results/shell-browser.json"
+    },
+    "polishing-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/polishing-browser.json"
+    },
+    "diagrams-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 17,
+      "report": "test-results/diagrams-browser.json"
+    },
+    "rc-closure-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 6,
+      "report": "test-results/rc-closure-browser.json"
+    },
+    "readability": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 5,
+      "report": "test-results/readability.json"
+    },
+    "render-projections": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 3,
+      "report": "test-results/render-projections.json"
+    },
+    "repair-style": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 16,
+      "report": "test-results/repair-style.json"
+    },
+    "security-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 5,
+      "report": "test-results/security-browser.json"
+    },
+    "power-cycle-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 3,
+      "report": "test-results/power-cycle-browser.json"
+    },
+    "geometry-evidence-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 6,
+      "report": "test-results/geometry-evidence-browser.json"
+    },
+    "menu-completion-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 6,
+      "report": "test-results/menu-completion-browser.json"
+    },
+    "tracing-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 18,
+      "report": "test-results/tracing-browser.json"
+    },
+    "maintenance-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/maintenance-browser.json"
+    },
+    "guidance-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 9,
+      "report": "test-results/guidance-browser.json"
+    },
+    "edge-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 9,
+      "report": "test-results/edge-browser.json"
+    },
+    "themes-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 18,
+      "report": "test-results/themes-browser.json"
+    },
+    "handling-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 9,
+      "report": "test-results/handling-browser.json"
+    },
+    "handling-order-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 7,
+      "report": "test-results/handling-order-browser.json"
+    },
+    "handling-process-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/handling-process-browser.json"
+    },
+    "workorder-layout": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 22,
+      "report": "test-results/workorder-layout.json"
+    },
+    "panel-alignment": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 22,
+      "report": "test-results/panel-alignment.json"
+    },
+    "learning": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 3,
+      "report": "test-results/learning.json"
+    },
+    "learning-layout": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 27,
+      "report": "test-results/learning-layout.json"
+    },
+    "demos-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/demos-browser.json"
+    },
+    "demos-advanced-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 22,
+      "report": "test-results/demos-advanced-browser.json"
+    },
+    "async-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/async-browser.json"
+    },
+    "lcd-flow-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/lcd-flow-browser.json"
+    },
+    "lcd-profile-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 5,
+      "report": "test-results/lcd-profile-browser.json"
+    },
+    "lcd-processes-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/lcd-processes-browser.json"
+    },
+    "lcd-menu-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 6,
+      "report": "test-results/lcd-menu-browser.json"
+    },
+    "render-efficiency": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 4,
+      "report": "test-results/render-efficiency.json"
+    },
+    "workflow-sticky": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 5,
+      "report": "test-results/workflow-sticky.json"
+    },
+    "size-adjustment-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 7,
+      "report": "test-results/size-adjustment-browser.json"
+    },
+    "bevel-adjustment-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 7,
+      "report": "test-results/bevel-adjustment-browser.json"
+    },
+    "player-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/player-browser.json"
+    },
+    "locale-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 20,
+      "report": "test-results/locale-browser.json"
+    },
+    "workspace-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 18,
+      "report": "test-results/workspace-browser.json"
+    },
+    "visual-layout": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 10,
+      "report": "test-results/visual-layout.json"
+    },
+    "release-journey": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 5,
+      "report": "test-results/release-journey.json"
+    },
+    "step-guide-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/step-guide-browser.json"
+    },
+    "garden-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/garden-browser.json"
+    },
+    "learning-tools-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 7,
+      "report": "test-results/learning-tools-browser.json"
+    },
+    "static-checks": {
+      "status": "passed",
+      "report": "test-results/static-checks.json"
+    }
+  },
+  "sourceHashes": {
+    "artifact_audit.py": "cc467e8fd1c76e9963bb3b49cdecc8bae7f523a44ad6c8973705e2935d1bc56a",
+    "artifact_download_audit.py": "a4d455a52666e569de718e49a076ed2edf0fe70719c98f50e17bc1e846586c10",
+    "artifact_evidence.py": "a354e704807cd212312e6c025745af2ec0c848660c9cea1f976aef291992e251",
+    "artifact_paths.py": "e9f01efbf59616c6b2749f2a0fa1103b5edd60cd31770d7e4e88dd9f014890ad",
+    "artifact_process.py": "d7f2d0895faaeed30aa7b0e665f1638811fe9ba47d298021f85f3abf3a438c43",
+    "artifact_validation.py": "248386bd169a71ff79597ae3b824eb17089e1f0980a45890bd8438e019249465",
+    "artifacts.py": "fd883b845f888f2beb23e30836f43d2fe33c3e33b4a33a8d07fea123d9e5bf29",
+    "audit_map.py": "f965486bbcdd9ae4d43430a8493f73c60d090373a9c37c49effbb0f776620fa4",
+    "build.py": "0cf43f17ed60326c3bd40da51a8f62f4ace1a2f9b9f00a57831eb665449ef27a",
+    "build_publication.py": "c19d1e6612b6915a722cddeec7c2c72402ca2d67719d2f3f718b96067cc88110",
+    "changed_verification.py": "951b6f4e861c13963710b484ca97df754e9d9ce461af0d8d369aeb675be63da1",
+    "checkpoint_archive.py": "e30f10e4e728c6613eab17a3cd90144fc21dd414fbd9340f0f298aafd477fe04",
+    "current_facts.py": "48973c9152f8c43c596f89eb04f62f2d4cca6b2a35805a583c8a6889844c2de1",
+    "facts.cjs": "27cac422aad7c91e1cd980bef7382b927d8d8214140254eb851899962e66883a",
+    "format.cjs": "76a23856afa4b197f9c4b9b1aad29f0d76156b0ff6acf737f5f7074984a2a50e",
+    "handoff.py": "9a6f285dacca4a2ff67c5dd448194ae8652a1272d807ff30993b22c15c6e29f0",
+    "import_iris_garden.py": "399585b500f54c456902826df3303cb86dc9851a046f677cefe24a4bcb85c5bf",
+    "modules.py": "fb371c240d5a9d4cde08d4f212710fd4aebb1b3f1f7d93e96dac3f1ed004cd72",
+    "package.py": "376c075da40d03f9b3b121759cd3569edb37b642e8622e098e558cee14c0a77c",
+    "repair_report.py": "b88d572495cf37d715b4152af6d6a2f6343205da390c1a957b2d17cbc51acf94",
+    "src/app-shell.js": "ac1ac3f7c70285186dcd755277f8c3790cea633f0917a412900f4f148c8d2e5b",
+    "src/app.js": "0edfde6bbbdd829c83e4999343a75f299ef11336da4f15eee985bfd7c915c8bb",
+    "src/assessment.js": "1e1362a473b3c6366a85a493675a22585da0fd76b171225a55cfdadefb919908",
+    "src/bevel-adjustment.js": "e04147a21a649bd971afb3bd99a34d3a362f6edaabbb269acc9779136284a4a7",
+    "src/credits.js": "32b02d32865f1db06e6ecaedfaa95c3cfd93501c4ae057a99c7c87a328ce7d4e",
+    "src/curves.js": "f0be51bb6a037c40cf2c2f20cb2e5730944aa695a63581f4f7572855ff7ec71e",
+    "src/data.js": "6400842cd2aed0af44e7ffbe913a076d85a0312ac444fe11d9bcebb7b74b8f83",
+    "src/demo-player.js": "3ed71702ab65851a23bd1c4ffce7ddb1b97b8bc2b5b8bb8fa346bf074c0ae3ab",
+    "src/demos-advanced.js": "9dbd3ef4705f775b80101cbbd1b77d9381c80055e71952b891e5d72d12d25adf",
+    "src/demos.js": "536bdbcea5545cd5dc92401629a99922088d98dbe439b4140275e8371c90c4b7",
+    "src/diagrams.js": "122293901efc22de41c31fc9cc34f6af8e0d7d0d9fb67f08245a0c191c1ae226",
+    "src/engine.js": "90228c90d49b51fb48e2201ac53857ef92ec25dbb43f12fa52c8500c1dd84140",
+    "src/frame-view.js": "fd91ee94052ce46e4b6d3e125a82094cf7542c75b474524ba9f544897ba5eaf5",
+    "src/garden-view.js": "ff8f2a6c08ca9ea80aa299434d70ba241642e870d49aa179c4b1f81b53a23a42",
+    "src/garden.js": "298904d063608c58dc5f79ae9a17b5b788ee1d775feb044a83106ea42ca00fe0",
+    "src/guidance.js": "7dadcb59e1e06e2268af2a74838fc99021a040da797503bed5c9c78c18965648",
+    "src/handling-view.js": "2090ddfc165a228d3709d5802c809ad5f8392803ff1b74f9b5c39fee6abca139",
+    "src/lcd-view.js": "45ad563ef15df7666df8c53fc022bd28870d0518137c44eefd8a43afd3ae6baf",
+    "src/lcd.js": "c238424638b5155b3b8e90ccb86749379c824c6f4f9b1c9cc9fb7d4eab712af0",
+    "src/learning-view.js": "7eb62dbe0d43a0e8d9d39bc0460714ba3bc10252543f98ee5a3da129a0672548",
+    "src/learning.js": "6c57a5e38a9bb777e6e966717cfc672631ee8e39926b8dabda2ab8178331aad3",
+    "src/locale-data.js": "c3011a1838639955e681d6908a7b11c618b770e988df04cf5a90f60cd47c39ea",
+    "src/locale-ja.js": "7b40629da1a3c1d6ca01990135e88d9ada4c98074f6cc7623a5dc072c2360aa5",
+    "src/locale-ui.js": "e91a082152d26e6079a929ea3e22b3e85707616522d5d6c8b0cb5eb3c399991c",
+    "src/locale.js": "584e558afbcd9de7ce3c5960a176f1fe4c8a4f26db77d873de8c9e952e6d9bdc",
+    "src/machining.js": "3e40fd50ca011a7195f494b9ffcd775a1a0489e5aaeda26804c7bccf3a3607da",
+    "src/maintenance-demos.js": "cad706829df734f99164b03c2f6f57b83ce18c79bf12596dd6f4f94dfa084b83",
+    "src/maintenance-study.js": "45e1447eaa084ec2a7b218a4bb5af39de15bb3ed138467505cd55b2c480f5ac3",
+    "src/maintenance-view.js": "faf882cbf2d2ec29f19f00d18d48f861dd87b84b5182464a91b3c052994d7c36",
+    "src/maintenance.js": "111f43a3cef5eab2b6616fab95f4e18d2c011acfd5f7a641050de02b2b3873bc",
+    "src/player-progress.js": "216cc31bf3a00a425dc87b186b0c628a0f72dd78b00dae0cbbf1b07d3355c191",
+    "src/player-view.js": "be531c5b93f522067c6e9b302233a114557d6330b046e59502da6b6206c0786c",
+    "src/polishing-demos.js": "f3da20f7fe27876cbb2990203db7ca742c28d71ed25ad818c0cc335dcef90304",
+    "src/polishing-study.js": "2f1c57cb4713404934d904e89f636d6ae60501ed40ca34394326023a1ce2c623",
+    "src/polishing.js": "c8c07382c07467f7057960f299175118d0cff014844f0b24bd457b6d65d21a6e",
+    "src/practice.js": "91d166501bfdb0a8c76c430dc78590de7549429669d0fba4e43d0ca81e5e8464",
+    "src/save-manager.js": "bbac7cc9dcdfcbf314c1b119702758fee10588c49f6f845e2f97662b2291531e",
+    "src/secondary-calibration.js": "c0b197c7f7afa33836a06eec4cc30d8e8759c0b209564e77a2c415b85cfe31f9",
+    "src/service.js": "739cf2df774b524d3856dfdde5dd9a1a4872a82ceb43263de151c0dbef0e6915",
+    "src/session.js": "b684b46905fe435264d5cfbc7f45bf8e6b5069ae179ab48144c8b4131ca39458",
+    "src/size-adjustment.js": "1aaf15e4465826cbc456445e6d922fb885e018ecacd879cf660f787c4ac39e74",
+    "src/state-access.js": "7662bc6a77253011a5a6340124be59a93db7b5dfac66a862c2880b05b0eedb41",
+    "src/step-guide-view.js": "432ca940be3fa9c0e9a166d2a0bf66f9dbc51ee769028df69efb756de37096ca",
+    "src/step-guide.js": "bfe12dc86c887982dda01b7c3d69237a46b05fbd740a771b8652c29fc35087df",
+    "src/storage.js": "85b61a40d9d5493e7671b48cbcdc4d2ad22d675a1f0d0bafa38936904c78ea77",
+    "src/tracer-calibration.js": "fb2aee9669ab5a8368b70e67f886de5c6197535f3ad1c0ed89fe95aca45a3b85",
+    "src/tracing-view.js": "398a1a992912aa1702fe24b19e9a95548c5163810df60336d1e3bf64cbb9142b",
+    "src/tracing.js": "1460fe3bd9fd74a3d85a5b6a730cf65dc418f1a8689849bb79a2be00760cb431",
+    "src/workorders.js": "063ea343ec0e5dcd1ee9e5a91f23b34a6c18b134ca0b20a5b93d277a3faa8147",
+    "src/workspace.js": "4a063d512204014273c4dfb750e5b30c67ddb4d96e420bb6dcf98d2afd055de9",
+    "tests/artifact-probe.cjs": "9ba430c4c90b7569d84cd18fcf33bdf40441f31353c300dbfa8f47133538e473",
+    "tests/artifact_bootstrap.py": "43fd16c855aa8d801f57f503424e871ff144f69fb7802b5cb5f9c6adb31c6bd5",
+    "tests/async-browser.cjs": "2f1a3115c90d27dd28d472c4df66cee7ea4afdebb646ee42b9a274d6fc3dbfbf",
+    "tests/async-state.cjs": "ea643ba3f4b37ce2112612cddb0e6ec6822fc57d014cc430b84fb8735cd57aa4",
+    "tests/bevel-adjustment-browser.cjs": "fc4334a3b319eb8d9ee12d4adaaf7b6016717649ae847cca8e32dafda1ca86b4",
+    "tests/bevel-adjustment.cjs": "52e5695a0a26e82d2d14ab253feb637dccc8e2502b47bb3a7bc1d46f4e5af8d9",
+    "tests/browser-environment.cjs": "ba0aa77db0b6ce9656aa8ecd421dec0c5ce7e44f9e8f77cfc452c45825266b73",
+    "tests/browser-handshake-test.cjs": "876d5cf09f4ec64dc78f872505aa51ce28b69499e344ce7fec2cdea2e5ef7103",
+    "tests/browser-handshake.cjs": "f5809bdabfeeb7642ba7f297fc92ae9ad0c427d8fa002e3bc5445c3b249a2e5a",
+    "tests/browser-resources.cjs": "c3077a38118c29c1c6dc9c29a85be851e633ec4ef955acb118ee135d9cb114eb",
+    "tests/browser.cjs": "d503af125436df10119a35a75c51297d6433974448a831e8421801435131c584",
+    "tests/bundle-contract.cjs": "5348a86216ca3eccb3833100b4de23fa96f68ef8495662bb5a9d17a06a387300",
+    "tests/calibration-evidence-cases.cjs": "088fe2b8245ee209de0396cefb150a9fca19ac59c40e7e2bd8b393dfec363457",
+    "tests/complete-themes-browser.cjs": "c9254d81e740685070da8cbbec949ff781b257c6100b998d5ef080250b9711bc",
+    "tests/consent-fixture.cjs": "f1510327122582b58100466747ce5d85d45d9bcb74f94626cd91bd565d863f26",
+    "tests/core-boundaries.cjs": "86596fc0e5c47e886f90eb38971e4cfda3dcd101ed144e7de763fe6166bc36c6",
+    "tests/demo-audit-regressions.cjs": "bc21211dfa93b4a522aaaaaeeeda5d898dce0c0de7f48168412bce26d367eac9",
+    "tests/demo-modal-browser.cjs": "2ec5cecaa52b7a1245456aa3fb39904ad78a61140e8bef0ca36fe9f5479b8a96",
+    "tests/demos-advanced-browser.cjs": "58d2774e0d5b9f496533aff3cfb0b03e8c981089fa5f002a1a180e64c856e3fe",
+    "tests/demos-advanced.cjs": "a9523086c23d88027795c38e91342f03928d913021e31bad0d4fde299e40457e",
+    "tests/demos-browser.cjs": "dcb8bdba199f4df9be832a8f9e8e3f9cbb52d0cd4d3127f7e12af456bec509ba",
+    "tests/demos.cjs": "24d1a14dbfa34d840a721378ff422b9e4427cbfc1eaa0cb35971d6bd8089fe68",
+    "tests/diagrams-browser.cjs": "ace14a5c448daab1e5edba95a9bf385b3c35d1d8433667b131a1491bcbe0b387",
+    "tests/diagrams.cjs": "a0262b05f5fbfb781f941912cc518e7d1163f922469c6a6df6cd355076755b68",
+    "tests/dom-harness.cjs": "a014eda12a0a8ba1819e15f091e61a6eeb107d67440bb9eda2b2647edadc22e2",
+    "tests/first-use-browser.cjs": "9473422dbd91cc2db501241b6e84d05886f267980434ce65e1b5d92c71a64aab",
+    "tests/first-use-optical.cjs": "82dbc53d9cd0ef5bfe863009e02655e9b58a7c1c7e2b8ab7efe908eedb8fde2f",
+    "tests/first-use-preferences.cjs": "bbf1c8f112fd78c05dbe2e6dd4e6408d857525f5fbb339150c06ce7fa1da8a87",
+    "tests/garden-browser.cjs": "e72beb1e08d7663f0a2a3a48911a1e5949bf372a75a673eb69cc6ebc33f720e7",
+    "tests/garden.cjs": "5c07b340ed9e4dfc6ddffef92142392a3723f8fc76588e78458864177abaffed",
+    "tests/geometry-evidence-browser.cjs": "03a47bf27c72cf65bd0780b8d695e91a65a43d0250ce34c77ad8e96486ff05f2",
+    "tests/geometry-evidence.cjs": "438c98ee81fd614f12c696757ff66aff748e7eba0da6668a575e24d4aabb6fe4",
+    "tests/groove-assessment.cjs": "af43a2a66875b115a142310385221ba1e2dc43c3445e6552a4700c3b51378732",
+    "tests/guidance-browser.cjs": "11139d9aa05932e363cae7188c5e7f53739afb2e5c45c0559f8be82e50935ec8",
+    "tests/guidance.cjs": "39094ef1bd6231ae76b01b2ea862ea6a8c31fe5776fc6810ac41d2386f26ed63",
+    "tests/handling-browser.cjs": "14e41a9509de616575027261a8670c866057429a098e030c34e39e94a830d7be",
+    "tests/handling-order-browser.cjs": "62d0ac7b3752f3d1a06a08cc7ea4e29ab29362d8f863fad7bac97ab80fc7091e",
+    "tests/handling-order.cjs": "48402eb4b1f8e86f903a582b94cb471eefe753ffdd640f1087398bd43ed83fd8",
+    "tests/handling-process-browser.cjs": "cc4916802cb680859a572b96dca00eb05c7b6acf5dd577983ed7fe4994f0571a",
+    "tests/iris-editor-browser.cjs": "5e5bf2d09a679a5dcd3a24c3bdc24867b2dd17a97139ce2ae8e1a5dacb36dbe5",
+    "tests/iris-english-browser.cjs": "e2011d65525c2f83da91c212775f13acf6c739e2035d3eecaa7ce2024d712215",
+    "tests/iris-english-cases.cjs": "8a98fc939bbaa06805c5ff67688175cfc625e1775ca91de1901dc995d4ba01d5",
+    "tests/iris-garden-browser.cjs": "c3f52fcc09975da91f334652b3e048aa4f818d8bbcb3033a1e9df8f4da57eb21",
+    "tests/iris-garden-cases.cjs": "76e2b12bc996e81dfbdf176bf491654071f493b7402d074f3241acb705b60318",
+    "tests/iris-garden-repair-cases.cjs": "23302ef82b6acb6cfc43a0b5670d8a58af9bd22436ff85c9395d75dacf27b61d",
+    "tests/key-guide-browser.cjs": "ef6821c12aa751239dc016e99f775fbffcae9b7a6ef7df5e974310bb4f799660",
+    "tests/lcd-conditions-browser.cjs": "9264268897724eeed801cdbc1621bf9876eb55ac54c7753ff5268bee1b1b9321",
+    "tests/lcd-flow-browser.cjs": "e8ea4d5f3841a67f7d70f2a1635d442a8cba2cc83d532164a3c8bf4bdfc9a0fb",
+    "tests/lcd-flow.cjs": "2b2aea66814d53e9e069d5696354cb7c20f9c7daf7dff773a3bb72141e11ebc6",
+    "tests/lcd-menu-browser.cjs": "102988c8ed6e5495516656841cc65678d6b3c1ad26585482570539ed37a0a03f",
+    "tests/lcd-processes-browser.cjs": "17cb43ee73b14572cf1797713ca11c6935f3e2d3110fb8c3a7cd2dbf2ece6b88",
+    "tests/lcd-processes.cjs": "7e92708a62a8c85bff52ddb508e4146ad7a77a70e1e09a0afa960a39f308c1f7",
+    "tests/lcd-profile-browser.cjs": "803f513a7d9390c5d32049ae1fbe0b5af6112c60df5906944f99c56cda325504",
+    "tests/lcd-profile.cjs": "f56f0aee5301929ee4b2548f5bab2ae314c3353ee2e3b3254c2d03c784aad226",
+    "tests/learning-layout.cjs": "16622baea750f3783aa07061dd296ecb6bec172b0e9a9bbb39d5e2a12f085f09",
+    "tests/learning-tools-browser.cjs": "d72f90ab915f55d7a239f79c93c75848203bb5d2d56f1b81767b9a5a4d5f63dd",
+    "tests/learning-tools.cjs": "81dae0ceb99bbd72a145077366b8d1114449d83968609e6fe4bb43118e38d017",
+    "tests/learning.cjs": "f0d272d321e52f0df7c726d6806707e1df2420dfbf1e935cd9253a787b8d3819",
+    "tests/legacy-pc-browser.cjs": "a5bdb43e238482e1ae78d64d8391cb63e5e084ffdb26d61586b6e05969cb80bd",
+    "tests/lifecycle.cjs": "a3a042c374becc668c3fe2cb8dca4ceef57149330234e10161732c4e87d0f4ed",
+    "tests/light-themes-browser.cjs": "90850ebb065c4359253603ad502393a18309dcdeeca9cae162e677e75e945c0a",
+    "tests/load.cjs": "f6c9b58778074b66417266676ec4159e8c70f84480836f3a06f3a9571da72ee6",
+    "tests/locale-browser.cjs": "39d300915bf2c617bcf885d3536d16604c1fe61a397656693442650304c275af",
+    "tests/locale.cjs": "8d17dadd1671da32c784db1e02d9872d01b96eade1eb2335838e0f279f004c18",
+    "tests/maintenance-browser.cjs": "9bca3c97ba519dfaba04dea1d921e0486866aeafb35733343337cf34ec687ece",
+    "tests/maintenance.cjs": "89b067c4013aac7a5600a790da8d86ab822aa98cfe015ebc109e8075de3950ce",
+    "tests/manual-audit.cjs": "821d8452d66050248abd911f2c38af1dd8471eade77c8fc8c1d88ce5894389d9",
+    "tests/menu-completion-browser.cjs": "b950262f85c49a317b23c7c230a6669056cd1e3c7a29b7bdf26e620d820cd3f4",
+    "tests/menu-completion.cjs": "4c4b79d1292750ffea8bb944072b6843fbfb17f4642f49680670ebef2fba28cd",
+    "tests/onboarding-browser.cjs": "794b8fd0205164c3131efdd74639aec5ac660645ec87cb74d5e20f96cc9f2bcb",
+    "tests/onboarding-entry-browser.cjs": "c5fae0142672b9992d3159596219c34d017ea5b854d16bc0b60c5f6d21f9c919",
+    "tests/panel-alignment.cjs": "46bc5ea744d907d682998d4add13cc189a4c5acd9f9e00e364ac423dbb6f43c7",
+    "tests/player-browser.cjs": "06203652dea0ecfd8bf906d44ec3ec27c4f50bd2b8b5e5d5cf0428afb87d03d2",
+    "tests/player-progress-benchmark.cjs": "ffe380414dc8e9402b114093fd49bb86bc3720e717bcf80830398b621323eefb",
+    "tests/player-progress.cjs": "1895c53ba2eb4c5c2f22f8a6f0d6ec4c1f65577902bf6ac1517dccf73b41fe42",
+    "tests/player-storage.cjs": "ee11fbb7bd874013d6ab455aba64343398c82c1cfd40247edd2acfd61a3481d2",
+    "tests/polishing-browser.cjs": "27b46ec5f72b6d6f7f224e013403bf44120ec41e8195a15d72958a41662e8878",
+    "tests/polishing.cjs": "f3ebac4e372b85b62f2e2cdd297a7dba801154eb68105a6945b0369b11f306a9",
+    "tests/power-cycle-browser.cjs": "16b7161a6ee851154c5688c1563111efd3d07ed18a0bf200fc0fb610774d47d4",
+    "tests/power-cycle.cjs": "b3a5be9f7fea044ec403d1ea98bf2c5dc399a1163517aa72262d3c3d6552befa",
+    "tests/preferences-browser.cjs": "f533f6610c56a3b81f55d3f0e63a691690db25737c7d68eb48582c6f9e34dc8d",
+    "tests/preferences-cases.cjs": "e1d7d71c4310056bbe3d77b0da3e5b23e58c426b2f38df01064e7732eae18b95",
+    "tests/rc-closure-browser.cjs": "cde1924c61b22bc78b46c674c7156db6fdb2a1a511b4ac1f225a7c439c1197be",
+    "tests/rc-closure.cjs": "a7eef21d4c3188b3ec3fb1e16eb59adaee36d80be1f362fa2f31337019f40164",
+    "tests/readability-browser.cjs": "e04549ab3c80ea5e3183e8c5f4d7979714966540f578c65a20717275bc3b61d5",
+    "tests/regression.cjs": "448c23cec5b15f522ff62c76d5c52d1ad1ff9a7ec49a687c5b74f4a8f9328f46",
+    "tests/release-journey-browser.cjs": "b0b8edf8fc74cc50e00eecc04a67cbeac9f912ec9234e0b79805c32bdbb86398",
+    "tests/render-efficiency-browser.cjs": "e16b55e877acf39090a0e03c12f0f6c8cf1541516430a40e44b75b4b527b1ba0",
+    "tests/render-projections-browser.cjs": "20f3941c4fdb50a9ef36404a36839fbe0b5d43c19ef1eb92903fc4386503e558",
+    "tests/repair-style-browser.cjs": "3b1d468d235daaf4acdc93f6bfba7ea5b907275997a4c159561c5a7e02884e66",
+    "tests/save-system.cjs": "4b407ff759cdac3aab587508b18c3a71ff29a438c73ea15bd7356384cb088062",
+    "tests/security-browser.cjs": "cbb9034c478f1fddf312c318df053f6be95dbe19aec96e51df30580266d7a15e",
+    "tests/security.cjs": "616a2e13965c761f186251389da80bdcfb34721fe0d23ae034949d7a428188dc",
+    "tests/session-identity.cjs": "936388727e600fa0e12f1d7b9a90ace75d817fc9e6caf927caa8e3b03a98f7c1",
+    "tests/shell-browser.cjs": "d894e72230e8e784f189f0eb5385edf4834bf12274e47d558f584aef7a117f1f",
+    "tests/shell-profile-race-browser.cjs": "382a57564a84e646456ef0d189136c1e13641f510d20da269eba838706bfd174",
+    "tests/size-adjustment-browser.cjs": "b2367cc38a1eb8c64d99f1240647f41822f25222c7a98cee5f28354dc40efcae",
+    "tests/size-adjustment.cjs": "a2795a77d19f8fa7a02c783294fa4e3b445590a06db59539fc916cf4ab24dffc",
+    "tests/step-guide-browser.cjs": "68f1a31c8345b9a1646388245dff3d5f255d5b13c3c7fb5dbf09bc9e069c06e7",
+    "tests/step-guide.cjs": "d3a78c8516528479de7e4b1e57d63989e1c32111924e99d8406f134a61348ee0",
+    "tests/storage-index-browser.cjs": "7147d75196e8c7dac0cc48b7421a4c14a5e68c9bc9f288e05183b8471c12047c",
+    "tests/storage-metadata.cjs": "ded0094d8cb8c9e7f91173acd866d6fc37647b7ae60f9c7da18b3ab6bc51705a",
+    "tests/storage-recovery.cjs": "c863377f231fce5c3d1a7174389dbdbe25fb25262730ab55a7f64652285546b4",
+    "tests/styles.cjs": "0a6432e39acd0a93df605630aa08910e53c27e9dad85830dc7e681f313876e4c",
+    "tests/test_artifacts.py": "b2cb1a04e41a48da9a72ba6d486e6078066c69f3286c08f0ee12094af0591b59",
+    "tests/test_browser_handshake.py": "0c0689adeb3a126838f54a7fc04fc1cbfe3375f5e93d508ef2fec0a815a9c2f0",
+    "tests/test_changed_verification.py": "d335464b1b760177d04ff7dae10a0fd1a13781f1722b96aec1d69ce6c2fd0374",
+    "tests/test_first_use.py": "93987ce3c4a64029921735c56ceeac1be987216970c5f1e5e1d06f4673a1b857",
+    "tests/test_garden_build.py": "f875ff5935e70ddfff68e6486baee7aaa9c862520fdddc902a4654c7e3293546",
+    "tests/test_module_contracts.py": "40370b6d1c424e2798b13a6850932e12ecc5b0bf14166ae56427fcc575007beb",
+    "tests/test_release_tools.py": "e42490454a50c0b1770b67ce9bf55ad7b464e309d1d59b38da7671038c4d97f8",
+    "tests/test_snapshot_inputs.py": "75793f0ee238683a171f7ab1a159afdcf40c62d5880aada1a16f5a8b691ae37b",
+    "tests/test_system_repair.py": "22dc32ccf4f0b00484c1065aad75a0aba21bd4bb6b01d98882e8b7e887608794",
+    "tests/test_verification.py": "876292a865a8d5d83e7058613cc6737322acd132eaa8e73e1c5fca3ffa144bdb",
+    "tests/themes-browser.cjs": "18404d626e18cbc74579f0c49921410032362fb78111ffd73a37fb106e56a3ad",
+    "tests/trace-comparison-cases.cjs": "2af6504ec3cf0f25e8d1de9e743b54c92595f65e4313d2ebbadd596ef213a687",
+    "tests/tracing-browser.cjs": "0ec5f9ff05912fb0d669e3d49cd961ecc2c0d96eb259a21d234f65b1013fe19b",
+    "tests/tracing.cjs": "7c4b6e196ab90763da600a2346c7f4249055694bc316ac41490ea377f4b43e64",
+    "tests/typography-browser.cjs": "ab37e185ecaea51a9a0ea60d3fec3348bf505bd6fc9d298726b1c7543c71c7a2",
+    "tests/ui-integration.cjs": "26c25f242b67228c1501afef9f3d5930c0f6403754f614aedb0f24dbdc6ff0ce",
+    "tests/visual-layout-browser.cjs": "9697697915a6b2fe98cd0c62a30150e6335f2eec9faa7a205f142acc29916458",
+    "tests/workflow-sticky-browser.cjs": "96a410fc2fcea6cda1ebe2374bd429e87d9e5d67f19a25d92e2e9343bfbf5e1d",
+    "tests/workorder-layout.cjs": "db3da6e87827d38dd998c92f8934735d21feb5319994674bfe663b6bd2f847b1",
+    "tests/workspace-browser.cjs": "8ddb1f8f84bce0f18e1e8186ade1c0cc6502f420f667c0637107b0261ba785a5",
+    "tests/workspace-layout-helpers.cjs": "77a176579ac255a5a42dd4d57f7afc9b3183e11429dfffad12e183d6652f53b9",
+    "verification.py": "ba7849df8ae96875709d49c7abe2948a0f3d26b7778f9f39cb0fe02a419cf3b0",
+    "verify.py": "6c91028ede25abfba1b90bad118ed8b459343a1a797362808f114cc4bd7bba1d",
+    "verify_changed.py": "91c790330eefe2ce6573b62e225c63203ea6ed3c0348eab56e2370c30a13ac33",
+    "src/styles.css": "f4d315a92536e2cf1546c6acfa631df8576d1b903b2ad1ed1efb89c90b2db10d",
+    "src/shell.html": "a6056d2c8b5d2927f0ab8749a2d942737a17f5a76b633a16202127b8b2645228",
+    "baseline.json": "e7ed2f9539ff2f65b4f401d5b7c78be60a0fe4d9777f335ecbf539595f32f6d8",
+    "project.json": "4dd1e111a8d45c4ae169428a4637c8f5913470cb95da1141bf0b03f4533a2f83",
+    "verification-policy.json": "d216e7c2f5413c315ce3e6ef5e6629cf1b71e1bc29994220d8502ecfe4191d74",
+    "tests/fixtures/assessment-copy-v23.json": "50d69555ec4f41cdb57b28a43690eb2553f2d579c511b3aeecccb5e173e62d9e",
+    "tests/fixtures/diagrams-before-readability.js": "db200801bef8e9ca7350f74f4ce2e199e083799b35380885c18cdf22323908bc",
+    "tests/fixtures/disclaimer-sha256.json": "dc45112f2c2c51e07d3c31edb3995a5556f08cbf5e0cdd13c3b355cbd87d04f1",
+    "tests/fixtures/rebrand-data-copy.json": "a776394b2af5e161e5600eedc7b39a77de47ccbad2dbe7f642b170cb9b8bfdf0",
+    "tests/fixtures/retired-garden-save.json": "6878b6ef071f1d0f9187759a4eba41ed655b4e1a7ad932c8e3407a56cd8f0548",
+    "tests/fixtures/rule17-rejected-power-cycle.json": "1936957ca59a50377f4c1123daa2c5d37ff62b2794dded7c1c376fe98006e33c",
+    "tests/fixtures/rule19-pc-pol.json": "a41960d2bc44155f2a294349e0b192e602f9fa9ce2e07230facb1db60bf558be",
+    "tests/fixtures/rule21-groove-bias.json": "4c8c6e258293b76aba320f06a764eeb418fb3f2cb0681ecda409a8e83395c064",
+    "tests/fixtures/rule22-calibration-history.json": "953c97ca56115e4e2c95b28403af06bfd963932849888aa97fe70fa7e28b3b60",
+    "tests/fixtures/session-identity-v103.json": "3ac0536a19ad49c06a4ea6d8d222e17144b709feded8b9a8ac973b1ac0189d05",
+    "tests/fixtures/styles-before-cleanup.css": "52bbe23ea8be9d52813eb34acdf6d4179c571d7ea91c2f32220e837e91c9f039",
+    "tests/fixtures/v070-memory.json": "6a448afc2fc35fc4bc508812c3a031c209f3ecd1825f4771d6d41be204ef5d7b",
+    "tests/fixtures/v070-rule10-ex-tilt.json": "9dd40039919a51a19d7df5a5e982bf88bc81e3a0a5e2fe39d0ba00ccfa6a4dc8",
+    "tests/fixtures/v070-rule11-cover-before-chuck.json": "f6560afe02adf485b45ed0843f55b88d8fac642896c74b8df6dfa7b650b9766a",
+    "tests/fixtures/v070-rule9-pd.json": "4182024b01a20ef388db4e8d35b6ee325c0c22f12d9add7846688e8978af68ac",
+    "tests/fixtures/v080-rule12-empty-chuck.json": "c706b922c6723cdf975a9bf0d449597f2d3e762349a90de647f4e394ec72e273",
+    "tests/fixtures/v080-rule13-size-entry.json": "3af8b774e8d74f87cf4f7fd2a93cbf74765111d9185a1736383575992a2dc67d",
+    "tests/fixtures/v080-rule14-bevel-entry.json": "13ed2a5dcb78bda60001b331bb3497af822de240c0ae461f3f1c4cd8079dd70b",
+    "tests/fixtures/v080-rule16-menu-navigation.json": "fb54cb6328b484785c38714f23cb45776844164cf836decb2944c4ca737c5206",
+    "tests/fixtures/v080-rule18-insufficient-blank.json": "24d3e44073c08eb4dc1a4f66efb63e970344a6f364627c576204e527a3a8bf4d",
+    "src/media/desktop-preferences.js": "347ef05fa72c9437c3c3d709cfb7afd35998888aafdbf677cd70b7195a1be591",
+    "src/media/garden/dialogue-en-v1.json": "7a8e2c2053b809edf79e2055ce5b9dba9778ddf29a009acfeec06524e29f8462",
+    "src/media/garden/dialogue-ja-v1.json": "b509dc77ac5b6d35e8f3ef6987407d074a70e12be67d7fab2b2154aee2f2a0bd",
+    "src/media/garden/dialogue-v1.json": "b05be519b722b12652d089f50b92792af43e5206516134c93cebb6b7a781c115",
+    "src/media/garden/iris-author-staging.json": "e88a036ced84189f80d4a6d34374c9d86981a86eaac73abb40cfbd6253da80fa",
+    "src/media/garden/iris_cg01.png": "5db5a4ed4b35f3ea86e3f3b172bd798ba8adc559faadd3bae4525fdb312e7c9e",
+    "src/media/garden/iris_cg02.png": "0190786ed9b92776659e28135ee684f7b254f13fd6440034331a5051c5a03fbf",
+    "src/media/garden/iris_cg03.png": "6a009d379b2edc5db4cf661659c2b94fa35f26908cdd852fe781c80569151d27",
+    "src/media/garden/iris_cg04.png": "3774282301516fc8234e5a0921b9c065c28156d6ec39ee353c56be9bd9bd5794",
+    "src/media/garden/iris_cg05.png": "2cd30b98381f1e56cd2d67c716facdcac5a9b236d8d770b96274cd611f0169d7",
+    "src/media/garden/iris_cg06.png": "79dce93551cd36a82de14b1b030a5aaac24773f79f6251b0e8ec542578aac380",
+    "src/media/garden/iris_cg07.png": "b6be5854916522e32465cc66353720e261f7ab31b7d0848d48c06a2421b73e13",
+    "src/media/garden/manuscripts/iris-zh-20261110-repaired.html": "911e1dd85a54d3d86d6e0b6efe04f27fa9fd6e4342bc32fad69350846b97021f",
+    "src/media/garden/manuscripts/iris-zh-20261110.html": "a6c398f502ca369a26a548a2c0cfa7e6cce4833fd3889ca680ed2577e7372fd5",
+    "src/media/garden/sunlit_greenhouse.png": "0ae6d7f2a5b04c20a5fdbef1ec8c4293e55d20bf3f964b991af4cf57ed3e227d",
+    "src/media/prepaint.js": "95705081fb44884a7d5321c1f1046fd1be2700fec76bcd44599f0dce8b34723a"
+  },
+  "reusedHistoricalEvidence": {
+    "opticalNumericChecks": 53,
+    "opticalBrowserChecks": 42,
+    "originalPackageVerificationRevision": "30c0de902b400130514e7e4b117188292f6c6880",
+    "note": "Original execution dates and hashes remain authoritative; native Release and Optical suites are not newly executed here."
+  },
+  "initialPreparationFailures": [
+    "An ad-hoc unittest probe lacked the results-directory setup provided by verify.py and reached its 180-second wrapper timeout; it is not counted as a pass.",
+    "The first full run passed 108 of 109 Python tests but stopped on a missing required Optical evidence input. Both required reports were restored to the export; all original tests were rerun without assertion changes.",
+    "The subsequent full run passed 109 Python tests and 72 runtime suites. The async-browser suite passed all 8 assertions but failed Edge BITS temporary-file cleanup with WinError 32. An unchanged serial retry passed including cleanup; the 72 other suites and static results were retained with matching input and report hashes. The original failed execution was preserved."
+  ],
+  "packageSha256": "b664f2edb03e7c3367de2de09d7bfdbf54b4fc407e9232ce11fea3b5d592855e",
+  "exeSha256": "8b375d945763a4578156b0136c81c3b1715f6174c19574e77c889e3a1a247edc",
+  "notExecutedThisPreparation": [
+    "Windows EXE rebuild",
+    "Native Release GUI regression",
+    "Physical DPI or cross-monitor acceptance",
+    "Other-device or long-duration acceptance"
+  ]
+}

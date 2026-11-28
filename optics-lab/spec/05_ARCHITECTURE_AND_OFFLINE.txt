@@ -1,0 +1,67 @@
+05｜工程架构、数据契约与离线交付
+
+【独立边界】
+Optics Lab 自有入口、自有状态、自有资源和持久化命名空间。主菜单仅提供链接；移走主应用仍可直接打开实验室。复用三主题及必要图标时复制/构建引用设计资源，不调用主应用的设备、工件、教学播放器或业务状态。
+默认交付一个可双击打开的离线 HTML，另交可维护的模块化源码。可选开发服务器仅服务开发，不得成为用户运行前置条件。若原工程构建工具可用，沿用其语言与构建能力；若只有编译后的巨大 HTML，先建立独立源码工程，禁止在数万行成品中直接开展全部功能开发。
+新增目录示例 optics-lab/；实际路径在 G0 确认。以下是逻辑边界，可按现有语言调整文件名，不强制引入框架：
+src/domain/：单位、坐标、输入校验、版本化状态与场景类型。
+src/optics/：模型注册、近轴参照、曲面求交、折射、调节、光斑/PSF、镜片工程。
+src/scene/：素材与深度、距离查询、投影、测试目标、资源生命周期。
+src/render/：眼球剖面、场景后处理、HUD、主题；禁止拥有另一套处方公式。
+src/experiments/：OL01–05 预设、比较约束、解释模板与证据关联。
+src/ui/：控件、布局、词典、快照、导入导出。
+data/：模型/材料注册表、出处、有效域、固定测试场景。
+tests/：独立解析基准、数值收敛、状态与离线端到端测试。
+tools/ 与 dist/：构建/验证工具及离线发布物。
+不得为了目录整齐而过早引入微服务、远程数据库、账户、路由框架或插件平台。
+
+【权威状态：输入与结果分离】
+建议定义下列逻辑结构并生成静态类型或运行时 schema。字段名可微调，但含义、单位、版本和归属不可含糊。
+ExperimentState = {
+  schemaVersion, stateRevision, experimentId,
+  eye: {modelId, modelVersion, axialLengthM, pupilDiameterM, geometryOverrides},
+  accommodation: {mode, ageYears, capacityModelId, capacityOverrideD, manualResponseD},
+  correction: {mode, sphereD, cylinderD, axisRad, vertexDistanceM, addD, designId},
+  lens: {materialId, materialVersion, designConstraints, frameContourM, opticalCenterM},
+  scene: {assetId, assetHash, depthMapId, depthVersion, projection, targetDefinitions},
+  fixation: {targetId, objectDistanceM, isInfinity, fieldDirection},
+  environment: {illuminationModel, luminance, wavelengthMode},
+  computation: {accuracyPreset, modelOptions}
+}
+ViewState = {theme, locale, panelLayout, eyeCamera, comparisonDisplay, displayQuality, overlays}
+ViewState 不进入物理求解；照明、视场、目标距离和实际瞳孔进入物理状态。计算精度配置进入结果溯源，装饰品质不进入。
+scene 是图片、深度和投影的引用；详细结构按 03 定义。内存可共享不可变资源，A/B 快照不能指向会被原地改写的对象。
+derived accommodation、光线轨迹、焦点与图像核只能写入结果，不能复制成另一套可编辑输入。年龄改变如何影响容量、手动覆盖何时解除，由明确 reducer/action 处理。
+
+OpticsResult = {
+  stateRevision, modelId, modelVersion, solverVersion, inputHash,
+  status, validation, validDomain, warnings,
+  accommodation: {demandD, capacityD, responseD, residualD, method},
+  geometry, rayBundle, retinaMetrics, fieldDepthKernelTable,
+  lensMetrics, derivedDistances, evidenceRefs
+}
+字段随功能逐步实现，未支持必须显式 unsupported，不写 0 冒充结果。多个结果分项分别携带验证状态与适用域。没有数据来源的量使用 null/unknown 并显示原因；不得用 NaN 或 Infinity 混入普通 JSON。无限远用显式 isInfinity 标记。
+retinaMetrics 至少区分参考像面位置、视网膜截面的斑尺寸、评价定义；散光不强求单一焦点。fieldDepthKernelTable 记录距离/视场范围、采样方法、核归一化与插值误差。
+
+【计算流水线】
+UI action → 校验并产生新状态 revision → 统一求解 → 匹配 revision 的结果整体提交 → 所有视图与解释同步读取。
+stateRevision 单调递增。异步任务只允许提交当前 revision；旧结果丢弃。新结果尚未就绪时，保留上一组一致画面并明确“计算中”，或使用同 revision 的已声明近似结果；禁止新数字配旧光线、眼球已改变而背景仍显示旧清晰度。
+纯计算模块不得访问 DOM、读取主题或直接改动界面。场景渲染器接受模型结果和源纹理，不根据球镜数值私自猜模糊量。解释模块接收同一结果与上次/参考状态。
+缓存键必须包括影响结果的模型版本、波长、曲面、瞳孔、处方、注视、调节、场景投影与精度；不同子模块可使用严格推导的子集。切换图片仅清理纹理相关缓存；改变物理参数正确失效光学缓存。
+持久化包含 schemaVersion；迁移旧版本时有确定规则，不静默忽略不兼容字段。localStorage 仅保存小型偏好；图片与完整快照是否本地保存由能力探测决定。file:// 存储失败时仍能运行并显式导出文件。
+
+【浏览器渲染路线】
+默认采用浏览器 GPU 后处理（如 WebGL2）处理场景，Canvas/SVG 或同一 GPU 负责眼球；优先复用已有轻量技术。使用现有引擎须证明依赖能离线打包且适合双击 HTML。首版不需要完整三维室内漫游。
+建立至少 2 个层次：正常 GPU 路线；GPU 不可用/上下文丢失时可恢复或采用明确受限的 CPU/低分辨率路线。降级不得悄悄把方向性散光改成等向模糊；不能准确支持的功能明确暂不可用。
+GPU 浮点精度、纹理线性化、透明边缘、上下文释放、图像解码和大图内存必须实际验证。计算 reference 采用可测试的 CPU 双精度；GPU 像素结果用定义的误差指标比较，不要求不同 GPU 逐位一致。
+实时拖动可合并中间事件，尽快响应最终状态；缓存和多级核比无边界增加采样更优先。显示低质量只减少装饰/显示采样；物理求解精度若改变，要记录为数值质量设置并提供误差证据。
+
+【离线资产与安全边界】
+内置首个场景、模型表、材料表、着色器、词典、必要字体后备均离线可用；构建时内嵌或打包。不得运行时访问 CDN、远程 API、在线字体、远程图片。主入口双击后不依赖 fetch 读取邻近 JSON，也不依赖浏览器允许 file:// ES modules；由构建工具解决。
+用户通过文件选择器导入本地图片/场景包。输入按 schema 验证并限制解码尺寸、总像素与资源大小；限制值在 G3/G8 根据设备预算确定并显示。文件名和注释作为文本展示，不能注入 HTML/脚本。
+释放旧图片/纹理/object URL；快照仍引用的资源使用引用计数或等价不可变资源管理。导出可移植实验包时包含必要场景资源，或明确列出缺失外部资源；仅保存路径不算可移植。
+日志不记录整张 base64 图像，也不把素材送到网络。交付前断网和阻断外部请求两种方式检查；浏览器本身的后台流量不应误报为本应用请求。
+
+【主菜单接入】
+最后增加单一“光学实验室 / Optics Lab”入口，指向独立发布物。若当前只有只读 sources 快照，提供可复核补丁/接入说明，在可编辑副本上验证，不修改同步参考文件。没有主应用也能启动、换主题、运行全部实验；不能用主应用变量传入默认眼球或处方。
+若希望入口传入当前主题，可作为可选纯外观参数；缺少该参数必须正常工作。不得读取主应用存储来推断实验状态。菜单接入不能改变原有教学、设备和工件流程。

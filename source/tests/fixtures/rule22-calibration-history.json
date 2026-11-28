@@ -1,0 +1,1242 @@
+{
+  "payloads": [
+    {
+      "variant": {
+        "name": "control",
+        "field": "wheelHeight",
+        "value": 0
+      },
+      "payload": "{\n  \"format\": \"LE9000-LAB-PRACTICE\",\n  \"schemaVersion\": 1,\n  \"replayVersion\": 22,\n  \"practiceMode\": \"explore\",\n  \"profile\": {\n    \"id\": \"le9000sx-pc-ce1-2006\",\n    \"revision\": \"40341-P902K\",\n    \"fingerprint\": \"behavior-v1:fnv1a32:608590f1\"\n  },\n  \"case\": {\n    \"id\": \"first-night\",\n    \"fingerprint\": \"behavior-v1:fnv1a32:522dcbd4\"\n  },\n  \"events\": [\n    {\n      \"type\": \"TRACE\",\n      \"source\": \"FRAME\",\n      \"side\": \"BOTH\"\n    },\n    {\n      \"type\": \"DATA_SET\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"height\",\n      \"value\": 20\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"material\",\n      \"value\": \"PLA\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"frame\",\n      \"value\": \"NYL\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"mode\",\n      \"value\": \"GUI\"\n    },\n    {\n      \"type\": \"MENU\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"ADJUST\",\n      \"direction\": 1\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"MENU\"\n    },\n    {\n      \"type\": \"MENU\"\n    },\n    {\n      \"type\": \"MAINT_SETUP\",\n      \"field\": \"groovePosition\",\n      \"value\": 0.1\n    },\n    {\n      \"type\": \"MAINT_SETUP\",\n      \"field\": \"wheelHeight\",\n      \"value\": 0\n    },\n    {\n      \"type\": \"SFB\"\n    },\n    {\n      \"type\": \"BLOCK\",\n      \"mode\": \"ACT\"\n    },\n    {\n      \"type\": \"MOUNT\"\n    },\n    {\n      \"type\": \"CHUCK\"\n    },\n    {\n      \"type\": \"COVER\",\n      \"closed\": true\n    },\n    {\n      \"type\": \"START\"\n    },\n    {\n      \"type\": \"FINISH\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"START\"\n    },\n    {\n      \"type\": \"FINISH\"\n    },\n    {\n      \"type\": \"COVER\",\n      \"closed\": false\n    },\n    {\n      \"type\": \"CHUCK\"\n    },\n    {\n      \"type\": \"MOUNT\"\n    },\n    {\n      \"type\": \"MAINT_MEASURE\",\n      \"kind\": \"wheelHeight\",\n      \"runId\": \"run-1\",\n      \"value\": 0\n    }\n  ]\n}",
+      "measurements": [
+        {
+          "runId": "run-1",
+          "workpieceId": "R-1",
+          "eye": "R",
+          "kind": "wheelHeight",
+          "bank": "wheelHeight",
+          "target": 0,
+          "actual": 0,
+          "error": 0,
+          "correction": 0,
+          "tilt": 5,
+          "spread": 0,
+          "measured": 0
+        }
+      ]
+    },
+    {
+      "variant": {
+        "name": "no-groove",
+        "field": "wheelHeight",
+        "value": -1
+      },
+      "payload": "{\n  \"format\": \"LE9000-LAB-PRACTICE\",\n  \"schemaVersion\": 1,\n  \"replayVersion\": 22,\n  \"practiceMode\": \"explore\",\n  \"profile\": {\n    \"id\": \"le9000sx-pc-ce1-2006\",\n    \"revision\": \"40341-P902K\",\n    \"fingerprint\": \"behavior-v1:fnv1a32:608590f1\"\n  },\n  \"case\": {\n    \"id\": \"first-night\",\n    \"fingerprint\": \"behavior-v1:fnv1a32:522dcbd4\"\n  },\n  \"events\": [\n    {\n      \"type\": \"TRACE\",\n      \"source\": \"FRAME\",\n      \"side\": \"BOTH\"\n    },\n    {\n      \"type\": \"DATA_SET\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"height\",\n      \"value\": 20\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"material\",\n      \"value\": \"PLA\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"frame\",\n      \"value\": \"NYL\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"mode\",\n      \"value\": \"GUI\"\n    },\n    {\n      \"type\": \"MENU\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"ADJUST\",\n      \"direction\": 1\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"MENU\"\n    },\n    {\n      \"type\": \"MENU\"\n    },\n    {\n      \"type\": \"MAINT_SETUP\",\n      \"field\": \"groovePosition\",\n      \"value\": 0.1\n    },\n    {\n      \"type\": \"MAINT_SETUP\",\n      \"field\": \"wheelHeight\",\n      \"value\": -1\n    },\n    {\n      \"type\": \"SFB\"\n    },\n    {\n      \"type\": \"BLOCK\",\n      \"mode\": \"ACT\"\n    },\n    {\n      \"type\": \"MOUNT\"\n    },\n    {\n      \"type\": \"CHUCK\"\n    },\n    {\n      \"type\": \"COVER\",\n      \"closed\": true\n    },\n    {\n      \"type\": \"START\"\n    },\n    {\n      \"type\": \"FINISH\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"START\"\n    },\n    {\n      \"type\": \"FINISH\"\n    },\n    {\n      \"type\": \"COVER\",\n      \"closed\": false\n    },\n    {\n      \"type\": \"CHUCK\"\n    },\n    {\n      \"type\": \"MOUNT\"\n    },\n    {\n      \"type\": \"MAINT_MEASURE\",\n      \"kind\": \"wheelHeight\",\n      \"runId\": \"run-1\",\n      \"value\": -0.29999999999999827\n    }\n  ]\n}",
+      "measurements": [
+        {
+          "runId": "run-1",
+          "workpieceId": "R-1",
+          "eye": "R",
+          "kind": "wheelHeight",
+          "bank": "wheelHeight",
+          "target": 0,
+          "actual": -0.29999999999999827,
+          "error": -0.29999999999999827,
+          "correction": 0,
+          "tilt": 5,
+          "spread": 0,
+          "measured": -0.29999999999999827
+        }
+      ]
+    },
+    {
+      "variant": {
+        "name": "clipped-axis",
+        "field": "grooveAxis",
+        "value": 5
+      },
+      "payload": "{\n  \"format\": \"LE9000-LAB-PRACTICE\",\n  \"schemaVersion\": 1,\n  \"replayVersion\": 22,\n  \"practiceMode\": \"explore\",\n  \"profile\": {\n    \"id\": \"le9000sx-pc-ce1-2006\",\n    \"revision\": \"40341-P902K\",\n    \"fingerprint\": \"behavior-v1:fnv1a32:608590f1\"\n  },\n  \"case\": {\n    \"id\": \"first-night\",\n    \"fingerprint\": \"behavior-v1:fnv1a32:522dcbd4\"\n  },\n  \"events\": [\n    {\n      \"type\": \"TRACE\",\n      \"source\": \"FRAME\",\n      \"side\": \"BOTH\"\n    },\n    {\n      \"type\": \"DATA_SET\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"height\",\n      \"value\": 20\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"material\",\n      \"value\": \"PLA\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"frame\",\n      \"value\": \"NYL\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"mode\",\n      \"value\": \"GUI\"\n    },\n    {\n      \"type\": \"MENU\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"ADJUST\",\n      \"direction\": 1\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"MENU\"\n    },\n    {\n      \"type\": \"MENU\"\n    },\n    {\n      \"type\": \"MAINT_SETUP\",\n      \"field\": \"groovePosition\",\n      \"value\": 0.1\n    },\n    {\n      \"type\": \"MAINT_SETUP\",\n      \"field\": \"grooveAxis\",\n      \"value\": 5\n    },\n    {\n      \"type\": \"SFB\"\n    },\n    {\n      \"type\": \"BLOCK\",\n      \"mode\": \"ACT\"\n    },\n    {\n      \"type\": \"MOUNT\"\n    },\n    {\n      \"type\": \"CHUCK\"\n    },\n    {\n      \"type\": \"COVER\",\n      \"closed\": true\n    },\n    {\n      \"type\": \"START\"\n    },\n    {\n      \"type\": \"FINISH\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"START\"\n    },\n    {\n      \"type\": \"FINISH\"\n    },\n    {\n      \"type\": \"COVER\",\n      \"closed\": false\n    },\n    {\n      \"type\": \"CHUCK\"\n    },\n    {\n      \"type\": \"MOUNT\"\n    },\n    {\n      \"type\": \"MAINT_MEASURE\",\n      \"kind\": \"GROOVE\",\n      \"runId\": \"run-1\",\n      \"value\": 3.107171468236819\n    }\n  ]\n}",
+      "measurements": [
+        {
+          "runId": "run-1",
+          "workpieceId": "R-1",
+          "eye": "R",
+          "kind": "GROOVE",
+          "bank": "PLA_GROOVE",
+          "target": 0,
+          "actual": 3.107171468236819,
+          "error": 3.107171468236819,
+          "correction": 0,
+          "tilt": 5,
+          "spread": 1.8747959434666321,
+          "measured": 3.107171468236819
+        }
+      ]
+    }
+  ],
+  "progress": {
+    "schemaVersion": 4,
+    "scoringVersion": "modeled-checks-v2",
+    "current": {
+      "attemptId": "22222222-2222-4222-8222-222222222222",
+      "caseId": "first-night",
+      "title": "01 · 第一副眼镜",
+      "custom": false,
+      "mode": "guided",
+      "deviceType": "PLB-2R",
+      "requiredEyes": [
+        "R",
+        "L"
+      ],
+      "status": "completed",
+      "createdAt": "2026-11-09T01:01:00.000Z",
+      "startedAt": "2026-11-09T01:01:00.000Z",
+      "updatedAt": "2026-11-09T01:01:00.000Z",
+      "endedAt": "2026-11-09T01:01:00.000Z",
+      "payload": "{\n  \"format\": \"LE9000-LAB-PRACTICE\",\n  \"schemaVersion\": 1,\n  \"replayVersion\": 22,\n  \"practiceMode\": \"guided\",\n  \"profile\": {\n    \"id\": \"le9000sx-plb2r-ce1-2006\",\n    \"revision\": \"40341-P902K\",\n    \"fingerprint\": \"behavior-v1:fnv1a32:4285dfdf\"\n  },\n  \"case\": {\n    \"id\": \"first-night\",\n    \"fingerprint\": \"behavior-v1:fnv1a32:522dcbd4\"\n  },\n  \"events\": [\n    {\n      \"type\": \"TRACE\",\n      \"source\": \"FRAME\",\n      \"side\": \"BOTH\"\n    },\n    {\n      \"type\": \"DATA_SET\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"heightForm\",\n      \"value\": \"BT\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"height\",\n      \"value\": 20\n    },\n    {\n      \"type\": \"BLOCK\",\n      \"mode\": \"ACT\"\n    },\n    {\n      \"type\": \"MOUNT\"\n    },\n    {\n      \"type\": \"CHUCK\"\n    },\n    {\n      \"type\": \"COVER\",\n      \"closed\": true\n    },\n    {\n      \"type\": \"START\"\n    },\n    {\n      \"type\": \"FINISH\"\n    },\n    {\n      \"type\": \"COVER\",\n      \"closed\": false\n    },\n    {\n      \"type\": \"CHUCK\"\n    },\n    {\n      \"type\": \"MOUNT\"\n    },\n    {\n      \"type\": \"EYE\",\n      \"eye\": \"L\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"heightForm\",\n      \"value\": \"BT\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"height\",\n      \"value\": 20\n    },\n    {\n      \"type\": \"BLOCK\",\n      \"mode\": \"ACT\"\n    },\n    {\n      \"type\": \"MOUNT\"\n    },\n    {\n      \"type\": \"CHUCK\"\n    },\n    {\n      \"type\": \"COVER\",\n      \"closed\": true\n    },\n    {\n      \"type\": \"START\"\n    },\n    {\n      \"type\": \"FINISH\"\n    }\n  ]\n}",
+      "result": {
+        "scoringVersion": "modeled-checks-v2",
+        "score": 96.15,
+        "accuracy": 96.15,
+        "passed": 25,
+        "failed": 1,
+        "unknown": 0,
+        "verdict": "fail",
+        "eyes": [
+          {
+            "eye": "R",
+            "runId": "run-1",
+            "workpieceId": "R-1",
+            "checks": [
+              {
+                "id": "workpiece",
+                "label": "工件与制块身份",
+                "status": "pass",
+                "detail": "该眼及该工件的制块记录匹配；杯中心位于毛坯内。这只是必要条件，未验证完整杯足迹、粘贴强度或夹具碰撞。"
+              },
+              {
+                "id": "outline",
+                "label": "目标轮廓",
+                "status": "pass",
+                "detail": "当前输出与病例目标的双向采样点至轮廓最大距离为 0.000 mm。教学容差为 0.10 mm，并非制造或装配合格标准；本病例未要求额外尺寸补偿。"
+              },
+              {
+                "id": "position",
+                "label": "定位参考点",
+                "status": "pass",
+                "detail": "水平误差 0.00 mm，垂直误差 0.00 mm。练习判定阈值为 0.10 mm（教学阈值，不是验收标准）。"
+              },
+              {
+                "id": "coverage",
+                "label": "毛坯覆盖",
+                "status": "pass",
+                "detail": "采样所需直径 56.391 mm；现有 70.000 mm；采样径向余量 6.805 mm。连续曲线所需直径位于 [56.3910, 56.3945] mm；已计入最大 0.001773 mm 的曲线采样误差界。"
+              },
+              {
+                "id": "orientation-mark",
+                "label": "杯体上方标记操作",
+                "status": "pass",
+                "detail": "杯体与适配器上方标记对齐。"
+              },
+              {
+                "id": "orientation-block",
+                "label": "制块方向操作",
+                "status": "pass",
+                "detail": "杯与镜片定位标记保持规定方向。"
+              },
+              {
+                "id": "orientation",
+                "label": "光学方向",
+                "status": "pass",
+                "detail": "单光散光轴以 180° 为周期；此处轴向偏转 0.0°，不据此编造视力或加工处方变化。"
+              },
+              {
+                "id": "material",
+                "label": "材料选择",
+                "status": "pass",
+                "detail": "面板材料与病例实际材料一致。"
+              },
+              {
+                "id": "frame",
+                "label": "镜框类别",
+                "status": "pass",
+                "detail": "面板镜框类别与病例一致。"
+              },
+              {
+                "id": "reference",
+                "label": "定位方式",
+                "status": "pass",
+                "detail": "单光镜片使用光学参考点。"
+              },
+              {
+                "id": "fixture",
+                "label": "夹具轮廓与加工范围",
+                "status": "pass",
+                "detail": "输入为独立声明的合成夹具椭圆外廓；比较夹具与目标轮廓，不模拟砂轮扫掠、夹具高度或真机传感器。原厂最小加工尺寸另列，不当作夹具实测尺寸。 当前 STANDARD，轮廓余量 0.877 mm。"
+              },
+              {
+                "id": "section-target",
+                "label": "病例截面要求",
+                "status": "pass",
+                "detail": "独立病例要求包括尖边深度 / 半宽，或槽宽、槽深及两侧壁余量；模型内满足。此结论仅限合成几何，不替代装配或张力检验。"
+              },
+              {
+                "id": "section-model",
+                "label": "合成曲面截面",
+                "status": "pass",
+                "detail": "采用病例独立输入的合成曲面计算；参数实际影响截面，但不等于原厂曲线算法或真实装框质量。"
+              }
+            ],
+            "review": {
+              "available": true,
+              "runId": "run-1",
+              "eye": "R",
+              "workpieceId": "R-1",
+              "headline": "已建模几何项目通过；仍需检查操作风险及实物结果。",
+              "process": {
+                "complete": true,
+                "stages": [
+                  "MEASURE",
+                  "ROUGH",
+                  "FINISH"
+                ],
+                "operation": "INITIAL"
+              },
+              "dimensions": [
+                {
+                  "id": "position",
+                  "label": "定位参考点",
+                  "status": "pass",
+                  "summary": "水平误差 0.00 mm，垂直误差 0.00 mm。",
+                  "details": [
+                    "采用该眼加工快照，病例参考点保持独立；0.10 mm 为教学判定阈值。",
+                    "实际参考点 = 输入参考点 + 设备假定杯偏移 − 旋转后的实物杯偏移；单独改机器设置不会移动已经贴好的杯子。",
+                    "本次保留左右眼独立 PD，不默认平均分配。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "R 单眼 PD",
+                      "value": 31,
+                      "expected": 31,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "PD 形式",
+                      "value": "MONO"
+                    },
+                    {
+                      "label": "高度输入",
+                      "value": 20,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "高度参考",
+                      "value": "BT"
+                    },
+                    {
+                      "label": "布局",
+                      "value": "ACT"
+                    },
+                    {
+                      "label": "输入参考点",
+                      "value": {
+                        "x": -3,
+                        "y": 2
+                      }
+                    },
+                    {
+                      "label": "实际参考点",
+                      "value": {
+                        "x": -3,
+                        "y": 2
+                      }
+                    },
+                    {
+                      "label": "病例参考点",
+                      "value": {
+                        "x": -3,
+                        "y": 2
+                      }
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 2,
+                      "type": "DATA",
+                      "text": "双框轮廓和实测 FPD 已载入。另一眼使用所选基准眼镜像并保留各眼二维周长（尺寸分配为工程近似）。 双眼高度已应用 Layout preset；请按工单核对并输入所需高度。"
+                    },
+                    {
+                      "n": 3,
+                      "type": "SET",
+                      "text": "高度参考已切换至 BT，按 0.1 mm 输入网格量化，定位点最多变化 0.05 mm（本次 0.0000 mm）。这是教学转换约定，不是原厂固件切换精度声明。"
+                    },
+                    {
+                      "n": 4,
+                      "type": "SET",
+                      "text": "已更改 height。病例目标与已制块工件保持不变。"
+                    },
+                    {
+                      "n": 5,
+                      "type": "BLOCK",
+                      "text": "CE-1 教学制块：杯对准当前镜片的定位标记；单光为光学参考点，渐进为远用配镜定位点。"
+                    },
+                    {
+                      "n": 6,
+                      "type": "MOUNT",
+                      "text": "杯已插入适配器；保持手扶镜片、对齐上方标记，再按 CHUCK 夹紧。未夹紧时不能松手或关罩。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "not-needed",
+                    "label": "本项没有已确认的修正需求",
+                    "detail": "所选工序的已建模项目没有新增修正需求；真实装配、光学验收及加工质量仍未验证。"
+                  }
+                },
+                {
+                  "id": "outline",
+                  "label": "轮廓与尺寸",
+                  "status": "pass",
+                  "summary": "目标轮廓最大采样偏差 0.000 mm。",
+                  "details": [
+                    "当前输出与病例目标的双向采样点至轮廓最大距离为 0.000 mm。教学容差为 0.10 mm，并非制造或装配合格标准；本病例未要求额外尺寸补偿。",
+                    "SIZ 采用已说明的径向补偿近似；不是制造或装框松紧验收。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "SIZ",
+                      "value": 0,
+                      "expected": 0,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "轮廓来源",
+                      "value": "FRAME"
+                    },
+                    {
+                      "label": "镜像近似",
+                      "value": true
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 1,
+                      "type": "TRACE",
+                      "text": "已完成双眼描形。 按 DATA SET 调入；当前加工快照保持不变。"
+                    },
+                    {
+                      "n": 2,
+                      "type": "DATA",
+                      "text": "双框轮廓和实测 FPD 已载入。另一眼使用所选基准眼镜像并保留各眼二维周长（尺寸分配为工程近似）。 双眼高度已应用 Layout preset；请按工单核对并输入所需高度。"
+                    },
+                    {
+                      "n": 3,
+                      "type": "SET",
+                      "text": "高度参考已切换至 BT，按 0.1 mm 输入网格量化，定位点最多变化 0.05 mm（本次 0.0000 mm）。这是教学转换约定，不是原厂固件切换精度声明。"
+                    },
+                    {
+                      "n": 4,
+                      "type": "SET",
+                      "text": "已更改 height。病例目标与已制块工件保持不变。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "not-needed",
+                    "label": "本项没有已确认的修正需求",
+                    "detail": "所选工序的已建模项目没有新增修正需求；真实装配、光学验收及加工质量仍未验证。"
+                  }
+                },
+                {
+                  "id": "coverage",
+                  "label": "可用材料覆盖",
+                  "status": "pass",
+                  "summary": "采样径向余量 6.805 mm。",
+                  "details": [
+                    "采样所需直径 56.391 mm；现有 70.000 mm；采样径向余量 6.805 mm。连续曲线所需直径位于 [56.3910, 56.3945] mm；已计入最大 0.001773 mm 的曲线采样误差界。",
+                    "修改输入只能改变切削位置，不能让毛坯或旧镜片长出材料。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "毛坯直径",
+                      "value": 70,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "本次所需直径",
+                      "value": 56.39098610562236,
+                      "unit": "mm"
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 3,
+                      "type": "SET",
+                      "text": "高度参考已切换至 BT，按 0.1 mm 输入网格量化，定位点最多变化 0.05 mm（本次 0.0000 mm）。这是教学转换约定，不是原厂固件切换精度声明。"
+                    },
+                    {
+                      "n": 4,
+                      "type": "SET",
+                      "text": "已更改 height。病例目标与已制块工件保持不变。"
+                    },
+                    {
+                      "n": 5,
+                      "type": "BLOCK",
+                      "text": "CE-1 教学制块：杯对准当前镜片的定位标记；单光为光学参考点，渐进为远用配镜定位点。"
+                    },
+                    {
+                      "n": 6,
+                      "type": "MOUNT",
+                      "text": "杯已插入适配器；保持手扶镜片、对齐上方标记，再按 CHUCK 夹紧。未夹紧时不能松手或关罩。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "not-needed",
+                    "label": "本项没有已确认的修正需求",
+                    "detail": "所选工序的已建模项目没有新增修正需求；真实装配、光学验收及加工质量仍未验证。"
+                  }
+                },
+                {
+                  "id": "material",
+                  "label": "材料与工艺选择",
+                  "status": "pass",
+                  "summary": "面板材料与实物材料一致。",
+                  "details": [
+                    "面板材料与病例实际材料一致。",
+                    "改材料按钮不改变镜片的既有材料和处方；崩边、温升或滑片程度不由此模型预测。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "面板材料",
+                      "value": "PLA",
+                      "expected": "PLA"
+                    },
+                    {
+                      "label": "杯型",
+                      "value": "lens"
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 3,
+                      "type": "SET",
+                      "text": "高度参考已切换至 BT，按 0.1 mm 输入网格量化，定位点最多变化 0.05 mm（本次 0.0000 mm）。这是教学转换约定，不是原厂固件切换精度声明。"
+                    },
+                    {
+                      "n": 4,
+                      "type": "SET",
+                      "text": "已更改 height。病例目标与已制块工件保持不变。"
+                    },
+                    {
+                      "n": 5,
+                      "type": "BLOCK",
+                      "text": "CE-1 教学制块：杯对准当前镜片的定位标记；单光为光学参考点，渐进为远用配镜定位点。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "not-needed",
+                    "label": "本项没有已确认的修正需求",
+                    "detail": "材料选择本身没有已确认偏差。"
+                  }
+                },
+                {
+                  "id": "frame",
+                  "label": "框类别与定位方式",
+                  "status": "pass",
+                  "summary": "框类别 MTL；布局 ACT。",
+                  "details": [
+                    "面板镜框类别与病例一致。",
+                    "单光镜片使用光学参考点。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "框类别",
+                      "value": "MTL",
+                      "expected": "MTL"
+                    },
+                    {
+                      "label": "布局",
+                      "value": "ACT"
+                    },
+                    {
+                      "label": "镜片类型",
+                      "value": "SV"
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 3,
+                      "type": "SET",
+                      "text": "高度参考已切换至 BT，按 0.1 mm 输入网格量化，定位点最多变化 0.05 mm（本次 0.0000 mm）。这是教学转换约定，不是原厂固件切换精度声明。"
+                    },
+                    {
+                      "n": 4,
+                      "type": "SET",
+                      "text": "已更改 height。病例目标与已制块工件保持不变。"
+                    },
+                    {
+                      "n": 5,
+                      "type": "BLOCK",
+                      "text": "CE-1 教学制块：杯对准当前镜片的定位标记；单光为光学参考点，渐进为远用配镜定位点。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "not-needed",
+                    "label": "本项没有已确认的修正需求",
+                    "detail": "所选工序的已建模项目没有新增修正需求；真实装配、光学验收及加工质量仍未验证。"
+                  }
+                },
+                {
+                  "id": "orientation",
+                  "label": "方向影响与标记遵从",
+                  "status": "pass",
+                  "summary": "合计装夹转角 0.0°；装夹标记方向一致。制块标记方向一致。",
+                  "details": [
+                    "单光散光轴以 180° 为周期；此处轴向偏转 0.0°，不据此编造视力或加工处方变化。",
+                    "当前模型未因此确认光学定位方向失败；这与是否按杯体标记操作分开评价。",
+                    "制块角与装夹角即使相互抵消，也不能证明两个步骤都遵守了标记要求。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "制块角",
+                      "value": 0,
+                      "unit": "°"
+                    },
+                    {
+                      "label": "装夹角",
+                      "value": 0,
+                      "unit": "°"
+                    },
+                    {
+                      "label": "标记遵从",
+                      "value": true
+                    },
+                    {
+                      "label": "制块标记遵从",
+                      "value": true
+                    },
+                    {
+                      "label": "模型方向要求满足",
+                      "value": true
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 5,
+                      "type": "BLOCK",
+                      "text": "CE-1 教学制块：杯对准当前镜片的定位标记；单光为光学参考点，渐进为远用配镜定位点。"
+                    },
+                    {
+                      "n": 6,
+                      "type": "MOUNT",
+                      "text": "杯已插入适配器；保持手扶镜片、对齐上方标记，再按 CHUCK 夹紧。未夹紧时不能松手或关罩。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "not-needed",
+                    "label": "本项没有已确认的修正需求",
+                    "detail": "所选工序的已建模项目没有新增修正需求；真实装配、光学验收及加工质量仍未验证。"
+                  }
+                },
+                {
+                  "id": "fixture",
+                  "label": "夹具与加工范围",
+                  "status": "approximation",
+                  "summary": "所选 STANDARD，合成外廓余量 0.877 mm。",
+                  "details": [
+                    "输入为独立声明的合成夹具椭圆外廓；比较夹具与目标轮廓，不模拟砂轮扫掠、夹具高度或真机传感器。原厂最小加工尺寸另列，不当作夹具实测尺寸。",
+                    "关闭 Half eye check 只抑制提示，不会改变实物夹具。原厂完整加工范围及三维碰撞未验证。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "实物夹具",
+                      "value": "STANDARD"
+                    },
+                    {
+                      "label": "Half eye check",
+                      "value": "Exec"
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 9,
+                      "type": "START",
+                      "text": "开始虚拟加工：测量 → 粗磨 → 精磨。计算使用锁定快照；不会自动识别病例的错误 PD、材料或制块目标。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "not-needed",
+                    "label": "本项没有已确认的修正需求",
+                    "detail": "合成外廓项目未发现干涉；这不验证真实夹具碰撞。"
+                  }
+                },
+                {
+                  "id": "section",
+                  "label": "截面与旧切口",
+                  "status": "approximation",
+                  "summary": "最小合成边厚 3.097 mm；本次没有已记录的先前切口。",
+                  "details": [
+                    "槽宽、槽深及侧壁要求来自病例；合成截面不等于真实绳槽张力、尖边适配或强度验证。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "{{profile.PNT}}",
+                      "value": 0,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "DEP",
+                      "value": 0.3,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "WID",
+                      "value": 0.6,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "前侧 SFB",
+                      "value": 0.2,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "后侧 SFB",
+                      "value": 0.3,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "本次执行阶段",
+                      "value": [
+                        "MEASURE",
+                        "ROUGH",
+                        "FINISH"
+                      ]
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 9,
+                      "type": "START",
+                      "text": "开始虚拟加工：测量 → 粗磨 → 精磨。计算使用锁定快照；不会自动识别病例的错误 PD、材料或制块目标。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "not-needed",
+                    "label": "本项没有已确认的修正需求",
+                    "detail": "所选工序的已建模项目没有新增修正需求；真实装配、光学验收及加工质量仍未验证。"
+                  }
+                }
+              ],
+              "recovery": {
+                "kind": "not-needed",
+                "label": "本项没有已确认的修正需求",
+                "detail": "所选工序的已建模项目没有新增修正需求；真实装配、光学验收及加工质量仍未验证。"
+              },
+              "recoveryScope": "所选加工记录结束时；当前建议另受后续加工限制",
+              "appliesToCurrentStock": true,
+              "unknown": [
+                "原厂三维镜像尺寸分配及轮廓适配",
+                "合成曲面与真实镜片表面 / 边厚的差异",
+                "实物尖边 / 沟槽吻合及装配松紧",
+                "磨削力、温升、崩边与滑片",
+                "实物机测量及误差",
+                "光学度数验收与耐久性"
+              ],
+              "historyCoverage": {
+                "complete": true,
+                "detail": "以下为仍保留的相关操作记录，含可能无效的按键尝试；实际生效值以加工快照为准。"
+              },
+              "source": "加工快照与结果记录；定位为公开刚体几何，修正分类为保守教学推断。"
+            },
+            "pending": [],
+            "unknown": [
+              "原厂三维镜像尺寸分配及轮廓适配",
+              "合成曲面与真实镜片表面 / 边厚的差异",
+              "实物尖边 / 沟槽吻合及装配松紧",
+              "磨削力、温升、崩边与滑片",
+              "实物机测量及误差",
+              "光学度数验收与耐久性"
+            ]
+          },
+          {
+            "eye": "L",
+            "runId": "run-2",
+            "workpieceId": "L-1",
+            "checks": [
+              {
+                "id": "workpiece",
+                "label": "工件与制块身份",
+                "status": "pass",
+                "detail": "该眼及该工件的制块记录匹配；杯中心位于毛坯内。这只是必要条件，未验证完整杯足迹、粘贴强度或夹具碰撞。"
+              },
+              {
+                "id": "outline",
+                "label": "目标轮廓",
+                "status": "fail",
+                "detail": "当前输出与病例目标的双向采样点至轮廓最大距离为 0.661 mm。教学容差为 0.10 mm，并非制造或装配合格标准；本病例未要求额外尺寸补偿。"
+              },
+              {
+                "id": "position",
+                "label": "定位参考点",
+                "status": "pass",
+                "detail": "水平误差 0.00 mm，垂直误差 0.00 mm。练习判定阈值为 0.10 mm（教学阈值，不是验收标准）。"
+              },
+              {
+                "id": "coverage",
+                "label": "毛坯覆盖",
+                "status": "pass",
+                "detail": "采样所需直径 56.066 mm；现有 70.000 mm；采样径向余量 6.967 mm。连续曲线所需直径位于 [56.0655, 56.0691] mm；已计入最大 0.001761 mm 的曲线采样误差界。"
+              },
+              {
+                "id": "orientation-mark",
+                "label": "杯体上方标记操作",
+                "status": "pass",
+                "detail": "杯体与适配器上方标记对齐。"
+              },
+              {
+                "id": "orientation-block",
+                "label": "制块方向操作",
+                "status": "pass",
+                "detail": "杯与镜片定位标记保持规定方向。"
+              },
+              {
+                "id": "orientation",
+                "label": "光学方向",
+                "status": "pass",
+                "detail": "单光散光轴以 180° 为周期；此处轴向偏转 0.0°，不据此编造视力或加工处方变化。"
+              },
+              {
+                "id": "material",
+                "label": "材料选择",
+                "status": "pass",
+                "detail": "面板材料与病例实际材料一致。"
+              },
+              {
+                "id": "frame",
+                "label": "镜框类别",
+                "status": "pass",
+                "detail": "面板镜框类别与病例一致。"
+              },
+              {
+                "id": "reference",
+                "label": "定位方式",
+                "status": "pass",
+                "detail": "单光镜片使用光学参考点。"
+              },
+              {
+                "id": "fixture",
+                "label": "夹具轮廓与加工范围",
+                "status": "pass",
+                "detail": "输入为独立声明的合成夹具椭圆外廓；比较夹具与目标轮廓，不模拟砂轮扫掠、夹具高度或真机传感器。原厂最小加工尺寸另列，不当作夹具实测尺寸。 当前 STANDARD，轮廓余量 0.758 mm。"
+              },
+              {
+                "id": "section-target",
+                "label": "病例截面要求",
+                "status": "pass",
+                "detail": "独立病例要求包括尖边深度 / 半宽，或槽宽、槽深及两侧壁余量；模型内满足。此结论仅限合成几何，不替代装配或张力检验。"
+              },
+              {
+                "id": "section-model",
+                "label": "合成曲面截面",
+                "status": "pass",
+                "detail": "采用病例独立输入的合成曲面计算；参数实际影响截面，但不等于原厂曲线算法或真实装框质量。"
+              }
+            ],
+            "review": {
+              "available": true,
+              "runId": "run-2",
+              "eye": "L",
+              "workpieceId": "L-1",
+              "headline": "加工已完成；逐项检查偏差、风险与待办工序。",
+              "process": {
+                "complete": true,
+                "stages": [
+                  "MEASURE",
+                  "ROUGH",
+                  "FINISH"
+                ],
+                "operation": "INITIAL"
+              },
+              "dimensions": [
+                {
+                  "id": "position",
+                  "label": "定位参考点",
+                  "status": "pass",
+                  "summary": "水平误差 0.00 mm，垂直误差 0.00 mm。",
+                  "details": [
+                    "采用该眼加工快照，病例参考点保持独立；0.10 mm 为教学判定阈值。",
+                    "实际参考点 = 输入参考点 + 设备假定杯偏移 − 旋转后的实物杯偏移；单独改机器设置不会移动已经贴好的杯子。",
+                    "本次保留左右眼独立 PD，不默认平均分配。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "L 单眼 PD",
+                      "value": 31,
+                      "expected": 31,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "PD 形式",
+                      "value": "MONO"
+                    },
+                    {
+                      "label": "高度输入",
+                      "value": 20,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "高度参考",
+                      "value": "BT"
+                    },
+                    {
+                      "label": "布局",
+                      "value": "ACT"
+                    },
+                    {
+                      "label": "输入参考点",
+                      "value": {
+                        "x": 3,
+                        "y": 2
+                      }
+                    },
+                    {
+                      "label": "实际参考点",
+                      "value": {
+                        "x": 3,
+                        "y": 2
+                      }
+                    },
+                    {
+                      "label": "病例参考点",
+                      "value": {
+                        "x": 3,
+                        "y": 2
+                      }
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 15,
+                      "type": "SET",
+                      "text": "高度参考已切换至 BT，按 0.1 mm 输入网格量化，定位点最多变化 0.05 mm（本次 0.0000 mm）。这是教学转换约定，不是原厂固件切换精度声明。"
+                    },
+                    {
+                      "n": 16,
+                      "type": "SET",
+                      "text": "已更改 height。病例目标与已制块工件保持不变。"
+                    },
+                    {
+                      "n": 17,
+                      "type": "BLOCK",
+                      "text": "CE-1 教学制块：杯对准当前镜片的定位标记；单光为光学参考点，渐进为远用配镜定位点。"
+                    },
+                    {
+                      "n": 18,
+                      "type": "MOUNT",
+                      "text": "杯已插入适配器；保持手扶镜片、对齐上方标记，再按 CHUCK 夹紧。未夹紧时不能松手或关罩。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "new-workpiece",
+                    "label": "当前目标需要新工件",
+                    "detail": "病例目标在正确定位下超出已剩余轮廓或原始可用材料；减材不能补回缺失部分。须换新工件并重新核对设置，改变 PD / 高度不会恢复材料。"
+                  }
+                },
+                {
+                  "id": "outline",
+                  "label": "轮廓与尺寸",
+                  "status": "fail",
+                  "summary": "目标轮廓最大采样偏差 0.661 mm。",
+                  "details": [
+                    "当前输出与病例目标的双向采样点至轮廓最大距离为 0.661 mm。教学容差为 0.10 mm，并非制造或装配合格标准；本病例未要求额外尺寸补偿。",
+                    "SIZ 采用已说明的径向补偿近似；不是制造或装框松紧验收。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "SIZ",
+                      "value": 0,
+                      "expected": 0,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "轮廓来源",
+                      "value": "FRAME"
+                    },
+                    {
+                      "label": "镜像近似",
+                      "value": true
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 15,
+                      "type": "SET",
+                      "text": "高度参考已切换至 BT，按 0.1 mm 输入网格量化，定位点最多变化 0.05 mm（本次 0.0000 mm）。这是教学转换约定，不是原厂固件切换精度声明。"
+                    },
+                    {
+                      "n": 16,
+                      "type": "SET",
+                      "text": "已更改 height。病例目标与已制块工件保持不变。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "new-workpiece",
+                    "label": "当前目标需要新工件",
+                    "detail": "病例目标在正确定位下超出已剩余轮廓或原始可用材料；减材不能补回缺失部分。须换新工件并重新核对设置，改变 PD / 高度不会恢复材料。"
+                  }
+                },
+                {
+                  "id": "coverage",
+                  "label": "可用材料覆盖",
+                  "status": "pass",
+                  "summary": "采样径向余量 6.967 mm。",
+                  "details": [
+                    "采样所需直径 56.066 mm；现有 70.000 mm；采样径向余量 6.967 mm。连续曲线所需直径位于 [56.0655, 56.0691] mm；已计入最大 0.001761 mm 的曲线采样误差界。",
+                    "修改输入只能改变切削位置，不能让毛坯或旧镜片长出材料。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "毛坯直径",
+                      "value": 70,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "本次所需直径",
+                      "value": 56.06554681473253,
+                      "unit": "mm"
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 15,
+                      "type": "SET",
+                      "text": "高度参考已切换至 BT，按 0.1 mm 输入网格量化，定位点最多变化 0.05 mm（本次 0.0000 mm）。这是教学转换约定，不是原厂固件切换精度声明。"
+                    },
+                    {
+                      "n": 16,
+                      "type": "SET",
+                      "text": "已更改 height。病例目标与已制块工件保持不变。"
+                    },
+                    {
+                      "n": 17,
+                      "type": "BLOCK",
+                      "text": "CE-1 教学制块：杯对准当前镜片的定位标记；单光为光学参考点，渐进为远用配镜定位点。"
+                    },
+                    {
+                      "n": 18,
+                      "type": "MOUNT",
+                      "text": "杯已插入适配器；保持手扶镜片、对齐上方标记，再按 CHUCK 夹紧。未夹紧时不能松手或关罩。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "new-workpiece",
+                    "label": "当前目标需要新工件",
+                    "detail": "病例目标在正确定位下超出已剩余轮廓或原始可用材料；减材不能补回缺失部分。须换新工件并重新核对设置，改变 PD / 高度不会恢复材料。"
+                  }
+                },
+                {
+                  "id": "material",
+                  "label": "材料与工艺选择",
+                  "status": "pass",
+                  "summary": "面板材料与实物材料一致。",
+                  "details": [
+                    "面板材料与病例实际材料一致。",
+                    "改材料按钮不改变镜片的既有材料和处方；崩边、温升或滑片程度不由此模型预测。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "面板材料",
+                      "value": "PLA",
+                      "expected": "PLA"
+                    },
+                    {
+                      "label": "杯型",
+                      "value": "lens"
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 15,
+                      "type": "SET",
+                      "text": "高度参考已切换至 BT，按 0.1 mm 输入网格量化，定位点最多变化 0.05 mm（本次 0.0000 mm）。这是教学转换约定，不是原厂固件切换精度声明。"
+                    },
+                    {
+                      "n": 16,
+                      "type": "SET",
+                      "text": "已更改 height。病例目标与已制块工件保持不变。"
+                    },
+                    {
+                      "n": 17,
+                      "type": "BLOCK",
+                      "text": "CE-1 教学制块：杯对准当前镜片的定位标记；单光为光学参考点，渐进为远用配镜定位点。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "not-needed",
+                    "label": "本项没有已确认的修正需求",
+                    "detail": "材料选择本身没有已确认偏差。"
+                  }
+                },
+                {
+                  "id": "frame",
+                  "label": "框类别与定位方式",
+                  "status": "pass",
+                  "summary": "框类别 MTL；布局 ACT。",
+                  "details": [
+                    "面板镜框类别与病例一致。",
+                    "单光镜片使用光学参考点。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "框类别",
+                      "value": "MTL",
+                      "expected": "MTL"
+                    },
+                    {
+                      "label": "布局",
+                      "value": "ACT"
+                    },
+                    {
+                      "label": "镜片类型",
+                      "value": "SV"
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 15,
+                      "type": "SET",
+                      "text": "高度参考已切换至 BT，按 0.1 mm 输入网格量化，定位点最多变化 0.05 mm（本次 0.0000 mm）。这是教学转换约定，不是原厂固件切换精度声明。"
+                    },
+                    {
+                      "n": 16,
+                      "type": "SET",
+                      "text": "已更改 height。病例目标与已制块工件保持不变。"
+                    },
+                    {
+                      "n": 17,
+                      "type": "BLOCK",
+                      "text": "CE-1 教学制块：杯对准当前镜片的定位标记；单光为光学参考点，渐进为远用配镜定位点。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "new-workpiece",
+                    "label": "当前目标需要新工件",
+                    "detail": "病例目标在正确定位下超出已剩余轮廓或原始可用材料；减材不能补回缺失部分。须换新工件并重新核对设置，改变 PD / 高度不会恢复材料。"
+                  }
+                },
+                {
+                  "id": "orientation",
+                  "label": "方向影响与标记遵从",
+                  "status": "pass",
+                  "summary": "合计装夹转角 0.0°；装夹标记方向一致。制块标记方向一致。",
+                  "details": [
+                    "单光散光轴以 180° 为周期；此处轴向偏转 0.0°，不据此编造视力或加工处方变化。",
+                    "当前模型未因此确认光学定位方向失败；这与是否按杯体标记操作分开评价。",
+                    "制块角与装夹角即使相互抵消，也不能证明两个步骤都遵守了标记要求。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "制块角",
+                      "value": 0,
+                      "unit": "°"
+                    },
+                    {
+                      "label": "装夹角",
+                      "value": 0,
+                      "unit": "°"
+                    },
+                    {
+                      "label": "标记遵从",
+                      "value": true
+                    },
+                    {
+                      "label": "制块标记遵从",
+                      "value": true
+                    },
+                    {
+                      "label": "模型方向要求满足",
+                      "value": true
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 17,
+                      "type": "BLOCK",
+                      "text": "CE-1 教学制块：杯对准当前镜片的定位标记；单光为光学参考点，渐进为远用配镜定位点。"
+                    },
+                    {
+                      "n": 18,
+                      "type": "MOUNT",
+                      "text": "杯已插入适配器；保持手扶镜片、对齐上方标记，再按 CHUCK 夹紧。未夹紧时不能松手或关罩。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "new-workpiece",
+                    "label": "当前目标需要新工件",
+                    "detail": "病例目标在正确定位下超出已剩余轮廓或原始可用材料；减材不能补回缺失部分。须换新工件并重新核对设置，改变 PD / 高度不会恢复材料。"
+                  }
+                },
+                {
+                  "id": "fixture",
+                  "label": "夹具与加工范围",
+                  "status": "approximation",
+                  "summary": "所选 STANDARD，合成外廓余量 0.758 mm。",
+                  "details": [
+                    "输入为独立声明的合成夹具椭圆外廓；比较夹具与目标轮廓，不模拟砂轮扫掠、夹具高度或真机传感器。原厂最小加工尺寸另列，不当作夹具实测尺寸。",
+                    "关闭 Half eye check 只抑制提示，不会改变实物夹具。原厂完整加工范围及三维碰撞未验证。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "实物夹具",
+                      "value": "STANDARD"
+                    },
+                    {
+                      "label": "Half eye check",
+                      "value": "Exec"
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 21,
+                      "type": "START",
+                      "text": "开始虚拟加工：测量 → 粗磨 → 精磨。计算使用锁定快照；不会自动识别病例的错误 PD、材料或制块目标。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "not-needed",
+                    "label": "本项没有已确认的修正需求",
+                    "detail": "合成外廓项目未发现干涉；这不验证真实夹具碰撞。"
+                  }
+                },
+                {
+                  "id": "section",
+                  "label": "截面与旧切口",
+                  "status": "approximation",
+                  "summary": "最小合成边厚 3.095 mm；本次没有已记录的先前切口。",
+                  "details": [
+                    "槽宽、槽深及侧壁要求来自病例；合成截面不等于真实绳槽张力、尖边适配或强度验证。"
+                  ],
+                  "parameters": [
+                    {
+                      "label": "{{profile.PNT}}",
+                      "value": 0,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "DEP",
+                      "value": 0.3,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "WID",
+                      "value": 0.6,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "前侧 SFB",
+                      "value": 0.2,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "后侧 SFB",
+                      "value": 0.3,
+                      "unit": "mm"
+                    },
+                    {
+                      "label": "本次执行阶段",
+                      "value": [
+                        "MEASURE",
+                        "ROUGH",
+                        "FINISH"
+                      ]
+                    }
+                  ],
+                  "eventRefs": [
+                    {
+                      "n": 21,
+                      "type": "START",
+                      "text": "开始虚拟加工：测量 → 粗磨 → 精磨。计算使用锁定快照；不会自动识别病例的错误 PD、材料或制块目标。"
+                    }
+                  ],
+                  "recovery": {
+                    "kind": "new-workpiece",
+                    "label": "当前目标需要新工件",
+                    "detail": "病例目标在正确定位下超出已剩余轮廓或原始可用材料；减材不能补回缺失部分。须换新工件并重新核对设置，改变 PD / 高度不会恢复材料。"
+                  }
+                }
+              ],
+              "recovery": {
+                "kind": "new-workpiece",
+                "label": "当前目标需要新工件",
+                "detail": "病例目标在正确定位下超出已剩余轮廓或原始可用材料；减材不能补回缺失部分。须换新工件并重新核对设置，改变 PD / 高度不会恢复材料。"
+              },
+              "recoveryScope": "所选加工记录结束时；当前建议另受后续加工限制",
+              "appliesToCurrentStock": true,
+              "unknown": [
+                "原厂三维镜像尺寸分配及轮廓适配",
+                "合成曲面与真实镜片表面 / 边厚的差异",
+                "实物尖边 / 沟槽吻合及装配松紧",
+                "磨削力、温升、崩边与滑片",
+                "实物机测量及误差",
+                "光学度数验收与耐久性"
+              ],
+              "historyCoverage": {
+                "complete": true,
+                "detail": "以下为仍保留的相关操作记录，含可能无效的按键尝试；实际生效值以加工快照为准。"
+              },
+              "source": "加工快照与结果记录；定位为公开刚体几何，修正分类为保守教学推断。"
+            },
+            "pending": [],
+            "unknown": [
+              "原厂三维镜像尺寸分配及轮廓适配",
+              "合成曲面与真实镜片表面 / 边厚的差异",
+              "实物尖边 / 沟槽吻合及装配松紧",
+              "磨削力、温升、崩边与滑片",
+              "实物机测量及误差",
+              "光学度数验收与耐久性"
+            ]
+          }
+        ],
+        "assistance": "guided-preset",
+        "scope": "教學得分只表示已判定模型項目的通過比例；未知項目不計入分母。不同模式分開統計，不代表原廠驗收、操作速度或實物加工品質。"
+      },
+      "seen": false,
+      "origin": "new",
+      "reason": null,
+      "reviewedRunIds": []
+    },
+    "history": [
+      {
+        "attemptId": "11111111-1111-4111-8111-111111111111",
+        "caseId": "first-night",
+        "title": "01 · 第一副眼镜",
+        "custom": false,
+        "mode": "explore",
+        "deviceType": "PC",
+        "requiredEyes": [
+          "R",
+          "L"
+        ],
+        "status": "abandoned",
+        "createdAt": "2026-11-09T01:00:00.000Z",
+        "startedAt": "2026-11-09T01:00:00.000Z",
+        "updatedAt": "2026-11-09T01:01:00.000Z",
+        "endedAt": "2026-11-09T01:01:00.000Z",
+        "payload": "{\n  \"format\": \"LE9000-LAB-PRACTICE\",\n  \"schemaVersion\": 1,\n  \"replayVersion\": 22,\n  \"practiceMode\": \"explore\",\n  \"profile\": {\n    \"id\": \"le9000sx-pc-ce1-2006\",\n    \"revision\": \"40341-P902K\",\n    \"fingerprint\": \"behavior-v1:fnv1a32:608590f1\"\n  },\n  \"case\": {\n    \"id\": \"first-night\",\n    \"fingerprint\": \"behavior-v1:fnv1a32:522dcbd4\"\n  },\n  \"events\": [\n    {\n      \"type\": \"TRACE\",\n      \"source\": \"FRAME\",\n      \"side\": \"BOTH\"\n    },\n    {\n      \"type\": \"DATA_SET\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"height\",\n      \"value\": 20\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"material\",\n      \"value\": \"PLA\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"frame\",\n      \"value\": \"NYL\"\n    },\n    {\n      \"type\": \"SET\",\n      \"field\": \"mode\",\n      \"value\": \"GUI\"\n    },\n    {\n      \"type\": \"MENU\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"ADJUST\",\n      \"direction\": 1\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"MENU\"\n    },\n    {\n      \"type\": \"MENU\"\n    },\n    {\n      \"type\": \"MAINT_SETUP\",\n      \"field\": \"groovePosition\",\n      \"value\": 0.1\n    },\n    {\n      \"type\": \"MAINT_SETUP\",\n      \"field\": \"wheelHeight\",\n      \"value\": -1\n    },\n    {\n      \"type\": \"SFB\"\n    },\n    {\n      \"type\": \"BLOCK\",\n      \"mode\": \"ACT\"\n    },\n    {\n      \"type\": \"MOUNT\"\n    },\n    {\n      \"type\": \"CHUCK\"\n    },\n    {\n      \"type\": \"COVER\",\n      \"closed\": true\n    },\n    {\n      \"type\": \"START\"\n    },\n    {\n      \"type\": \"FINISH\"\n    },\n    {\n      \"type\": \"CURSOR\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"SELECT\"\n    },\n    {\n      \"type\": \"START\"\n    },\n    {\n      \"type\": \"FINISH\"\n    },\n    {\n      \"type\": \"COVER\",\n      \"closed\": false\n    },\n    {\n      \"type\": \"CHUCK\"\n    },\n    {\n      \"type\": \"MOUNT\"\n    },\n    {\n      \"type\": \"MAINT_MEASURE\",\n      \"kind\": \"wheelHeight\",\n      \"runId\": \"run-1\",\n      \"value\": -0.29999999999999827\n    }\n  ]\n}",
+        "result": null,
+        "seen": false,
+        "origin": "new",
+        "reason": "new-practice",
+        "reviewedRunIds": []
+      }
+    ],
+    "notebook": {
+      "version": 1,
+      "records": []
+    },
+    "playerName": "",
+    "guide": {
+      "version": 1,
+      "choice": "pending",
+      "attemptId": "22222222-2222-4222-8222-222222222222",
+      "orderRead": false
+    }
+  }
+}

@@ -1,0 +1,152 @@
+OPTICS LAB — Engineering and model decisions, 2026-11-01
+
+Architecture
+Plain JavaScript in a private OpticsLab namespace; Python standard-library build.
+No parent LAB imports, session model, device controller, event bus or algorithms.
+Main menu 06 is a relative link with target=_blank and rel=noopener noreferrer.
+Settings/support/garden are 07/08/09. Closing the independent tab leaves the
+parent exercise untouched. Only visual tokens are copied from the parent.
+Preferences use afterimage.optics.preferences.v1. Experiments use explicit,
+versioned JSON export/import. No autosave claim, account or server requirement.
+
+Units and reference planes
+Metres, radians, kilograms, inverse metres (D); UI conversions only at boundaries.
+Light travels along +z. Positive surface radius has its centre downstream.
+Ray vector for the paraxial reference is (x, y, n*theta_x, n*theta_y).
+Distances and the virtual entrance aperture refer to the anterior corneal
+tangent plane. The eye prescription is defined at a fixed 12 mm reference plane;
+moving the separate spectacle correcting sheet does not reconstruct the eye.
+Infinity is an explicit Boolean, not 10 metres or JSON Infinity.
+
+Eye model and reproducible discrepancy
+Registry: data/models.json, id navarro-1985-corrected-cornea, version 1.0.
+Navarro, Santamaria and Bescos (1985), DOI 10.1364/JOSAA.2.001273, Tables 1/4/5.
+The publisher HTML Table 1 has corneal n=1.367. This yields about 60.596 D,
+inconsistent with the rounded 60.4 D system power used for validation.
+Use n=1.376, cross-checked against MathWorks' Navarro parameter listing; this
+gives 60.41557386895207 D. This is explicitly a corrected-index variant, not a
+claim that the discrepant publisher HTML was reproduced verbatim. Other radii,
+indices, conics and accommodation equations remain the specified 1985 model.
+The original PDF was not acquired for visual verification: a mirror returned a
+bot-challenge page. That page is retained as a failed-source-fetch record only,
+excluded from distribution. No claim of original-PDF verification is made.
+
+Exact conic intersections and vector Snell refraction are used for eye surfaces.
+An arbitrary-axis 2-D power matrix supplies the paraxial correcting sheet and
+declared astigmatic perturbation; no spherical-equivalent substitute is used.
+The retina is a local plane; scene kernels are axial. No pupil iris, diffraction,
+GRIN, off-axis field aberration, neural response or clinical acuity is simulated.
+Entrance aperture is 2–5 mm; adjustment parameter is 0–10 D. AL is 21–29 mm.
+The full rectangular UI range is not a promise that every combination is valid.
+Rejected rays/invalid geometry reject a result rather than invent a sharp core.
+
+Accommodation and result provenance
+Anderson et al. (2008) pooled objective fit is 7.083 /
+(1+exp(0.2031*(age-36.2)-0.6109)). Published domain through age 70; 71–75 is
+explicit extrapolation. Using this amplitude as the Navarro parameter cap is a
+teaching approximation. It is not a prediction of an individual's capacity.
+One response is shared by the whole scene. Relaxed=0, manual=fixed input,
+automatic=bounded RMS optimum. It is not a clinical accommodation controller.
+outputMetadata separately describes retinal geometry, response and statistical
+capacity. Manual override is input, not a population measurement. No A–E rank.
+Distance intervals sample 81 distances from .2 to 100 m against a declared
+5 arcmin RMS threshold; this is not a clinical near point or acuity cut-off.
+
+Numerical budgets
+Ordinary spot: 193 uniform Fibonacci aperture samples; 25 representative
+paths do not control physical results. PSF weights are nonnegative/normalised.
+Ordinary scene table: 41 samples in 0..5 D object vergence, 33 aperture samples
+per bin. When a bifocal boundary cuts the pupil, integrate each zone separately
+with Gauss-Legendre nodes and exact segment-area weights: the ordinary 193/33
+requests become 183/65 points respectively (one central path has zero weight).
+The 65-point accommodation objective uses the same zoned quadrature. Higher
+requested budgets increase both integration orders; metadata records actual
+sample counts. Statistics, scene shaders, CPU fallback and spot-dot brightness
+all consume the weights. Ordinary/naked paths retain their previous budgets.
+Interpolation is tested against direct tracing at intermediate depths, budget
+3e-5 rad. CPU and GPU perform linear-light bilinear sampling of the same table.
+CPU fallback caps raster width at 480, preserving directional kernels. The
+occlusion rule suppresses nearer foreground samples in a farther pixel's blur;
+it cannot reconstruct hidden background. This is a declared single-image limit.
+Kernel cache is bounded to 10 entries. Idle pages have no animation render loop.
+
+Lens engineering
+Positive prescription: solve centre thickness to satisfy minimum thickness.
+Establish the valid back-surface domain in the front-vertex-power coordinate
+before bracketing thickness; an invalid 30 mm trial does not prove no solution.
+Check front/back sag domains on the cutout. Explicit rectangle corners and
+continuous local extremum refinement supplement polar area sampling; their
+extremum-only evaluations do not add volume weights. Independently check the
+final minimum-thickness constraint. This is numerical geometry, not a certified
+global optimiser or a manufacturing safety guarantee.
+Negative prescription: fixed centre thickness. A spherical/conic front and a
+biconic back determine real sag, thickness, volume and mass on the actual cutout.
+Positive/negative/oblique cylinder, offset optical centre and ellipse/round/rect
+outlines use full-area/contour sampling. BVP comparison holds target meridional
+powers, frame and constraints fixed; geometry mode is converted to a canonical
+negative-cylinder target before comparing materials. No freeform compensation.
+No bevel, groove, coating mass, manufacturing or impact-strength prediction.
+Material registry has explicit null/unspecified fields: Trivex n wavelength and
+CR-39/Trivex Abbe convention are not established by their cited tables. MR-series
+Abbe is ve; PC is vd. Do not infer a dispersion spectrum from one Abbe number.
+
+Design and mechanisms
+Single vision is the declared thin correcting sheet. Bifocal power zones use
+entrance-aperture projection, not a wearer-specific lens-surface intersection;
+image jump is omitted. Progressive power/astigmatism is an authored concept
+distribution informed by PAL principles, not a commercial design reproduction.
+Aspheric sag changes lens geometry/volume; no unsupported optical gain is shown.
+AR: ideal quarter-wave film at 550 nm, normal incidence; not a broadband coating.
+Polarisation: declared linear/unpolarised input, Malus law/one-half respectively.
+Photochromism: authored 60 s / 65% activation model, not product measurements.
+Blue filter: illustrative RGB attenuation, no prevention/treatment/sleep claim.
+
+Scene, UI and persistence
+Original procedural office and chart have documented synthetic distances.
+User images retain an assigned template or use calibrated paired depth JSON.
+Templates are not measured photo depths. Source image, depth, optical effect and
+HUD are separate; modifying an image never modifies eye/corrector parameters.
+HUD sizing uses the visible scene container even while markers are hidden during
+computation. Image/depth imports validate fully before one atomic commit; request
+generation and state revision prevent late reads from overwriting newer actions.
+A/B owns immutable states/resources; default locks scene/projection/fixation.
+Background changes leave comparison mode; users never see current HUD over old A.
+Reduced motion, keyboard focus, multilingual controls and three themes included.
+
+Verification limits
+Windows Edge headless file:// offline and fresh standalone copy are tested.
+Physical double-click and browser toolbar zoom have not been manually tested;
+CDP emulated viewport/DPR/page scale are explicitly distinguished in evidence.
+No claim for Chrome/Firefox/Safari or real medical/optical equipment.
+Performance observations describe this machine and test workload, not guaranteed
+60 fps. Test resources use the existing bounded artifact manager, not Downloads.
+
+Mathematical repair (2026-11-01; solver revision 1.2)
+- Eye UI bounds refer to the same 12 mm plane as displayed sphere/cylinder.
+  Recompute coupled limits from the unchanged corneal-cylinder storage domain;
+  preserve legacy values and quarter-dioptre controls, with finer manual input.
+- Retinal positions and RMS remain physical eye coordinates. Scene kernels use
+  object-angle offsets, with inverse chief-ray matrix (I - h P) / B, where P is
+  the full local spectacle-power matrix, B is the eye's paraxial angle-to-retina
+  scale, and h = d at infinity or d (1 - d / D) at finite cornea-referenced D.
+  This preserves fixed framing; it does not render whole-image spectacle
+  magnification, off-axis distortion or bifocal image jump. Distance-range
+  estimates use the same angular RMS. Units and the saved-state schema stay fixed.
+- See audits/20261101-math-repair/README.md for independent reference cases,
+  dependencies, executed checks, failures during test setup and evidence hashes.
+
+Naked-eye increment (2026-11-01; solver revision 1.1)
+- corrected is the authoritative external-lens switch; its false branch bypasses power, vertex propagation, surface-to-Rx conversion and transmission. Dormant settings remain editable and serialised.
+- The preset eye and lens parameters have separate ownership. Nine named examples use explicit capacity, not positive sphere as a substitute for presbyopia.
+- Existing internal cylinder remains an explicitly labelled equivalent corneal error sheet; its reference plane is not silently equated to the 12 mm spherical prescription reference.
+- Very-near test plane is separate from the saved workshop. It uses 5-20 cm, fixed physical target size and fixed 0.65 rad rectilinear FOV, with a direct kernel at the exact distance. It does not expand or clamp the original workshop depth LUT.
+- Matched comparison shares the naked-eye response by default. Optional separate ideal automatic accommodation is labelled and both responses are shown. Generic snapshots remain available separately.
+- JSON schema 2 adds near-target state; schema 1 migration adds only those new fields, including inside snapshots.
+- Numerical coverage is not clinical validation; no pathology, floaters or flashes are inferred from high myopia. See NAKED-EYE.md for exact formulae and acceptance mapping.
+
+Exploratory repairs (2026-11-01)
+- Bounded schema 3 image pool; schema 1/2 remain readable. Whole-experiment single-step undo and generation-checked asynchronous commits.
+- Separate bounded optical, kernel and lens-shape cache dependencies; no parent controller or runtime dependency added.
+- Both uncoated and AR images use two-surface transmission. Relative absorbers multiply the uncoated baseline; original/naked images bypass it.
+- Bifocal/progressive thickness remains an explicitly labelled single-vision reference solid, not a zoned manufacturing model.
+- 53 numerical and 42 browser checks; details and evidence boundaries in REPAIRS-20261101.md.

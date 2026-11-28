@@ -1,0 +1,36 @@
+# Local caches, browser profiles and temporary output do not belong to releases.
+__pycache__/
+*.py[cod]
+source/test-results/browser-profile-*/
+source/test-results/*-failure.json
+source/test-results/*.log
+source/deliverables/
+source/.verification-runs/
+tmp/
+.artifacts/
+.DS_Store
+Thumbs.db
+source/.build-publication/
+verification-archives/
+desktop/target/
+desktop/.cargo-home/
+desktop/deliverables/
+desktop/src-tauri/gen/
+
+# Public source checkout: outputs and private verification evidence remain local.
+/FE-100-LAB-v1.0.0.html
+/source/release/
+/source/test-results/
+/source/audits/
+/source/changes-*.patch
+/optics-lab/dist/
+/optics-lab/evidence/*
+!/optics-lab/evidence/numeric.json
+!/optics-lab/evidence/browser.json
+/optics-lab/audits/
+/node_modules/
+**/node_modules/
+*.pdb
+.env
+.env.*
+!.env.example

@@ -1,0 +1,494 @@
+<!doctype html>
+<!-- @audit
+AFTERIMAGE｜人工審計入口
+維護來源：source/src/；此 HTML 由 source/build.py 組裝。不要只修改發布檔而遺漏維護源碼。
+建議閱讀順序：HTML 結構 → APP-12 按鍵路由 → APP-02 send → SESSION-05 → ENG-12 狀態機。
+幾何追查：ENG-06 → CUT-04 → ASSESS-05；畫面追查：APP-05 → LCD-03／LCD-04。
+搜尋標記：AUDIT:HTML-（版面）、AUDIT:CSS-（樣式）、AUDIT:MODULE-（模組）、AUDIT:EVT-（事件）。
+完整索引：CODE-MAP.md，列出當前構建的實際行號、來源位置與人工審計步驟。
+座標：mm；+x 佩戴者右、+y 向上、截面 +z 向後。病例真值、面板設定、實物杯位與凍結結果分別保存。
+-->
+<html lang="zh-CN" data-theme="black" data-first-use="pending">
+<!-- #region AUDIT:HTML-01 頁面資訊與離線限制 -->
+<!-- @audit CSP 禁止網路連線；樣式與腳本由 build.py 內嵌。不要在此加遠端執行依賴。 -->
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src __LAB_SCRIPT_HASHES__; script-src-attr 'none'; style-src 'unsafe-inline'; img-src data:; media-src data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="application-version" content="__LAB_DISPLAY_VERSION__">
+  <meta name="description" content="FE-100 眼镜磨边机离线教学模拟器。">
+  <title>AFTERIMAGE · Optical Workshop V __LAB_DISPLAY_VERSION__</title>
+  <script>__AFTERIMAGE_PREPAINT__</script>
+  <style>html[data-first-use] body > :not(#disclaimer-dialog):not(script):not(style){visibility:hidden!important;pointer-events:none!important}</style>
+  <style>__LAB_STYLE__</style>
+</head>
+<body data-app-page="boot-page">
+  <a class="skip-link" href="#main" data-page="main">跳至工作台</a>
+  <div class="ambient" aria-hidden="true"></div>
+<!-- #endregion AUDIT:HTML-01 -->
+<!-- #region AUDIT:HTML-02 頁首與主導航 -->
+<!-- @audit 只負責站內定位及支持範圍入口。 -->
+  <header class="site-header">
+    <a class="brand" href="#menu-page" data-page="menu-page" aria-label="AFTERIMAGE">
+      <svg class="afterimage-logo" viewBox="0 0 420 112" fill="none" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="ai-metal" x1="25" y1="15" x2="105" y2="100" gradientUnits="userSpaceOnUse"><stop stop-color="var(--brand-highlight,#fff0d6)"/><stop offset=".42" stop-color="var(--brand-mid,#b98450)"/><stop offset=".67" stop-color="var(--brand-highlight,#ffe6bd)"/><stop offset="1" stop-color="var(--brand-shadow,#cc8851)"/></linearGradient>
+          <linearGradient id="ai-glass" x1="40" y1="25" x2="94" y2="95" gradientUnits="userSpaceOnUse"><stop stop-color="var(--brand-highlight,#ffe7c3)" stop-opacity=".34"/><stop offset=".5" stop-color="var(--brand-mid,#bd8449)" stop-opacity=".04"/><stop offset="1" stop-color="var(--brand-shadow,#e2ac75)" stop-opacity=".24"/></linearGradient>
+          <linearGradient id="ai-ray" x1="66" y1="54" x2="151" y2="82" gradientUnits="userSpaceOnUse"><stop stop-color="var(--brand-highlight,#fff1cf)" stop-opacity=".9"/><stop offset=".3" stop-color="var(--brand-ray,#f9a04b)" stop-opacity=".55"/><stop offset="1" stop-color="var(--brand-ray,#e47625)" stop-opacity="0"/></linearGradient>
+          <linearGradient id="ai-type" x1="0" y1="0" x2="0" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="var(--brand-type-a,#fff0d8)"/><stop offset=".5" stop-color="var(--brand-type-b,#e9c7a0)"/><stop offset="1" stop-color="var(--brand-type-c,#c98d56)"/></linearGradient>
+          <filter id="ai-glow" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="1.2"/></filter>
+          <linearGradient id="ai-flow-band"><stop stop-color="white" stop-opacity="0"/><stop offset=".15" stop-color="white" stop-opacity=".1"/><stop offset=".45" stop-color="white" stop-opacity="1"/><stop offset=".7" stop-color="white" stop-opacity=".4"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+          <linearGradient id="ai-flow-ray" x1="66" y1="54" x2="154" y2="82" gradientUnits="userSpaceOnUse"><stop stop-color="var(--brand-highlight,#fff1cf)" stop-opacity=".65"/><stop offset=".35" stop-color="var(--brand-ray,#f9a04b)" stop-opacity=".85"/><stop offset=".75" stop-color="var(--brand-ray,#e47625)" stop-opacity=".5"/><stop offset="1" stop-color="var(--brand-ray,#e47625)" stop-opacity="0"/></linearGradient>
+          <pattern id="ai-flow-repeat" width="140" height="112" patternUnits="userSpaceOnUse"><rect width="140" height="112" fill="url(#ai-flow-band)"/></pattern>
+          <mask id="ai-flow-mask" x="0" y="44" width="156" height="64" maskUnits="userSpaceOnUse"><rect class="afterimage-ray-sweep" x="-140" width="560" height="112" fill="url(#ai-flow-repeat)"/></mask>
+        </defs>
+        <!-- Optical construction, translucent prism and refracted light: all vector geometry. -->
+        <g stroke="var(--brand-outline,#b88048)" stroke-width=".6">
+          <circle cx="66" cy="56" r="46" opacity=".62"/><circle cx="66" cy="56" r="39" stroke-dasharray="1 4" opacity=".48"/>
+          <path d="M66 3V108M10 56H126M26 96H117M28 94V98M104 94V98M64 10H68M64 102H68" opacity=".45"/>
+        </g>
+        <path d="M66 20 104 93H28Z" fill="url(#ai-glass)" stroke="url(#ai-metal)" stroke-width="1.15"/>
+        <path d="M66 20V54L28 93M66 54 104 93M28 93 66 85 104 93M66 20 58 67 66 54" stroke="url(#ai-metal)" stroke-width=".65" opacity=".7"/>
+        <path d="M66 54 104 93 66 85Z" fill="var(--brand-mid,#f5c28c)" opacity=".15"/>
+        <g class="afterimage-beams">
+          <path d="M66 54 154 48 154 91Z" fill="url(#ai-ray)"/>
+          <path d="M66 54 154 67 154 81Z" fill="url(#ai-ray)"/>
+          <path d="M66 54 154 96 154 105Z" fill="url(#ai-ray)" opacity=".45"/>
+        </g>
+        <path d="M2 56H54L66 54 132 71" stroke="var(--brand-ray,#ffd8a1)" stroke-width="3" opacity=".4" filter="url(#ai-glow)"/>
+        <path d="M2 56H54L66 54 119 67" stroke="var(--brand-highlight,#ffe5bd)" stroke-width=".8"/>
+        <!-- A traveling light overlay; the original rays and prism stay fixed. -->
+        <g class="afterimage-ray-flow" mask="url(#ai-flow-mask)" opacity=".9">
+          <path d="M66 54 154 48 154 91Z" fill="url(#ai-flow-ray)"/>
+          <path d="M66 54 154 67 154 81Z" fill="url(#ai-flow-ray)"/>
+          <path d="M66 54 154 96 154 105Z" fill="url(#ai-flow-ray)" opacity=".45"/>
+          <path d="M2 56H54L66 54 132 71" stroke="var(--brand-ray,#ffd8a1)" stroke-width="3" opacity=".6" filter="url(#ai-glow)"/>
+        </g>
+        <path d="M28 93 66 20" stroke="var(--brand-highlight,#fff0d5)" stroke-width="1.2"/>
+        <g class="brand-english" transform="translate(137 44)" stroke="url(#ai-type)" stroke-width="3.4" stroke-linejoin="miter" stroke-linecap="square">
+          <!-- Custom AFTERIMAGE letterforms, including open triangular A glyphs. -->
+          <path d="M0 24 11 2 22 24M31 24V2H49M31 12H45M59 2H79M69 2V24M90 24V2H108M90 12H104M90 24H108M120 24V2H132Q141 2 141 8T132 14H120M131 14 142 24M154 2V24M168 24V2L180 17 192 2V24M205 24 216 2 227 24M257 5Q254 2 246 2H240Q234 2 234 9V17Q234 24 241 24H257V14H247M270 24V2H288M270 12H284M270 24H288" transform="scale(.91 1)"/>
+          <g fill="var(--brand-type-b,#f3d3a8)" stroke="none"><circle cx="10" cy="20" r="1.5"/><circle cx="196.6" cy="20" r="1.5"/></g>
+        </g>
+        <path d="M137 79H399" stroke="var(--brand-outline,#ba814e)" stroke-width=".6" opacity=".5"/>
+      </svg>
+    </a>
+    <nav class="top-nav" aria-label="主导航"><a href="#menu-page" data-page="menu-page">主页</a><a href="#simulations-page" data-page="simulations-page" data-section-copy="simulationsTitle" data-locale-ignore>模拟练习</a><a class="active" href="#main" data-page="main" aria-current="page">工作台</a><a href="#experiment-page" data-page="experiment-page" aria-current="false">试验台</a><button type="button" data-action="settings" aria-haspopup="dialog" aria-controls="settings-dialog" data-locale-key="settings.title">设置</button><button type="button" data-action="support">支持范围 <span aria-hidden="true">↗</span></button></nav>
+  </header>
+  <main id="boot-page" class="system-page boot-terminal" tabindex="-1" aria-labelledby="boot-title" aria-describedby="boot-skip-help">
+    <div class="boot-field" aria-hidden="true"><i></i><i></i><span></span></div>
+    <div class="boot-frame" aria-hidden="true"><span>AFTERIMAGE · __LAB_DISPLAY_VERSION__</span></div>
+    <section class="boot-content">
+      <h1 id="boot-title">SYSTEM INITIALIZATION</h1>
+      <div id="boot-brand" aria-hidden="true"></div>
+      <div class="boot-sequence" aria-hidden="true">
+        <div class="boot-phase-line"><span id="boot-phase">01 / OPTICAL WAKE</span><span id="boot-percent">00%</span></div>
+        <div class="boot-track"><span id="boot-progress"></span></div>
+        <div class="boot-sequence-label">STARTUP VISUAL SEQUENCE</div>
+      </div>
+      <pre id="boot-diagnostics" data-locale-ignore aria-hidden="true"></pre>
+      <p id="boot-skip-help" class="sr-only">按 Enter、空格或 Esc 跳过动画；初始化完成后进入主页。</p>
+      <p id="boot-status" data-locale-ignore class="sr-only" role="status" aria-live="polite">正在初始化应用</p>
+    </section>
+  </main>
+  <main id="menu-page" class="system-page terminal-page" tabindex="-1" aria-labelledby="menu-title" hidden>
+    <div class="boot-field terminal-field" aria-hidden="true"><span></span></div>
+    <div class="terminal-frame" aria-hidden="true"><span>AFTERIMAGE</span><span>AFTERIMAGE __LAB_DISPLAY_VERSION__</span></div>
+    <div class="terminal-scroll" tabindex="0" aria-label="主菜单，可上下滚动"><div class="system-grid">
+      <section>
+        <h1 id="menu-title">LOCAL TERMINAL<span class="system-version">AFTERIMAGE / __LAB_DISPLAY_VERSION__</span></h1>
+        <nav id="section-entries" class="system-menu section-entries" aria-label="AFTERIMAGE Sections" data-locale-ignore>
+          <a id="section-simulations" href="#simulations-page" data-page="simulations-page">01 <span><span data-section-copy="simulationsTitle">模拟练习</span><small data-section-copy="simulations"></small></span></a>
+          <a id="section-optical" href="optics-lab/dist/OPTICS-LAB.html" target="_self" rel="noopener noreferrer">02 <span><span data-section-copy="opticalTitle">光学实验室</span><small data-section-copy="optical"></small></span></a>
+          <a id="section-garden" href="#garden-page" data-page="garden-page">03 <span><span data-section-copy="gardenTitle">花园</span><small data-section-copy="garden"></small></span></a>
+          <button id="menu-settings" type="button" data-action="settings" aria-haspopup="dialog" aria-controls="settings-dialog">04 <span><span data-section-copy="settingsTitle">设置</span><small data-section-copy="settings"></small></span></button>
+          <button id="menu-credits" type="button" aria-haspopup="dialog" aria-controls="credits-dialog">05 <span><span data-section-copy="creditsTitle">致谢</span><small data-section-copy="credits"></small></span></button>
+          <button id="menu-exit" type="button" data-desktop-exit disabled>06 <span><span data-section-copy="exitTitle">退出</span><small data-section-copy="exit"></small></span></button>
+        </nav>
+      </section>
+      <div class="system-console" aria-hidden="true">
+        <div class="terminal-art">
+        <svg class="terminal-halo" viewBox="0 0 220 220" fill="none" aria-hidden="true">
+          <g class="terminal-halo-ring"><circle class="terminal-halo-outer" cx="110" cy="110" r="250.8"/><circle class="terminal-halo-inner" cx="110" cy="110" r="170.544"/><path class="terminal-halo-accent" d="M230.593 -10.593 A170.544 170.544 0 0 1 230.593 230.593"/></g>
+          <g class="terminal-halo-ring"><circle class="terminal-halo-outer" cx="110" cy="110" r="336.6"/><circle class="terminal-halo-inner" cx="110" cy="110" r="228.888"/><path class="terminal-halo-accent" d="M271.848 -51.848 A228.888 228.888 0 0 1 271.848 271.848"/></g>
+        </svg>
+        <svg viewBox="0 0 220 220" fill="none" aria-hidden="true">
+          <g class="terminal-orbit"><circle cx="110" cy="110" r="88"/><circle cx="110" cy="110" r="69" stroke-dasharray="2 7"/><path d="M110 8V32M110 188V212M8 110H32M188 110H212"/></g>
+          <path d="M110 38 175 164H45ZM110 38V110L45 164M110 110 175 164"/>
+          <path class="terminal-beam" d="M110 107 210 126V164Z" fill="var(--shell-beam,#d9b078)" stroke="none"/>
+          <path d="M20 110H90L110 107 210 143"/>
+          <path class="terminal-ray" d="M20 110H90L110 107 210 143" stroke="var(--shell-ray,#ffe1ae)" stroke-width="2"/>
+        </svg>
+        </div>
+      </div>
+    </div></div>
+  </main>
+  <main id="simulations-page" class="system-page terminal-page" tabindex="-1" aria-labelledby="simulations-title" hidden>
+    <div class="boot-field terminal-field" aria-hidden="true"><span></span></div>
+    <div class="terminal-frame" aria-hidden="true"><span>AFTERIMAGE / <span data-section-copy="simulationsTitle" data-locale-ignore>模拟练习</span></span><span>AFTERIMAGE __LAB_DISPLAY_VERSION__</span></div>
+    <div class="terminal-scroll" tabindex="0" aria-labelledby="simulations-title"><section class="simulations-content">
+      <a class="terminal-back" href="#menu-page" data-page="menu-page" data-return-section="section-simulations" data-section-copy="backHome" data-locale-ignore></a>
+      <h1 id="simulations-title" data-section-copy="simulationsTitle" data-locale-ignore>模拟练习</h1>
+      <nav class="system-menu" id="system-menu-actions" aria-labelledby="simulations-title">
+        <button id="menu-continue" type="button" disabled>01 <span><span id="continue-title" data-locale-ignore></span><small id="continue-reason" data-locale-ignore></small></span></button>
+        <a href="#new-page" data-page="new-page">02 <span><span data-player-text="menuNewPractice" data-locale-ignore></span><small data-player-text="choosePractice" data-locale-ignore></small></span></a>
+        <a href="#saves-page" data-page="saves-page">03 <span><span data-player-text="manageSaves" data-locale-ignore></span><small id="menu-archive-summary" data-locale-ignore></small></span></a>
+        <a href="#experiment-page" data-page="experiment-page">04 <span><span data-player-text="menuExperiment" data-locale-ignore></span><small data-player-text="experimentHint" data-locale-ignore></small></span></a>
+      </nav>
+    </section></div>
+  </main>
+  <main id="garden-page" tabindex="-1" hidden aria-label="花园" data-locale-ignore>
+    <div class="garden-scene" aria-hidden="true">
+      <svg class="garden-landscape" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="garden-sky" x2="0" y2="1"><stop stop-color="var(--garden-sky)"/><stop offset="1" stop-color="var(--garden-haze)"/></linearGradient>
+          <radialGradient id="garden-light"><stop stop-color="var(--garden-sun)" stop-opacity=".7"/><stop offset="1" stop-color="var(--garden-sun)" stop-opacity="0"/></radialGradient>
+          <linearGradient id="garden-path" x2="0" y2="1"><stop stop-color="var(--garden-haze)"/><stop offset="1" stop-color="var(--garden-stone)"/></linearGradient>
+        </defs>
+        <path fill="url(#garden-sky)" d="M0 0h1600v1000H0z"/>
+        <ellipse cx="1040" cy="250" rx="620" ry="480" fill="url(#garden-light)"/>
+        <circle cx="1060" cy="210" r="43" fill="var(--garden-sun)" opacity=".55"/>
+        <g fill="var(--garden-far)" opacity=".55">
+          <path d="M0 570V400Q100 220 200 400Q275 320 355 430Q440 265 550 425Q670 285 775 450Q890 340 980 450Q1100 300 1230 440Q1420 250 1600 390V690H0Z"/>
+          <path d="M0 610Q400 480 800 590T1600 540V1000H0Z"/>
+        </g>
+        <path fill="var(--garden-leaf)" d="M0 670Q250 520 630 590T1600 590V1000H0Z"/>
+        <path fill="url(#garden-path)" d="M750 570Q1120 680 710 760Q510 810 600 1000H1190Q860 800 1040 760Q1270 670 810 570Z"/>
+        <g fill="none" stroke="var(--garden-stone)" stroke-width="6" opacity=".55">
+          <path d="M570 588V350Q570 245 675 245H790Q895 245 895 350V594M590 586V350Q590 265 675 265H790Q875 265 875 350V590M560 410H905M560 445H905"/>
+          <path d="M595 440L670 265M610 265L715 440M670 265L775 440M730 265L835 440M790 265L875 405" stroke-width="2"/>
+        </g>
+        <g fill="var(--garden-near)">
+          <path d="M0 1000V320Q90 355 145 465Q205 650 125 1000ZM1600 1000V245Q1440 350 1410 560Q1370 765 1470 1000Z"/>
+          <path d="M240 700Q230 450 194 250L210 240Q280 430 285 700ZM1340 690Q1320 445 1380 220L1398 225Q1350 450 1375 690Z"/>
+          <path d="M255 530L100 350L110 340L268 490ZM1355 460L1500 300L1506 310L1356 500Z"/>
+        </g>
+        <g fill="var(--garden-leaf)">
+          <ellipse cx="80" cy="170" rx="350" ry="185"/><ellipse cx="300" cy="225" rx="220" ry="135"/>
+          <ellipse cx="1520" cy="130" rx="340" ry="205"/><ellipse cx="1320" cy="240" rx="190" ry="140"/>
+        </g>
+        <g fill="none" stroke="var(--garden-stone)" stroke-linecap="round">
+          <path d="M325 644H540M330 664H535M332 685H533M317 710H548" stroke-width="9"/>
+          <path d="M337 642V752M525 642V752M322 710L312 742M545 710L556 742" stroke-width="6"/>
+        </g>
+        <g fill="var(--garden-flower)" opacity=".75">
+          <circle cx="110" cy="680" r="5"/><circle cx="143" cy="650" r="4"/><circle cx="177" cy="700" r="6"/><circle cx="220" cy="670" r="4"/>
+          <circle cx="1200" cy="690" r="4"/><circle cx="1260" cy="715" r="6"/><circle cx="1300" cy="680" r="5"/><circle cx="1320" cy="740" r="4"/>
+        </g>
+        <g class="garden-motes" fill="var(--garden-sun)"><circle cx="410" cy="370" r="2"/><circle cx="940" cy="450" r="2"/><circle cx="620" cy="530" r="2.5"/><circle cx="1190" cy="340" r="2"/><circle cx="350" cy="560" r="1.5"/></g>
+      </svg>
+      <img id="garden-background" alt="" hidden>
+    </div>
+    <div class="garden-actors" aria-live="off"><img id="garden-actor-left" alt="" hidden><img id="garden-actor-center" alt="" hidden><img id="garden-actor-right" alt="" hidden></div>
+    <header class="garden-toolbar"><nav aria-label="花园"><button id="garden-topics" type="button"></button><button id="garden-log-open" type="button"></button><button id="garden-save" type="button"></button><button id="garden-back" type="button"></button></nav></header>
+    <section id="garden-dialogue" class="garden-dialogue" tabindex="0" aria-describedby="garden-accessible-text">
+      <p id="garden-speaker" class="garden-speaker" hidden></p>
+      <div id="garden-choices" class="garden-choices" role="group" hidden></div>
+      <p id="garden-text" tabindex="0"></p><p id="garden-accessible-text" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+      <p id="garden-notice" role="status" hidden></p>
+    </section>
+    <dialog id="garden-drawer" aria-labelledby="garden-drawer-title"><header class="afterimage-dialog-heading"><h2 id="garden-drawer-title"></h2><button id="garden-drawer-close" class="dialog-close afterimage-close" type="button"></button></header><div id="garden-drawer-body"></div></dialog>
+  </main>
+  <main id="new-page" class="system-page" tabindex="-1" hidden aria-labelledby="new-title"><h1 id="new-title">NEW PRACTICE</h1><div id="new-practice-content"><p>操作员与存档初始化中。</p></div></main>
+  <main id="saves-page" class="system-page" tabindex="-1" hidden aria-labelledby="saves-title"><h1 id="saves-title">PROFILES &amp; SAVES</h1><div id="archive-content"><p>存档系统初始化中。</p></div></main>
+  <p id="shell-message" class="system-message" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+  <!-- 示范控制条独立于教材栏；收起教材后仍能暂停、接手和退出。 -->
+  <section id="demo-controls" class="demo-bar" aria-label="教学示范控制" hidden>
+    <div class="demo-heading"><strong id="demo-title"></strong><span id="demo-progress"></span></div>
+    <p id="demo-description" aria-live="polite"></p>
+    <p id="demo-observation" hidden></p>
+    <div class="demo-buttons">
+      <button type="button" data-action="demo-play">播放</button><button type="button" data-action="demo-pause">暂停</button>
+      <button type="button" data-action="demo-next">下一步</button><button type="button" data-action="demo-restart">重新开始</button>
+      <button type="button" data-action="demo-practice">自己试试</button><button type="button" data-action="demo-check">检查结果</button>
+      <button type="button" data-action="demo-exit">退出示范 · 返回原练习</button>
+    </div>
+    <p id="demo-check-result" role="status" hidden></p>
+  </section>
+  <main hidden id="main" class="workspace" tabindex="-1">
+<!-- #endregion AUDIT:HTML-02 -->
+<!-- #region AUDIT:HTML-03 病例、存檔與外部準備工位 -->
+<!-- @audit 加工路徑、描形、制塊、夾具與工件身份在左欄；工單位於設備內左側。data-action 由 app.activate 路由；id 供 app 的 $ 查找。 -->
+    <aside class="case-column" tabindex="0" aria-label="加工路径与外部准备，可上下滚动">
+      <section class="workflow-section" aria-labelledby="workflow-title"><h2 id="workflow-title" class="minor-heading">加工路径 <span>WORKFLOW</span></h2><ol id="workflow" class="workflow"></ol></section>
+      <section class="external-station" aria-label="准备工位">
+        <label class="field-label" for="trace-source">轮廓来源</label>
+        <select id="trace-source"><option value="FRAME">FRAME · 镜框扫描</option><option value="DUMMY">DUMMY · 衬片</option><option value="PATTERN">PATTERN · 模板</option></select>
+        <div class="trace-mount-controls"><label class="field-label" for="tracing-mount">夹持方式</label><select id="tracing-mount"><option value="standard">普通双边夹持</option><option value="goggle">高弯框 · 单边水平夹持</option></select><label class="field-label" for="tracing-rigidity">镜框刚性（教学条件）</label><select id="tracing-rigidity"><option value="normal">普通刚性</option><option value="flexible">薄软框 · 改用衬片</option></select><label class="field-label" for="tracing-eye">安装对象眼别（模板／衬片／高弯框）</label><select id="tracing-eye"><option value="R">R · 右眼对象</option><option value="L">L · 左眼对象</option></select><button type="button" class="secondary-button full-width" data-action="trace-install">安装并定位描形对象</button><button type="button" class="text-button" data-action="trace-support" hidden>手扶／松开非描形侧镜腿</button><button type="button" class="text-button" data-action="trace-remove" disabled>取出描形对象</button><p id="tracing-mount-status" class="station-note" role="status">先安装，再按下方描形键；普通镜框可选单眼或双眼。</p></div>
+        <div id="tracing-actions" class="tracing-actions" hidden><button type="button" class="text-button" data-action="trace-stop">停止描形</button><button type="button" class="text-button" data-action="trace-finish">跳过描形动画</button><small>教学时序 · 完成前不能 DATA SET</small></div>
+        <div class="tracer-panel" role="group" aria-label="描形器按键，顺序为左眼、双眼、右眼">
+          <button type="button" class="machine-key trace-key" data-action="trace" data-side="L" data-device-key data-hold="3000" aria-label="描形左眼 L；按住 3 秒进入半自动描形"><svg viewBox="0 0 44 25" aria-hidden="true"><path d="M8 4H36Q37 21 23 22Q9 23 8 4Z"/><text data-locale-verbatim x="22" y="17">L</text></svg></button>
+          <button type="button" class="machine-key trace-key" data-action="trace" data-side="BOTH" data-device-key data-hold="3000" aria-label="双眼描形；按住 3 秒进入半自动描形"><svg viewBox="0 0 60 25" aria-hidden="true"><path d="M2 5H26Q27 21 15 21Q3 22 2 5ZM34 5H58Q58 22 45 21Q33 21 34 5ZM26 9Q30 6 34 9"/></svg></button>
+          <button type="button" class="machine-key trace-key" data-action="trace" data-side="R" data-device-key data-hold="3000" aria-label="描形右眼 R；按住 3 秒进入半自动描形"><svg viewBox="0 0 44 25" aria-hidden="true"><path d="M8 4H36Q35 23 21 22Q7 21 8 4Z"/><text data-locale-verbatim x="22" y="17">R</text></svg></button>
+        </div><button type="button" id="tracer-place" class="secondary-button full-width" data-action="tracer-place" hidden>手动把测针放入镜框沟槽</button><p id="tracer-status" class="station-note" role="status">描形后，在加工面板按 DATA SET 调入。模板与衬片使用单眼键。</p>
+        <details id="trace-error-settings" class="trace-experiment"><summary>描形放置误差实验</summary><p class="station-note">改变下一次采集的数据；工单真实轮廓保持不变。此处为教学注入，非机器校准菜单。</p><div class="number-grid"><label for="trace-scale-x">水平比例<input id="trace-scale-x" type="number" min="0.95" max="1.05" step="0.001" value="1"></label><label for="trace-scale-y">垂直比例<input id="trace-scale-y" type="number" min="0.95" max="1.05" step="0.001" value="1"></label></div><div class="number-grid"><label for="trace-rotation">摆放旋转 <span>°</span><input id="trace-rotation" type="number" min="-5" max="5" step="0.1" value="0"></label><label for="trace-fpd-error">FPD 读数偏差 <span>mm</span><input id="trace-fpd-error" type="number" min="-3" max="3" step="0.1" value="0"></label></div><button type="button" class="secondary-button full-width" data-action="trace-setup">应用于下一次描形</button><button type="button" class="text-button" data-action="trace-setup-reset">清除本次描形误差</button><p id="trace-setup-status" class="station-note" role="status"></p></details>
+        <details id="tracer-calibration" class="trace-experiment">
+          <summary>描形器校准 · 标准件与复验</summary>
+          <p class="station-note">方形标准框编号朝上、夹点入槽；标准模板的 A 面朝夹具。校准后重新描形、读取数据，并在菜单检查周长。此处使用教学比例补偿，不认证实机精度。</p>
+          <label class="field-label" for="tc-fixture">实际放入的校准件</label>
+          <select id="tc-fixture"><option value="F45">□45 · 随附标准框</option><option value="PATTERN">A · 随附标准模板</option><option value="OTHER">普通框 · 错误对象反例</option></select>
+          <button type="button" class="secondary-button full-width" data-action="tc-install">安装校准件</button>
+          <button type="button" class="secondary-button full-width" data-action="tc-enter">进入校准（按住 L，再按 R）</button>
+          <p class="station-note">进入后按下方“双眼”键开始／超差确认，L 或 R 取消。组合键也可按住左眼按钮后点击右眼；此按钮提供键盘可达的同等入口。</p>
+          <button type="button" class="secondary-button full-width" data-action="tc-verify">校准后重新描形复验</button>
+          <button type="button" class="text-button" data-action="tc-finish">完成当前校准／复验动画</button>
+          <button type="button" class="text-button" data-action="tc-cancel">取消当前校准</button>
+          <button type="button" class="quiet-button full-width" data-action="tc-remove">取出校准件</button>
+          <p id="tc-status" class="station-note" role="status"></p>
+          <p class="micro">当前校准使用固定比例偏差和理想补偿，未模拟复测噪声或硬件故障；模型复验合格不代表真实设备合格。</p>
+          <details><summary>复验读数判断练习</summary><p class="micro">输入独立的复验读数，判断是否超差；不修改当前描形、校准或设备状态。标准框的左右两眼须分别合格。</p>
+            <label>标准件类型<select id="tc-check-kind"><option value="FRAME">标准框</option><option value="PATTERN">标准模板</option></select></label>
+            <label>复验周长 / mm<input id="tc-check-value" type="number" min="1" max="500" step="0.01" value="162.89"></label>
+            <p id="tc-check-result" role="status"></p>
+          </details>
+          <details><summary>教学漂移设置</summary>
+            <label for="tc-drift">标准件周长偏差 mm<input id="tc-drift" type="number" min="-3" max="3" step="0.1" value="0.5"></label>
+            <button type="button" class="text-button" data-action="tc-setup">应用到所选类型，保留已有补偿</button>
+            <p class="station-note">范围 ±3 mm 为教学域。漂移与补偿分别保存；不会把镜框放置误差、FPD 或患者处方当成校准误差。</p>
+          </details>
+        </details>
+        <div class="station-rule"></div>
+        <label class="field-label" for="block-mode">外部制块方法（与面板布局分别设置）</label><select id="block-mode"><option value="ACT">ACT · 镜片定位标记</option><option value="PAS">PAS · 镜框几何中心</option><option value="BF">BF · 子片中心外上方</option></select>
+        <div class="number-grid"><label for="block-dx">水平偏移 <span>mm</span><input id="block-dx" type="number" value="0" step="0.1" inputmode="decimal"></label><label for="block-dy">垂直偏移 <span>mm</span><input id="block-dy" type="number" value="0" step="0.1" inputmode="decimal"></label></div>
+        <div class="number-grid"><label for="block-angle">装夹旋转 <span>°</span><input id="block-angle" type="number" value="0" step="1" inputmode="decimal"></label><label for="cup-select">制块工具<select id="cup-select"><option value="lens">Lens cup</option><option value="suction">Suction cup</option></select></label></div>
+        <p id="bf-block-note" class="station-note" hidden></p>
+        <button type="button" class="secondary-button full-width" data-action="block">确认定位与制块</button>
+        <div class="fixture-workstation"><label class="field-label" for="fixture-select">实际夹持附件</label><select id="fixture-select"><option value="STANDARD">Standard · 标准夹具</option><option value="HALF_EYE">Half-eye · 半眼（浅框）夹具</option></select><p id="fixture-status" class="station-note"></p><button type="button" class="text-button" data-help="halfeye">查看夹具与镜片尺寸关系 →</button></div>
+        <div class="workpiece-controls"><p id="workpiece-status"></p><button type="button" class="quiet-button full-width" data-action="new-blank">领取新毛坯</button><p class="station-note">先开罩、松夹并取出当前工件。新毛坯不会抹掉已完成的加工记录。</p></div>
+        <p class="station-note">描形器内置于 FE-100；定位制块由外部 CE-1 完成。偏移表示制块误差，正 x 为佩戴者右方。</p>
+      </section>
+    </aside>
+<!-- #endregion AUDIT:HTML-03 -->
+<!-- #region AUDIT:HTML-04 設備工作台與原廠按鍵 -->
+<!-- @audit 設備流程與手動裝片區在此；實際狀態和按鍵限制仍由 engine 校驗。 -->
+    <section class="machine-column" aria-label="虚拟设备操作区">
+      <div class="section-heading"><span class="eyebrow">02 / EDGING STATION</span><span class="section-index">设备工作台</span></div>
+      <div class="machine">
+        <div class="machine-top"><div><span class="machine-maker">IRIS PRECISION <span>教学模拟</span></span><h1 data-locale-verbatim>V <span>FE-100</span></h1></div><div class="machine-spec"><b id="device-model-label">TYPE FE-100</b></div><i class="screw screw-a" aria-hidden="true"></i><i class="screw screw-b" aria-hidden="true"></i></div>
+        <!-- 工单保持独立操作区；只在左侧空间足够时并排，否则自然排在显示区上方。 -->
+        <section id="work-order" class="work-order" tabindex="0" aria-label="病例工单">
+          <div class="section-heading"><span class="eyebrow">01 / WORK ORDER</span><span class="section-index">病例台</span></div>
+          <section class="case-card">
+            <label class="field-label" for="practice-mode">练习方式</label>
+            <select id="practice-mode"><option value="guided">引导练习 · 按步骤理解</option><option value="independent">独立练习 · 提交后复盘</option><option value="explore">自由探索 · 参数与图解</option></select>
+            <p id="practice-mode-note" class="station-note"></p>
+            <label class="field-label" for="case-select">选择练习病例</label>
+            <select id="case-select" aria-label="选择练习病例"></select>
+            <button type="button" class="quiet-button full-width custom-job-launch" data-action="custom-job">创建 / 编辑自定义工单</button>
+            <div id="case-info" class="case-info"></div>
+            <button type="button" class="quiet-button reset-button" data-action="reset"><span aria-hidden="true">↺</span> 重置当前练习</button>
+          </section>
+          <p class="reset-note">切换方式、病例或重置都会开始新练习。需要保留操作记录时请先保存；动画速度与图解显示偏好保留。</p>
+          <div class="session-controls"><button type="button" class="quiet-button" data-action="save-session">导出练习 JSON</button><button type="button" class="quiet-button" data-action="restore-session">导入练习 JSON</button></div>
+          <div id="legacy-restore" class="legacy-restore" hidden><p id="legacy-restore-note"></p><button type="button" class="secondary-button" data-action="restore-legacy">按新版规则重放副本</button><button type="button" class="quiet-button" data-action="cancel-legacy">取消</button></div>
+          <p id="save-status" class="station-note" role="status"></p>
+        </section>
+        <div class="process-window">
+          <div class="window-toolbar"><span id="stage-label">等待工件</span><label class="guide-toggle"><input id="geometry-guides" type="checkbox">几何辅助线</label><div><span class="eye-pill" id="status-eye">R</span><span id="status-phase">待机</span></div></div>
+          <div class="view-switch" role="group" aria-label="图形与结果显示内容"><button type="button" id="view-setup" data-action="view-setup" aria-pressed="true">当前预览</button><button type="button" id="view-finished" data-action="view-finished" aria-pressed="false" disabled>本眼成品</button><span id="view-description"></span></div>
+          <div id="lab-stage" class="lab-stage" aria-label="镜片、镜框轮廓与定位关系"></div>
+          <div class="stage-legend"><span><i class="legend-frame"></i>镜框轮廓</span><span><i class="legend-blank"></i>镜片毛坯</span><span><i class="legend-ref"></i>定位参考</span><span class="diagram-note">几何示意 · 非工业仿真</span></div>
+          <div id="roughing-motion" class="roughing-motion" role="status" hidden></div>
+          <div class="progress-track" role="presentation"><div id="progress-bar" class="progress-bar"></div></div>
+        </div>
+        <div class="handling-view-controls" aria-label="教学示意视图，不操作机器"><button type="button" class="text-button" data-action="view-machine" aria-pressed="true">加工机</button><button type="button" class="text-button" data-action="view-tracer" aria-pressed="false">描形器</button><span id="tracing-view-status" role="status"></span></div>
+        <div class="manual-handling" aria-label="操作动画教学示意">
+          <section id="handling-display" class="handling-display" aria-label="手动操作示意屏">
+            <div class="handling-display-heading"><h2 hidden></h2><span class="handling-eye"></span></div>
+            <div class="handling-viewport"></div>
+            <div class="handling-readouts"><span class="handling-cover-state"></span><span class="handling-lens-state"></span><span class="handling-chuck-state"></span></div>
+            <p class="handling-message" role="status" hidden></p>
+          </section>
+          <div class="handling-notes">
+            <div class="tracing-notes" hidden>
+              <span data-tv="legend"></span>
+              <span data-tv="detail-note"></span>
+            </div>
+          </div>
+        </div>
+<!-- #endregion AUDIT:HTML-04 -->
+<!-- #region AUDIT:HTML-05 LCD 與鍵盤事件掛載點 -->
+<!-- @audit LCD 是動態 SVG 容器；data-machine-keyboard、data-device-key、data-hold 分別標示鍵盤區、設備鍵與長按門檻。 -->
+        <div class="control-console faithful-panel" tabindex="0" data-machine-keyboard aria-label="设备操作面板；聚焦此区域后，方向键移动光标与调整数值">
+          <div class="manual-action-group">
+            <div class="manual-handling-controls" role="group" aria-label="手动装卸与隔音罩操作">
+              <span>手动操作</span>
+              <button type="button" class="secondary-button" data-action="cover">关闭隔音罩</button>
+              <button type="button" class="secondary-button" data-action="mount">装入工件</button>
+              <button type="button" class="quiet-button" data-action="power-cycle">重新启动面板</button>
+              <small id="handling-status">罩已打开 · 未装片</small>
+            </div>
+            <div class="console-title"><button type="button" id="panel-help-toggle" class="text-button" data-action="panel-help" aria-pressed="false">查看按键说明</button></div>
+          </div>
+          <!-- 外框仅容纳 LCD 与铭牌；说明和交互反馈放在独立面板，不随页面撑高屏幕。 -->
+          <div class="lcd-bezel"><div id="lcd" class="lcd" aria-label="设备 LCD" aria-live="polite"></div><div class="lcd-caption"><span>FE-100</span><span></span></div></div>
+          <div class="keyboard-scroll">
+            <div class="original-keyboard" aria-label="加工控制面板">
+              <div class="original-mode-row">
+                <button aria-label="镜片材料" type="button" class="machine-key raised-key" data-device-key data-action="material" data-hold="1000" title="短按切换镜片材料；GLS 时按住约 1 秒切换 SOFT"><span data-locale-verbatim>LENS</span></button>
+                <button aria-label="镜框材料" type="button" class="machine-key raised-key" data-device-key data-action="frame"><span data-locale-verbatim>FRAME</span></button>
+                <button aria-label="加工模式" type="button" class="machine-key raised-key" data-device-key data-action="mode"><span data-locale-verbatim>MODE</span></button>
+                <button aria-label="抛光" type="button" class="machine-key raised-key" data-device-key data-action="pol"><span data-locale-verbatim>POL</span></button>
+                <button aria-label="换框" type="button" class="machine-key raised-key" data-device-key data-action="fc"><span data-locale-verbatim>FC</span></button>
+                <button aria-label="右 / 左眼" type="button" class="machine-key raised-key" data-device-key data-action="eye"><span data-locale-verbatim>R/L</span></button>
+              </div>
+              <div class="original-process-row">
+                <button aria-label="修边" type="button" class="machine-key" data-device-key data-action="retouch"><svg class="key-symbol" viewBox="0 0 32 21" aria-hidden="true"><path d="M3 2H29V18H3ZM7 5H26Q25 15 15 15Q7 15 7 5Z"/></svg><span data-locale-verbatim>RETOUCH</span></button>
+                <button aria-label="安全倒角" type="button" class="machine-key" data-device-key data-action="sfb"><svg class="key-symbol" viewBox="0 0 32 21" aria-hidden="true"><path d="M9 18V6L13 2H21L25 6V18Z"/></svg><span data-locale-verbatim>SFB</span></button>
+                <button aria-label="夹紧 / 松开" type="button" class="machine-key" data-device-key data-action="clamp"><svg class="key-symbol" viewBox="0 0 32 21" aria-hidden="true"><path d="M4 3L13 10L4 17ZM28 3L19 10L28 17ZM15 1V20M17 1V20"/></svg><span data-locale-verbatim>CHUCK</span></button>
+                <button aria-label="开始" type="button" class="machine-key start-button" data-device-key data-action="start"><span data-locale-verbatim>START</span></button>
+                <button aria-label="停止" type="button" class="machine-key stop-button" data-device-key data-action="stop"><span data-locale-verbatim>STOP</span></button>
+              </div>
+              <div class="original-input-row">
+                <button aria-label="切换画面" type="button" class="machine-key" data-device-key data-action="screen" data-hold="5000" title="短按切换画面；布局画面按住 5 秒保存初始显示形式"><span data-locale-verbatim>MENU</span></button>
+                <div class="original-cursor-keys"><button type="button" class="machine-key" data-device-key data-action="up" aria-label="光标上移">▲</button><button type="button" class="machine-key" data-device-key data-action="down" aria-label="光标下移">▼</button></div>
+                <button type="button" class="machine-key original-adjust-key" data-device-key data-action="minus" aria-label="减少数值">−</button>
+                <button type="button" class="machine-key original-adjust-key" data-device-key data-action="plus" aria-label="增加数值">＋</button>
+                <button aria-label="输入形式" type="button" class="machine-key" data-device-key data-action="form"><span data-locale-verbatim>SELECT</span></button>
+                <button aria-label="调入数据" type="button" class="machine-key" data-device-key data-action="load" data-hold="1000" title="调入描形数据；MEM 光标处持续按住调用已存数据（教学时长 1 秒）"><span data-locale-verbatim>DATA SET</span></button>
+              </div>
+            </div>
+          </div>
+          <div id="operation-guide" class="operation-guide" aria-label="当前操作用途与步骤"></div>
+          <p id="lcd-model-note" class="lcd-model-note"></p>
+          <p id="panel-mode-note" class="panel-mode-note">操作模式 · 需要说明时，请打开“查看按键说明”。</p>
+          <div id="machine-feedback" class="machine-feedback" role="status"></div>
+        </div>
+        <div class="machine-foot"><span><i class="foot-indicator"></i> 同一状态 · 确定性计算</span><div class="animation-settings"><label for="speed-select">动画</label><select id="speed-select"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select><button type="button" class="text-button" data-action="finish">跳过动画</button></div></div>
+      </div>
+      <p id="motion-note" class="motion-note"></p>
+      <p class="keyboard-note">键盘操作：先用 Tab 聚焦设备面板，再用 ↑ ↓ 移动光标、← → 调整数值。阅读教材时方向键保留阅读用途。</p>
+      <div id="teaching-feedback" class="teaching-feedback" role="status"></div>
+<!-- #endregion AUDIT:HTML-05 -->
+<!-- #region AUDIT:HTML-06 教學、截面、量化評估與結果 -->
+<!-- @audit 這些面板讀取共享狀態或凍結記錄，屬於教學系統；不是原機 LCD 的額外感測功能。 -->
+      <section id="practice-coach" class="practice-coach" aria-label="当前练习步骤"></section>
+      <section id="section-panel" class="section-study" aria-labelledby="section-title"><div class="section-heading"><h2 id="section-title">截面与加工几何</h2><span class="eyebrow">教学几何</span></div><div id="section-content"></div></section>
+      <section id="assessment-panel" class="assessment-panel" aria-labelledby="assessment-title"><div class="section-heading"><h2 id="assessment-title">光学、材料与装配</h2><span class="eyebrow">分项计算 · 明确边界</span></div><div id="assessment-content"></div></section>
+      <section class="result-section" aria-labelledby="result-title"><div class="section-heading"><h2 id="result-title">结果检查</h2><span class="eyebrow">INSPECTION</span></div><div class="review-submit"><button type="button" class="secondary-button" data-action="submit-review" id="submit-review">提交本眼加工记录并复盘</button><p id="review-status" class="micro"></p></div><div id="result-area" class="result-area"><div class="empty-result"><span aria-hidden="true">◎</span><p>完成一次加工，查看几何、定位与工件检查。</p></div></div></section>
+      <details id="polishing-study" class="review-panel"></details>
+      <details id="maintenance-study" class="review-panel"></details>
+      <details id="daily-care" class="review-panel">
+        <summary>日常检查、附件与收工</summary><p class="micro">阅读自查 · 不控制设备</p>
+        <p>这些勾选是本次页面的阅读自查，不操作机器、不随练习 JSON 保存，也不证明实机已完成保养。真实电源、供水、零件和质量须由操作者检查。</p>
+        <h3>使用前 · 4-64</h3>
+        <p>检查砂轮无裂纹、缺损；发现损伤应停止使用并联系维修。检查水箱约 70–80% 水位、水质和滤网剩余空间。确认开机无错误，建议用标准件校准描形器。进入修整模式检查清洗水与冷却水；无水时核对 PUMP1／PUMP2 软管及电源连接，不以动画代替真实出水。</p>
+        <label><input type="checkbox"> 已核对轮况、水位、水质及滤网</label>
+        <label><input type="checkbox"> 已核对描形器校准与真实供水</label>
+        <h3>半眼附件 · 4-53～4-55</h3>
+        <p>停止并取出工件后，再更换适配器、夹头与定位杯，核对销、缺口和紧固件。关闭半眼提示不会更换附件。杯与适配器的上方标记须对齐，胶垫不得突出杯缘干扰测针。实际附件选择须适合镜片曲面，用后换回标准配置。</p>
+        <label><input type="checkbox"> 已核对适配器、夹头、杯、胶垫及方向</label>
+        <h3>取杯、清洁与收工 · 4-62～4-65、7-1</h3>
+        <p>镜片完全停止并取出后，再使用适合杯型的取杯器；机器松夹不等于已取杯。使用后清洁加工室并归位附件，避免水进入机壳。实机的断电、排水和长期存放须按其实际配置处理，模拟按钮不执行这些实物操作。</p>
+        <label><input type="checkbox"> 已核对取杯、加工室清洁及真实断电</label>
+        <label><input type="checkbox"> 已检查并收纳附件，关闭罩盖</label>
+        <h3>水箱、耗材与定期保养 · 8-5～8-12、8-36、4-66</h3>
+        <p>软件中的清理确认只重置教学维护周期，不能代替换水、清泵、更换滤网或电气维修。真实设备的维护项目、周期和耗材规格须单独确认；本模拟器不预测砂轮寿命。</p>
+        
+        <label><input type="checkbox"> 已确认完成必要的保养检查</label>
+      </details>
+      <details id="fault-reference" class="review-panel">
+        <summary>故障与处理范围</summary><p class="micro">参考资料 · 不模拟硬件维修</p><div class="comparison-selects"><button type="button" data-help="maintenance">查看维护步骤</button><button type="button" id="fault-maintenance">前往教学维护场景</button></div>
+        <p>当前只模拟玻璃粗磨／精磨堵塞场景，不进行其他硬件故障诊断。真实设备出现异常时，应停止使用并记录症状；无法安全排除时交由具备资格的人员处理。</p>
+        
+        
+      </details>
+      <details id="bevel-study" class="review-panel">
+        <summary>尖边校正与复测 · BEVEL ADJUSTMENT</summary>
+        <p>用途：试片尖边偏离指定位置时校正。先检查薄处，再根据偏差方向调整；普通工单不要求所有尖边一律居中。<button type="button" class="text-button" data-help="bevelAdjustment">完整步骤与判断例子 →</button></p>
+        <p class="micro">MENU → Bevel adjustment → SELECT。− 向镜片前侧，+ 向后侧；SELECT 保留，MENU 两次回布局。Bevel constant 是独立维护补偿，不改写 PNT、B CRV 或 SIZ。</p>
+        <div class="comparison-selects"><button type="button" class="secondary-button" data-action="bevel-cancel">撤销本次尖边修改</button><button type="button" class="secondary-button" data-action="demo-start" data-demo-id="bevel-adjustment">观看尖边校正示范</button></div>
+        <p id="bevel-current" class="micro"></p><div id="bevel-profile"></div>
+        <label class="field-label" for="bevel-run">选择已完成的尖边试片</label><select id="bevel-run"></select>
+        <p id="bevel-measure-hint" class="micro"></p>
+        <label class="field-label" for="bevel-measured">薄处前表面至尖顶的实测距离（mm）</label><input id="bevel-measured" type="number" min="0" max="200" step="0.01" inputmode="decimal">
+        <div class="comparison-selects"><button type="button" class="secondary-button" data-action="bevel-read">读取虚拟截面</button><button type="button" class="secondary-button" data-action="bevel-measure">记录尖边测量</button></div>
+        <p class="micro">用球镜 0～+1.0 D 的试片检查薄处是否居中，再校正复测。取片后记录；缺料、旧切口或尖边不完整时不提供虚拟读数。曲面、±2 mm 范围、0.05 mm 步长及初值 0 均为教学设置。</p>
+        <div id="bevel-comparison" aria-live="polite"></div>
+      </details>
+      <details id="size-study" class="review-panel">
+        <summary>尺寸校正与复测 · SIZE ADJUSTMENT</summary>
+        <p>用途：先测量成品尺寸偏差，再检查对应 Finish。Rough 只改变留给精磨的余量。<button type="button" class="text-button" data-help="sizeAdjustment">四种尺寸值与复测步骤 →</button></p>
+        <details><summary>短示范：只改变 Rough 会怎样？</summary><p>本版固定 SIZ 和 Finish 为 0：Rough 从 0 改为 +0.20 mm，粗磨预留直径从 0.50 变为 0.70 mm；最终精磨目标保持不变。这里只比较中间余量，不模拟效率或磨轮负荷。</p><button type="button" class="secondary-button" data-action="rough-compare">播放余量对照</button><p id="rough-comparison" class="micro">此对照只在教学图内变化，不修改设备或工件。</p><div id="rough-comparison-plot"></div></details>
+        <p class="micro">MENU → Size adjustment → SELECT。↑ / ↓ 选择分类，− / ＋ 修改，SELECT 保留并返回。Finish 作用于成品尺寸；Rough 增加精磨余量。Size preset 是工单 SIZ 的预设，勿重复补偿。</p>
+        <div class="comparison-selects"><button type="button" class="secondary-button" data-action="size-cancel">撤销本次维护修改</button><button type="button" class="secondary-button" data-action="demo-start" data-demo-id="size-adjustment">观看尺寸校正示范</button></div>
+        <p id="size-current" class="micro"></p><div id="size-outline"></div>
+        <label class="field-label" for="size-run">选择已完成的试加工记录</label><select id="size-run"></select>
+        <p id="size-caliper" class="micro"></p>
+        <label class="field-label" for="size-measured">实测最大水平宽度（mm）</label><input id="size-measured" type="number" min="0.01" max="200" step="0.01" inputmode="decimal">
+        <div class="comparison-selects"><button type="button" class="secondary-button" data-action="size-read">读取虚拟卡尺</button><button type="button" class="secondary-button" data-action="size-measure">记录测量</button></div>
+        <p class="micro">先取出镜片再测量；虚拟卡尺读取冻结成品的二维最大水平宽度，不是镜框接头缝隙，也不代表真实装配合格。校正后请领取新毛坯、重新制块和试加工复测；增大参数不能补回旧片材料。撤销按钮为教学辅助功能。</p>
+        <div id="size-comparison" aria-live="polite"></div>
+      </details>
+      <section id="review-panel" class="review-panel" aria-labelledby="review-title"><div class="section-heading"><h2 id="review-title">操作原因与修正</h2><span class="eyebrow">冻结记录 · 教学复盘</span></div><div id="review-content"></div><details id="comparison-details"><summary>比较本眼的两次加工</summary><div class="comparison-selects"><label for="compare-first">第一次记录<select id="compare-first"></select></label><label for="compare-second">第二次记录<select id="compare-second"></select></label></div><div id="comparison-content"></div></details></section>
+      <details class="history-section"><summary>操作记录 <span>追溯设置与状态变化</span></summary><p class="micro">页面显示最近 20 条操作，结果报告最多包含最近 120 条；完整可恢复过程请保存练习存档。</p><ol id="history-list" class="history-list"></ol><button type="button" class="quiet-button" data-action="export-report">导出结果报告</button></details>
+    </section>
+<!-- #endregion AUDIT:HTML-06 -->
+<!-- #region AUDIT:HTML-07 右側上下文教材 -->
+<!-- @audit 教材選擇與幫助模式應只讀取說明，不執行設備事件。 -->
+    <aside id="learning-panel" class="learning-column" aria-label="上下文教学">
+      <div id="learning-heading" class="section-heading"><span class="eyebrow">03 / FIELD NOTES</span><button id="learning-toggle" type="button" class="section-index learning-toggle" data-action="toggle-learning" aria-controls="learning-panel" aria-expanded="true" aria-label="收起随身教材">随身教材 <span aria-hidden="true">−</span></button></div>
+      <div class="learning-card"><div class="learning-title"><span class="book-symbol" aria-hidden="true">▤</span><div><h2>知道自己在做什么</h2><p>当前参数，当前解释。</p></div><span class="local-chip">本地</span></div><label class="sr-only" for="topic-select">选择学习主题</label><select id="topic-select" aria-label="选择学习主题"></select><div id="key-help" class="key-help" hidden></div><div id="help-content" class="help-content"></div><div class="learning-footer"><span aria-hidden="true">✦</span><span>预设知识与图解<br>帮助操作不会改变设备设置</span></div></div>
+      
+    </aside>
+  </main>
+<!-- #endregion AUDIT:HTML-07 -->
+<!-- #region AUDIT:HTML-08 頁尾、對話框與檔案輸入 -->
+<!-- @audit 支持範圍和自訂工單對話框獨立；檔案內容必須經 session/workorders 校驗。 -->
+  <main id="experiment-page" class="experiment-page" aria-label="试验台" tabindex="-1" hidden>
+      <section id="diagram-panel" class="diagram-panel" aria-labelledby="diagram-title"><div class="section-heading"><h2 id="diagram-title" tabindex="-1">试验台</h2></div><div id="diagram-purpose" data-locale-ignore></div><label class="field-label" for="diagram-topic">图解主题</label><select id="diagram-topic"><option value="pd">瞳距与水平偏心</option><option value="height">高度与垂直偏心</option><option value="blocking">定位与制块参考</option><option value="section">沟槽与尖边截面</option></select><details><summary>试验方式与适用范围</summary><p class="diagram-scope">单变量模式从基准逐项比较；组合模式可连续调整布局与 BF 偏移。锁定基准后可独立设置眼别、参考形式和框型。加工中取样使用冻结输入；沙盘中的改变不会写入设备。</p></details><div id="diagram-layers" class="diagram-layers"><label><input id="diagram-target" type="checkbox" checked>目标参考</label><label><input id="diagram-blank" type="checkbox" checked>毛坯</label><label><input id="diagram-cup" type="checkbox" checked>杯位</label></div><label id="diagram-section-control" class="field-label" for="diagram-section" hidden>观察截面（只影响沙盘）<select id="diagram-section"><option value="follow">跟随设备当前截面</option><option value="thin">基准最薄处</option><option value="thick">基准最厚处</option><option value="angle:0">0° 附近</option><option value="angle:30">30° 附近</option><option value="angle:60">60° 附近</option><option value="angle:90">90° 附近</option><option value="angle:120">120° 附近</option><option value="angle:150">150° 附近</option><option value="angle:180">180° 附近</option><option value="angle:210">210° 附近</option><option value="angle:240">240° 附近</option><option value="angle:270">270° 附近</option><option value="angle:300">300° 附近</option><option value="angle:330">330° 附近</option></select></label><div class="diagram-toolbar">
+<label>试验方式<select id="diagram-mode"><option value="single">单变量 · 每次从基准开始</option><option value="combined">组合试验 · 保留各项改动</option></select></label>
+<button type="button" data-action="diagram-lock">锁定设备基准</button><button type="button" data-action="diagram-refresh">重新从设备取样</button><button type="button" data-action="diagram-undo">撤销上一步</button>
+</div><p id="diagram-baseline-status" class="micro" role="status"></p>
+<details class="diagram-workspace"><summary>独立实验条件与参考形式</summary><p class="micro">以下条件只改变锁定的沙盘副本，切换条件会清除当前参数改动，可撤销。已有杯位与旧切口继续保留。</p><div class="diagram-config-grid">
+<label>观察眼<select id="diagram-eye"><option value="R">R 右眼</option><option value="L">L 左眼</option></select></label>
+<label>高度参考<select id="diagram-height-form"><option value="BT">BT 全轮廓最低点</option><option value="PD">PD 竖线处下缘</option><option value="CENTER">CENTER 几何中心</option></select></label>
+<label>切换高度的含义<select id="diagram-height-policy"><option value="position">等效换算 · 尽量保持位置</option><option value="value">保留数值 · 改变位置</option></select></label>
+<label>PD 输入形式<select id="diagram-pd-form"><option value="MONO">单眼 PD</option><option value="BIN">双眼 PD</option></select></label>
+<label>框型<select id="diagram-frame"><option value="MTL">金属全框</option><option value="CEL">塑料全框</option><option value="NYL">半框／沟槽</option><option value="PNT">无框／平边</option></select></label>
+<label>加工模式<select id="diagram-cut-mode"><option value="AUT">AUT</option><option value="GUI">GUI</option><option value="EX">EX</option><option value="FLAT">FLAT 平边</option></select></label>
+</div></details>
+<div class="diagram-toolbar"><label class="diagram-check"><input type="checkbox" id="diagram-fixed-scale">固定基准比例</label><label>高亮参考点<select id="diagram-focus"><option value="">全部</option><option value="G">G 框中心</option><option value="T">T 工单目标</option><option value="B">B 毛坯中心</option><option value="P">P 输入参考点</option><option value="A">A 实际参考点</option><option value="C">C 杯中心</option></select></label></div>
+<div id="diagram-controls"></div><p id="diagram-parameter-evidence" class="micro"></p><div id="diagram-change-list"></div><div id="diagram-content"></div>
+<details class="diagram-workspace"><summary>参数扫描 · 观察规律与覆盖边界</summary><p class="micro">扫描当前选中的数值参数；其余组合改动保持不变。按输入步长取样，最多 41 点；截面比较始终锁定基准的同一截面。</p><div class="diagram-config-grid">
+<label>起点（mm）<input id="diagram-scan-start" type="number" step="any"></label><label>终点（mm）<input id="diagram-scan-end" type="number" step="any"></label><label>采样点数<input id="diagram-scan-count" type="number" min="2" max="41" step="1" value="21"></label>
+<label>纵轴结果<select id="diagram-scan-metric"><option id="diagram-scan-auto" value="auto">自动推荐 · 输入参考点 x（mm）</option><option value="inputX">输入参考点 x（mm）</option><option value="inputY">输入参考点 y（mm）</option><option value="actualY">实际参考点 y（mm）</option><option value="actualX">实际参考点 x（mm）</option><option value="requiredDiameter">所需毛坯直径下界（mm）</option><option value="margin">保守径向覆盖余量（mm）</option><option value="apex">尖边／槽中心 z（mm）</option><option value="frontWall">前槽壁（mm）</option><option value="rearWall">后槽壁（mm）</option></select></label>
+</div><button type="button" data-action="diagram-scan">运行参数扫描</button><div id="diagram-scan-result" aria-live="polite"></div></details>
+<details class="diagram-workspace"><summary>方案记录、A/B 对照与导出</summary><p id="diagram-notebook-help" class="micro" data-locale-ignore></p><div class="diagram-toolbar"><button type="button" data-action="diagram-save">保存当前方案</button><button type="button" id="diagram-notebook-open" data-locale-ignore></button><button type="button" data-action="diagram-export">导出实验 JSON</button><button type="button" data-action="diagram-csv">导出扫描 CSV</button></div><div class="diagram-config-grid"><label>方案 A<select id="diagram-record-a"></select></label><label>方案 B<select id="diagram-record-b"></select></label></div><div id="diagram-records"></div><div id="diagram-compare"></div></details></section>
+    <p id="experiment-unavailable" class="diagram-panel" role="status" hidden>独立练习中暂不开放试验台。完成并提交本眼加工记录后可查看。</p>
+  </main>
+  <footer class="site-footer"><span>AFTERIMAGE __LAB_DISPLAY_VERSION__ <span>/</span> LEARN BY MAKING</span><span>完全离线 · 无账户 · 无运行时外部依赖</span></footer>
+  <dialog id="settings-dialog" class="settings-dialog" aria-labelledby="settings-title">
+    <div class="dialog-heading"><h2 id="settings-title" data-locale-key="settings.title">设置</h2><form method="dialog"><button class="dialog-close afterimage-close" aria-label="关闭设置">×</button></form></div>
+    <div class="archive-settings system-actions"><button type="button" data-shell="player-overview" data-locale-ignore disabled></button><a id="settings-archives" href="#saves-page" data-page="saves-page">PROFILES &amp; SAVES</a></div>
+    <section class="language-settings" aria-label="界面语言">
+      <h3>界面语言</h3>
+      <div class="theme-options" role="group" aria-label="选择界面语言">
+        <button type="button" data-language-choice="zh-CN" aria-pressed="true"><span data-locale-key="language.zh-CN">中文</span></button>
+        <button type="button" data-language-choice="en" aria-pressed="false"><span data-locale-key="language.en">英文</span></button>
+        <button type="button" data-language-choice="ja" aria-pressed="false"><span data-locale-key="language.ja">日文</span></button>
+      </div>
+      <p class="micro" id="language-status">语言选择保存在当前浏览器；切换语言不会重置练习。</p>
+    </section>
+    <section class="theme-preview" aria-label="工作台配色">
+      <span class="theme-preview-label">工作台配色 <small>COLOR STUDY</small></span>
+      <div class="theme-options" role="group" aria-label="选择配色">
+        <button type="button" data-theme-choice="warm" aria-pressed="false"><i class="theme-swatch warm" aria-hidden="true"></i>暖白</button>
+        <button type="button" data-theme-choice="graphite" aria-pressed="false"><i class="theme-swatch graphite" aria-hidden="true"></i>中灰</button>
+        <button type="button" data-theme-choice="black" aria-pressed="true"><i class="theme-swatch black" aria-hidden="true"></i>黑色</button>
+      </div>
+    </section>
+  </dialog>
+  <dialog id="support-dialog" class="support-dialog"><div class="dialog-heading"><div><span class="eyebrow">EVIDENCE & COVERAGE</span><h2>功能与支持范围</h2></div><form method="dialog"><button class="dialog-close afterimage-close" aria-label="关闭支持范围">×</button></form></div><div id="support-content"></div><form method="dialog" class="dialog-footer"><button class="secondary-button">返回工作台</button></form></dialog>
+  <input id="session-file" type="file" accept="application/json,.json" hidden aria-label="选择保存的练习文件">
+  <dialog id="job-dialog" class="job-dialog" aria-labelledby="job-title"><div class="dialog-heading"><div><span class="eyebrow">CUSTOM WORK ORDER</span><h2 id="job-title">自定义教学工单</h2></div><button type="button" class="dialog-close afterimage-close" data-action="close-job" aria-label="关闭工单编辑">×</button></div><p class="micro">这些字段定义实体工件和配镜要求，不能替代设备面板输入。开始工单会建立新练习；若需保留当前操作，请先关闭并保存练习。</p><div id="job-form"></div><p id="job-status" class="job-status" role="status"></p><div class="job-actions"><button type="button" class="secondary-button" data-action="apply-job">开始此工单</button><button type="button" class="quiet-button" data-action="import-job">导入工单 JSON</button><button type="button" class="quiet-button" data-action="export-job">导出草稿 JSON</button></div><details class="job-advanced"><summary>完整工单数据 · 左右眼轮廓与装配输入</summary><p class="micro">可编辑受限 JSON 数据。自定义轮廓为各眼独立的简单凸多边形（每眼 3～256 点），点间连线就是计算轮廓；不做改变几何的显示平滑。已有样本保留连续曲线。输入完整装配槽或尼龙线数据后才进行对应几何检查。</p><textarea id="job-json" rows="12" spellcheck="false" aria-label="工单 JSON 数据"></textarea><button type="button" class="quiet-button" data-action="load-job-json">校验 JSON 并填入表单</button><button type="button" class="text-button" data-action="refresh-job-json">用当前表单更新 JSON</button></details></dialog>
+  <input id="job-file" type="file" accept="application/json,.json" hidden aria-label="选择自定义工单 JSON">
+<!-- #endregion AUDIT:HTML-08 -->
+<!-- #region AUDIT:HTML-09 離線腳本組裝入口 -->
+<!-- @audit 此位置依賴順序插入所有 JS 模組；APP 最後啟動。請修改 source/src，再執行 python build.py --sync-entry。 -->
+<script type="application/json" id="lab-module-manifest">__LAB_MODULE_MANIFEST__</script>
+<script>__LAB_DESKTOP_SCRIPT____LAB_SCRIPT__</script>
+</body>
+</html>
+<!-- #endregion AUDIT:HTML-09 -->

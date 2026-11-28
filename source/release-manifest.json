@@ -1,0 +1,545 @@
+{
+  "version": "1.0.0",
+  "entryVersion": "1.0.0",
+  "displayVersion": "1.0.0",
+  "replayVersion": 23,
+  "auditDate": "2026-11-24",
+  "verifiedAtUtc": "2026-11-24T18:58:53.254895+00:00",
+  "baseline": {
+    "source": "LE-9000-LAB-v0.6.0.html",
+    "library_file_id": "libfile_9e11bd24626c8191bfe58649ff81775c",
+    "version": 5,
+    "sha256": "9ed5ef9dfcb38756ce9a2aadaedd8b5b5e09237e82db641e361f0752df4248be",
+    "bytes": 603043,
+    "modules": [
+      "curves",
+      "data",
+      "machining",
+      "workorders",
+      "engine",
+      "session",
+      "practice",
+      "diagrams",
+      "assessment",
+      "app"
+    ],
+    "method": "Split original embedded modules without changing their contents; incremental fixes follow."
+  },
+  "release": {
+    "file": "FE-100-LAB-v1.0.0.html",
+    "bytes": 36702595,
+    "sha256": "1269ef97671abe450a626343aba7bb447ac0f092f3912a66478c8e94bded6094"
+  },
+  "verificationComplete": true,
+  "verificationScope": "maintained automated suites on Windows Edge file://",
+  "notVerified": [
+    "manual double-click",
+    "browser toolbar zoom 100/125/150",
+    "Chrome",
+    "Firefox",
+    "Safari",
+    "physical equipment"
+  ],
+  "schemaVersion": 1,
+  "profileId": "le9000sx-plb2r-ce1-2006",
+  "facts": {
+    "entryVersion": "1.0.0",
+    "displayVersion": "1.0.0",
+    "entryFile": "FE-100-LAB-v1.0.0.html",
+    "schemaVersion": 1,
+    "replayVersion": 23,
+    "profileId": "le9000sx-plb2r-ce1-2006",
+    "branding": {
+      "manufacturer": "IRIS PRECISION",
+      "series": "V",
+      "model": "FE-100"
+    },
+    "cases": 24,
+    "topics": 51,
+    "demonstrations": 35,
+    "parameters": 24,
+    "menus": [
+      {
+        "id": "COUNTER",
+        "label": "Process counter",
+        "implemented": true
+      },
+      {
+        "id": "DRESSING",
+        "label": "Wheel dressing",
+        "implemented": true
+      },
+      {
+        "id": "SIZE_ADJUST",
+        "label": "Size adjustment",
+        "implemented": true
+      },
+      {
+        "id": "BEVEL_ADJUST",
+        "label": "Bevel adjustment",
+        "implemented": true
+      },
+      {
+        "id": "AXIS_ADJUST",
+        "label": "AXIS adjustment",
+        "implemented": true
+      },
+      {
+        "id": "PD_ADJUST",
+        "label": "PD adjustment",
+        "implemented": true
+      },
+      {
+        "id": "SFB_SETTINGS",
+        "label": "Groove & SFB adjustment",
+        "implemented": true
+      }
+    ],
+    "releaseSha256": "1269ef97671abe450a626343aba7bb447ac0f092f3912a66478c8e94bded6094"
+  },
+  "tests": {
+    "save-system": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 22,
+      "report": "test-results/save-system.json"
+    },
+    "polishing": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 17,
+      "report": "test-results/polishing.json"
+    },
+    "diagrams": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 24,
+      "report": "test-results/diagrams.json"
+    },
+    "security": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 6,
+      "report": "test-results/security.json"
+    },
+    "lifecycle": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/lifecycle.json"
+    },
+    "power-cycle": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 7,
+      "report": "test-results/power-cycle.json"
+    },
+    "geometry-evidence": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/geometry-evidence.json"
+    },
+    "menu-completion": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 10,
+      "report": "test-results/menu-completion.json"
+    },
+    "tracing": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 25,
+      "report": "test-results/tracing.json"
+    },
+    "maintenance": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 17,
+      "report": "test-results/maintenance.json"
+    },
+    "guidance": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 10,
+      "report": "test-results/guidance.json"
+    },
+    "regression": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 28,
+      "report": "test-results/regression.json"
+    },
+    "ui-integration": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/ui-integration.json"
+    },
+    "manual-audit": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 17,
+      "report": "test-results/manual-audit.json"
+    },
+    "demos": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 7,
+      "report": "test-results/demos.json"
+    },
+    "demos-advanced": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 11,
+      "report": "test-results/demos-advanced.json"
+    },
+    "async-state": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/async-state.json"
+    },
+    "lcd-flow": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/lcd-flow.json"
+    },
+    "lcd-profile": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 6,
+      "report": "test-results/lcd-profile.json"
+    },
+    "lcd-processes": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 9,
+      "report": "test-results/lcd-processes.json"
+    },
+    "handling-order": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 10,
+      "report": "test-results/handling-order.json"
+    },
+    "size-adjustment": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/size-adjustment.json"
+    },
+    "bevel-adjustment": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/bevel-adjustment.json"
+    },
+    "rc-closure": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 10,
+      "report": "test-results/rc-closure.json"
+    },
+    "groove-assessment": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 14,
+      "report": "test-results/groove-assessment.json"
+    },
+    "player-progress": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 19,
+      "report": "test-results/player-progress.json"
+    },
+    "player-storage": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 13,
+      "report": "test-results/player-storage.json"
+    },
+    "locale": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 23,
+      "report": "test-results/locale.json"
+    },
+    "step-guide": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 10,
+      "report": "test-results/step-guide.json"
+    },
+    "garden": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/garden.json"
+    },
+    "learning-tools": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 16,
+      "report": "test-results/learning-tools.json"
+    },
+    "shell-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 45,
+      "report": "test-results/shell-browser.json"
+    },
+    "polishing-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/polishing-browser.json"
+    },
+    "diagrams-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 17,
+      "report": "test-results/diagrams-browser.json"
+    },
+    "rc-closure-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 6,
+      "report": "test-results/rc-closure-browser.json"
+    },
+    "readability": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 5,
+      "report": "test-results/readability.json"
+    },
+    "render-projections": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 3,
+      "report": "test-results/render-projections.json"
+    },
+    "repair-style": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 16,
+      "report": "test-results/repair-style.json"
+    },
+    "security-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 5,
+      "report": "test-results/security-browser.json"
+    },
+    "power-cycle-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 3,
+      "report": "test-results/power-cycle-browser.json"
+    },
+    "geometry-evidence-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 6,
+      "report": "test-results/geometry-evidence-browser.json"
+    },
+    "menu-completion-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 6,
+      "report": "test-results/menu-completion-browser.json"
+    },
+    "tracing-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 18,
+      "report": "test-results/tracing-browser.json"
+    },
+    "maintenance-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/maintenance-browser.json"
+    },
+    "guidance-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 9,
+      "report": "test-results/guidance-browser.json"
+    },
+    "edge-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 9,
+      "report": "test-results/edge-browser.json"
+    },
+    "themes-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 18,
+      "report": "test-results/themes-browser.json"
+    },
+    "handling-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 9,
+      "report": "test-results/handling-browser.json"
+    },
+    "handling-order-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 7,
+      "report": "test-results/handling-order-browser.json"
+    },
+    "handling-process-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/handling-process-browser.json"
+    },
+    "workorder-layout": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 22,
+      "report": "test-results/workorder-layout.json"
+    },
+    "panel-alignment": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 22,
+      "report": "test-results/panel-alignment.json"
+    },
+    "learning": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 3,
+      "report": "test-results/learning.json"
+    },
+    "learning-layout": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 27,
+      "report": "test-results/learning-layout.json"
+    },
+    "demos-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/demos-browser.json"
+    },
+    "demos-advanced-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 22,
+      "report": "test-results/demos-advanced-browser.json"
+    },
+    "async-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/async-browser.json"
+    },
+    "lcd-flow-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/lcd-flow-browser.json"
+    },
+    "lcd-profile-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 5,
+      "report": "test-results/lcd-profile-browser.json"
+    },
+    "lcd-processes-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/lcd-processes-browser.json"
+    },
+    "lcd-menu-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 6,
+      "report": "test-results/lcd-menu-browser.json"
+    },
+    "render-efficiency": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 4,
+      "report": "test-results/render-efficiency.json"
+    },
+    "workflow-sticky": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 5,
+      "report": "test-results/workflow-sticky.json"
+    },
+    "size-adjustment-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 7,
+      "report": "test-results/size-adjustment-browser.json"
+    },
+    "bevel-adjustment-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 7,
+      "report": "test-results/bevel-adjustment-browser.json"
+    },
+    "player-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 12,
+      "report": "test-results/player-browser.json"
+    },
+    "locale-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 20,
+      "report": "test-results/locale-browser.json"
+    },
+    "workspace-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 18,
+      "report": "test-results/workspace-browser.json"
+    },
+    "visual-layout": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 10,
+      "report": "test-results/visual-layout.json"
+    },
+    "release-journey": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 5,
+      "report": "test-results/release-journey.json"
+    },
+    "step-guide-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/step-guide-browser.json"
+    },
+    "garden-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 8,
+      "report": "test-results/garden-browser.json"
+    },
+    "learning-tools-browser": {
+      "status": "passed",
+      "executionStatus": "PASSED",
+      "expected": 7,
+      "report": "test-results/learning-tools-browser.json"
+    },
+    "static-checks": {
+      "status": "passed",
+      "report": "test-results/static-checks.json"
+    }
+  },
+  "demonstrationCount": 35
+}

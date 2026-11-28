@@ -1,0 +1,8 @@
+[
+ {"id":"cr39","name":"CR-39 / ADC","n":1.498,"wavelengthNm":587.56,"abbe":58,"abbeConvention":"unspecified","densityKgM3":1320,"sources":["ADC2018","HOYA"],"note":"nd and density: Lee et al. Table 1. Abbe 58: HOYA/PPG Figure 6, convention not stated. Representative material, not a blank specification."},
+ {"id":"trivex","name":"PPG Trivex / HOYA Phoenix","n":1.53,"wavelengthNm":null,"abbe":45,"abbeConvention":"unspecified","densityKgM3":1110,"sources":["HOYA"],"note":"Figures 4 and 6: nominal index, Abbe and density. Wavelength and Abbe convention are not stated; no dispersion curve inferred."},
+ {"id":"pc","name":"Polycarbonate / Conant PC","n":1.586,"wavelengthNm":587.56,"abbe":30,"abbeConvention":"vd","densityKgM3":1200,"sources":["CONANT"],"note":"Conant catalogue material table, not every polycarbonate grade."},
+ {"id":"mr8","name":"Mitsui MR-8 (1.60)","n":1.594,"wavelengthNm":587.56,"abbe":41,"abbeConvention":"ve","densityKgM3":1300,"sources":["MITSUI","CONANT"],"note":"nd used for geometry; manufacturer Abbe is ve. No full dispersion curve inferred."},
+ {"id":"mr7","name":"Mitsui MR-7 (1.67)","n":1.66,"wavelengthNm":587.56,"abbe":31,"abbeConvention":"ve","densityKgM3":1350,"sources":["MITSUI","CONANT"],"note":"nd used for geometry; manufacturer Abbe is ve. No full dispersion curve inferred."},
+ {"id":"mr174","name":"Mitsui MR-174 (1.74)","n":1.732,"wavelengthNm":587.56,"abbe":32,"abbeConvention":"ve","densityKgM3":1470,"sources":["MITSUI","CONANT"],"note":"Current manufacturer ve=32 overrides catalogue's differently rounded 33; not used to reconstruct a spectrum."}
+]

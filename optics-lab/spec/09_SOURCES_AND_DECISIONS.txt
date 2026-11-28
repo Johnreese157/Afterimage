@@ -1,0 +1,104 @@
+09｜依据、出处与待落实的工程选择
+
+【依据优先级】
+第一层：本次对话明确的目标与边界；用户最后补充的“背景独立，距离驱动的成像效果作为独立处理层”已写入强制需求。
+第二层：此前光学实验室规格 Pasted text.txt，包含 OL01–05 及相关范围；保留范围，并修正科学表达、模型分级和工程边界。
+第三层：本次能访问的 LE-9000-LAB-v0.7.0(4).html 快照，用于核对三主题、字体、菜单及离线构建线索；不能假定它等于用户当前最新版。所提及 v1.0.0.html 本次没有取得可读取内容，未据此作代码审计结论。
+第四层：下列公开科学/工程资料，用于建立后续模型注册与验证。网页会变化，实施时应记录实际访问日期、版本和使用段落。文章“可访问”不等于模型已实现或结果已验证。
+第五层：本执行文件提出的工程默认值、结构、性能/误差预算。它们可依据实际代码和数值证据调整，但不得违反第一层目标。
+
+【已经确定，不再重新讨论】
+D01 产品独立：菜单一个入口；独立目录、状态和运行环境，不隶属原设备/教学流程。
+D02 美术延续：warm/graphite/black 三主题，赛博科学仪器表达，2.5D 眼球/透明镜片。
+D03 默认构图：左眼结构、右侧大场景、距离尺、可折叠控件；允许放大研究与 A/B。
+D04 场景分离：原图、米制深度/示意模板、光学后处理、HUD 各自独立；换图不重写光学算法。
+D05 统一状态与模型：数值、光线、光斑、图像、解释同源；允许同一模型下的受控数值近似，必须有误差/有效域。
+D06 解释目标：每个实验说明现象、原因、控制变量与验证方法。
+D07 全范围：OL01–05 都属于最终目标；阶段原型不缩减最终范围。
+D08 科学边界：教育模型，不输出个体诊断、验光处方或临床视力承诺。
+
+【实施时决定，但不应阻塞开始】
+E01 实际源码与构建基线：G0 核实；快照不是可编辑主仓库的替代。
+E02 具名眼模型及其适配方式：G1 根据完整来源选定；禁止取多个模型零件冒充一个已验证模型。
+E03 首版有效视场、瞳孔范围、数值采样与误差预算：G1/G3 固定并验证。
+E04 首个办公室图片、配套深度与授权：G3 选自有/可授权素材，或自行制作；示意模板不能冒充精确标定。
+E05 有完整资料的材料牌号与渐进示例设计：G5/G7 确定；缺数据时限制相应结论。
+E06 实际参考设备、GPU 降级方式、图片尺寸上限：G3 初定、G8 实测，不承诺所有设备的固定帧率。
+E07 核心默认案例：用可复现、便于解释的状态，不把它称为“平均正常人”除非有对应证据。
+
+【主要参考资料与用途】
+S01 OpenStax, University Physics Volume 3, 2.4 Thin Lenses。
+https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses
+用途：薄透镜解析特例、符号与基准；不能替代厚眼、像差或临床模型。
+
+S02 University of Arizona, Visual Optics course resources。
+https://wp.optics.arizona.edu/visualopticslab/courses/opti-435535-visual-optics/
+用途：示意眼和视觉光学课程线索。具体眼模型必须进一步登记原始论文/完整参数，不能仅凭课程摘要照抄。旧讲义直链可能失效，不能把搜索摘要当完整模型表。
+
+S03 Atchison & Charman, Accommodating version of a schematic eye for emmetropia and myopia, DOI:10.1111/opo.13406。
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11629846/
+用途：调节与屈光状态结合的具名示意眼候选；检查研究样本与模型域，不能直接当全龄人群及所有远视状态模型。
+
+S04 Objective accommodation measurement study, DOI:10.1167/iovs.07-1492。
+https://pmc.ncbi.nlm.nih.gov/articles/PMC2730890/
+用途：客观调节幅度与年龄关系；样本/合并数据年龄范围需准确登记。不得把超出数据范围的 71–75 岁数值称为直接测量验证。
+
+S05 Comparison of objective and subjective accommodation measurements。
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4300538/
+用途：解释测量方法不同导致的调节幅度差异，不混用主观推近法与客观能力曲线。
+
+S06 Watson & Yellott, A unified formula for light-adapted pupil size, DOI:10.1167/12.10.12。
+https://pubmed.ncbi.nlm.nih.gov/23012448/
+用途：若实现亮度驱动瞳孔，登记亮度/视场/年龄等实际输入与适用条件；不直接从主题亮暗估算瞳孔。
+
+S07 Thibos et al., Power vectors: an application of Fourier analysis to the description and statistical analysis of refractive error。
+https://pubmed.ncbi.nlm.nih.gov/9255814/
+用途：球柱镜向量化/坐标表达；不能用等效球镜替代方向性成像。
+
+S08 Astigmatic optical systems and matrix methods, original publications indexed in PubMed。
+https://pubmed.ncbi.nlm.nih.gov/7304708/
+https://pubmed.ncbi.nlm.nih.gov/7315943/
+用途：带耦合的旁轴散光传播和系统矩阵。实施时读取可获取的原文并记录采用的坐标/矩阵定义；摘要不足时不得声称已照文验证。
+
+S09 Defocus/blur study, DOI:10.1167/18.9.1。
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6126933/
+用途：离焦与模糊关系、视觉任务依赖；不从一个模糊半径推导万能视力。
+
+S10 Retinal-image simulation and perceptual limitations research。
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8859492/
+用途：提醒卷积图像/视网膜成像与真实主观感知并不等价；展示模拟边界。
+
+S11 Mitsui Chemicals, MR material lineup。
+https://jp.mitsuichemicals.com/en/special/mr/lineup/
+用途：具体牌号材料参数的制造商来源。核对具体牌号与数据条件；代表值不等于任意镜片品牌的保证值或用户获益。
+
+S12 Spectacle lens materials review。
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7532918/
+用途：材料比较与光学性质背景；实现定量牌号时优先具体技术数据。
+
+S13 Progressive-addition lens design research, DOI:10.1038/s41598-021-82697-0。
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7862262/
+用途：公开渐进设计原理/示例线索；不据此宣传复刻了某商业镜片。
+
+S14 Cochrane review on blue-light filtering spectacle lenses, DOI:10.1002/14651858.CD013244.pub2。
+https://doi.org/10.1002/14651858.CD013244.pub2
+用途：约束过滤机制演示与健康功效之间的推论；不能因为“滤掉蓝光”便声称治疗/预防近视。
+
+S15 MDN JavaScript modules and same-origin policy。
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
+https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy
+用途：file://、模块加载与本地资源限制；开发服务器测试不能替代双击发布物测试。
+
+S16 MDN WebGL best practices and textures tutorial。
+https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices
+https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Using_textures_in_WebGL
+用途：GPU 资源、纹理和兼容性工程；具体 API 能力以实际目标浏览器检测为准。
+
+S17 W3C WCAG 2.2 understanding documents。
+https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html
+https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html
+用途：文字/图形对比度检查及适用范围，配合键盘和动态效果要求。
+
+【数据注册最低字段】
+sourceId、作者/机构、标题、URL/DOI、版本/发布日期（可获取时）、访问日期、具体页码/表格/段落、采用参数与原单位、内部单位转换、适用域、许可/使用限制、已执行验证。
+数据表与科学模型版本进入快照。来源更新不静默改变旧实验结果；新版本显式迁移或保留旧注册版本。

@@ -1,0 +1,21 @@
+'use strict';
+const {Host,ROOT,OUT,sleep}=require('./host.cjs'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const guard=fs.readFileSync(path.join(ROOT,'desktop/src-tauri/src/close-guard.js'),'utf8');
+(async()=>{const kind=process.argv[2]||'edge',h=new Host(kind),r={kind,checks:[]};try{
+ await h.start();await h.onboarding();const before=await h.eval('LAB.application.capture().payload');
+ const file=path.join(h.res.run.directory,'tmp','中文 日本語 space.json');fs.writeFileSync(file,before);
+ await h.eval('globalThis.originalText=File.prototype.text;File.prototype.text=function(){return new Promise(resolve=>globalThis.releaseFile=()=>originalText.call(this).then(resolve));}');
+ await h.upload('#session-file',file);await h.wait('LAB.application.status().pendingImports>0');assert.equal(await h.eval(guard),0);
+ const url=await h.eval('location.href');await h.click('#section-optical');assert.equal(await h.eval('location.href'),url);
+ await h.call('Input.dispatchKeyEvent',{type:'keyDown',key:'F5',code:'F5',windowsVirtualKeyCode:116});await sleep(100);assert.equal(await h.eval('location.href'),url);assert.equal(await h.eval('typeof releaseFile'),'function');
+ await h.eval('releaseFile();File.prototype.text=originalText');await h.wait('LAB.application.status().pendingImports===0');
+ if(await h.eval('document.getElementById("shell-dialog").open'))await h.click('#shell-discard');
+ assert.deepEqual(JSON.parse(await h.eval('LAB.application.capture().payload')),JSON.parse(before));r.checks.push('pending File read blocks native close, module departure and F5; Unicode JSON import preserves payload');
+ h.accept=true;await h.click('#section-optical');await h.wait('!!globalThis.OpticsLab?.debug?.result&&!OpticsLab.departure().busy');h.accept=false;
+ const optical=await h.eval('OpticsLab.debug.store.state');
+ await h.eval('globalThis.importDone=OpticsLab.debug.importJSON({size:10,text:()=>new Promise(resolve=>globalThis.releaseOptical=()=>resolve("invalid"))},"experiment").catch(e=>e.message);void 0');
+ assert.equal(await h.eval('OpticsLab.departure().busy'),true);assert.equal(await h.eval(guard),0);
+ await h.click('[data-action="home"]');assert.ok((await h.eval('location.pathname')).includes('OPTICS-LAB'));
+ await h.eval('releaseOptical()');await h.wait('!OpticsLab.departure().busy');assert.deepEqual(await h.eval('OpticsLab.debug.store.state'),optical);assert.equal(await h.eval(guard),1);
+ r.checks.push('Optical pending invalid import blocks close/home then releases without state pollution');await h.oneWindow('after async lifecycle');r.passed=true;
+}catch(e){r.error=e.stack;console.error(e.stack);process.exitCode=1;}finally{r.errors=h.errors;r.cleanup=await h.finish(r.passed?'completed':'failed');fs.mkdirSync(OUT,{recursive:true});fs.writeFileSync(path.join(OUT,kind+'-lifecycle.json'),JSON.stringify(r,null,2));}})();

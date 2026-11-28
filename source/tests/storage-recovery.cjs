@@ -1,0 +1,27 @@
+'use strict';
+const assert=require('node:assert/strict'),crypto=require('node:crypto');
+module.exports=async function recoveryCases(LAB,directory){
+ const d=directory(),a=LAB.storage.folder(d.handle);await a.init();
+ const manager=LAB.saves.create(a),owner=await manager.createProfile('Empty operator');
+ const key='slot-'+crypto.randomUUID(),files=d.handle.dirs.get('Save Data').dirs.get('saves').files;
+ const raw='{broken but must be retained';files.set(key+'.json',raw);
+ let slots=await manager.slots(owner.operatorId);
+ assert.equal(slots.items.length,0);assert.equal(slots.damaged[0].key,key);
+ await assert.rejects(()=>manager.deleteProfile(owner.operatorId));
+ const candidate=await manager.damagedRecord('saves',key);assert.equal(candidate.text,raw);
+ d.failClose(true);await assert.rejects(()=>manager.quarantine(candidate));d.failClose(false);
+ assert.equal(files.get(key+'.json'),raw,'Failed preservation must not remove the source');
+ files.set(key+'.json',raw+' changed');await assert.rejects(()=>manager.quarantine(candidate));
+ assert.equal(files.get(key+'.json'),raw+' changed','Stale confirmation must not remove a changed record');
+ const latest=await manager.damagedRecord('saves',key),saved=await manager.quarantine(latest);
+ assert.equal(await a.readRaw('quarantine',saved.key),latest.text);
+ assert.equal(files.has(key+'.json'),false);
+ await a.rebuildIndexes();slots=await manager.slots(owner.operatorId);assert.equal(slots.warnings.length,0);
+ await manager.deleteProfile(owner.operatorId);assert.equal(await a.read('profiles',owner.operatorId),null);
+ assert.equal(await a.readRaw('quarantine',saved.key),latest.text,'Deleting an empty operator retains quarantined originals');
+ const incomplete='quarantine-'+crypto.randomUUID(),broken='{interrupted quarantine write';
+ d.handle.dirs.get('Save Data').dirs.get('quarantine').files.set(incomplete+'.json',broken);
+ const isolated=await a.listQuarantine();assert.equal(isolated.find(r=>r.key===incomplete).invalid,true);
+ assert.equal(await a.readRaw('quarantine',incomplete),broken,'Incomplete isolation files remain exportable without hiding other records');
+ assert.ok(isolated.some(r=>r.key===saved.key&&!r.invalid));
+};

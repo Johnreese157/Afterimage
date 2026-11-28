@@ -1,0 +1,17 @@
+{
+ "id":"navarro-1985-corrected-cornea","version":"1.0",
+ "citation":"Navarro R, Santamaria J, Bescos J (1985), JOSA A 2:1273–1280, Tables 1, 4 and 5; DOI 10.1364/JOSAA.2.001273",
+ "url":"https://opg.optica.org/josaa/abstract.cfm?URI=josaa-2-8-1273",
+ "wavelengthNm":589.3,"radiiM":[0.00772,0.0065,0.0102,-0.006],"conics":[-0.26,0,-3.1316,-1],
+ "thicknessM":[0.00055,0.00305,0.004,0.0164],"indices":[1,1.376,1.3374,1.42,1.336],
+ "referencePowerD":60.4,"referenceRoundingD":0.05,
+ "accommodationRangeD":[0,10],"entrancePupilRangeM":[0.002,0.005],
+ "kind":"physical","validation":"reference","sources":["NAV1985","NAV-CHECK"],
+ "apertureDefinition":"Uniform virtual entrance aperture at the anterior corneal tangent plane; no physical iris model.",
+ "ageCapacity":{"source":"AND2008","formula":"7.083 / (1 + exp(0.2031 * (age - 36.2) - 0.6109))","populationDomainYears":[3,70],"interfaceDomainYears":[20,75],"extrapolatedYears":[71,75],"mapping":"Objective population amplitude used as the schematic-eye accommodation parameter limit; educational approximation, not individual physiology."},
+ "eyePrescriptionReferenceM":0.012,
+ "accommodation":{"A":"0..10 D schematic-eye accommodation parameter","r3M":"0.0102 - 0.00175*ln(1+A)","r4M":"-0.006 + 0.0002294*ln(1+A)","d2M":"0.00305 - 0.00005*ln(1+A)","d3M":"0.004 + 0.0001*ln(1+A)","nLens":"1.42 + 0.00009*(10*A+A*A)","q3":"-3.1316 - 0.34*ln(1+A)","q4":"-1 - 0.125*ln(1+A)"},
+ "validationDomain":"Published rounded equivalent power plus analytic and numerical tests; not a claim of measured validity for every supported combination or age.",
+ "supportedOutputs":["geometric retinal RMS spot","two minimum-width planes","best RMS focus plane","bounded accommodation optimum","depth-dependent axial PSF"],
+ "limitations":["Monochromatic centred schematic eye, not a patient-specific visual prediction.","Corrected corneal index 1.376 follows MathWorks Navarro implementation and reproduces the original rounded 60.4 D reference. Publisher HTML Table 1 lists 1.367, giving 60.596 D; this discrepancy is explicitly retained in the provenance record.","Entrance aperture is defined at the corneal tangent plane. Equivalent tracing uses axial kernels. Surface tracing supports local observation and a separate field-analysis mode; the latter includes planar-receiver field curvature, not validated peripheral human vision. Diffraction is not modelled.","Retinal plane is a local tangent plane. Axial-length changes keep anterior structures fixed.","Equivalent homogeneous crystalline-lens index is a modelling device, not a measured gradient-index distribution."]
+}

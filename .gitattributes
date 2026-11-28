@@ -1,0 +1,22 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.zip binary
+# These artifacts have byte-level hashes in verification records.
+*.html -text
+*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Preserve exact source/test bytes referenced by execution sourceHashes.
+# Line-ending cleanup must be a separately rebuilt and verified change.
+source/*.py -text
+source/*.cjs -text
+source/src/*.js -text
+source/src/*.css -text
+source/tests/*.cjs -text
+source/tests/*.py -text
+source/tests/fixtures/** -text
+# Supplemental dependency-audit evidence also records exact script bytes.
+source/audits/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Public snapshot: preserve the exact audited bytes on every platform.
+# This affects Git newline conversion only, not text diff visibility.
+* -text

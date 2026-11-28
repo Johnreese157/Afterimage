@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-desktop-display"
+description = "Enables the desktop_display command without any pre-configured scope."
+commands.allow = ["desktop_display"]
+
+[[permission]]
+identifier = "deny-desktop-display"
+description = "Denies the desktop_display command without any pre-configured scope."
+commands.deny = ["desktop_display"]
