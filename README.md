@@ -84,6 +84,8 @@ Compare the result with the ZIP entry in the checksum file. The `Afterimage.exe`
 
 Original software and documentation: **MIT License, Copyright (c) 2026 V**. Retain the copyright and license notice when redistributing copies or substantial portions.
 
+[License scope and translations — 中文 / English / 日本語](docs/LICENSE-GUIDE.txt).
+
 Music, fonts and third-party components retain their own licenses. See [LICENSE.txt](LICENSE.txt), [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) and [THIRD_PARTY_MUSIC.md](THIRD_PARTY_MUSIC.md).
 
 ## Intended use and compatibility
