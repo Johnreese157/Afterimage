@@ -2,7 +2,7 @@
 
 A quiet world of lenses and light. Step into an interactive optical workshop, explore how light behaves, and work at your own pace.
 
-Choose **`Afterimage-1.0.0-windows-x64.zip`** under **Assets** on the release page. GitHub's **Code → Download ZIP** and **Source code (zip)** contain source code, not the ready-to-run Windows application.
+Choose **`Afterimage-1.0.0-windows-x64.zip`** under **Assets** on the [release page](https://github.com/Johnreese157/Afterimage/releases). GitHub's **Code → Download ZIP** and **Source code (zip)** contain source code, not the ready-to-run Windows application.
 
 ![Simulations workbench in Afterimage 1.0.0](docs/images/simulation.png)
 
