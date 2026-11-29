@@ -2,14 +2,6 @@
 
 A quiet world of lenses and light. Step into an interactive optical workshop, explore how light behaves, and work at your own pace.
 
-**Windows x64 · Offline · 中文 / English / 日本語**
-
-### [↓ Download for Windows — 下载 Windows 版 — Windows 版をダウンロード](https://github.com/Johnreese157/Afterimage/releases)
-
-[中文快速开始](#中文) · [Quick start](#english) · [クイックスタート](#日本語) · [Complete user guide / 完整说明 / 詳しい説明](README.txt)
-
-> **Release status / 发布状态 / 公開状況:** Version 1.0.0 is currently a draft. Public downloads will be available after publication. / 1.0.0 目前为草稿，正式发布后开放公众下载。/ 1.0.0 は現在ドラフトです。正式公開後に一般向けダウンロードが可能になります。
-
 Choose **`Afterimage-1.0.0-windows-x64.zip`** under **Assets** on the release page. GitHub's **Code → Download ZIP** and **Source code (zip)** contain source code, not the ready-to-run Windows application.
 
 ## English
