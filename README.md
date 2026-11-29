@@ -4,39 +4,50 @@ A quiet world of lenses and light. Step into an interactive optical workshop, ex
 
 Choose **`Afterimage-1.0.0-windows-x64.zip`** under **Assets** on the release page. GitHub's **Code → Download ZIP** and **Source code (zip)** contain source code, not the ready-to-run Windows application.
 
-## English
+![Simulations workbench in Afterimage 1.0.0](docs/images/simulation.png)
+
+![Optical Lab 3D view in Afterimage 1.0.0](docs/images/optical-lab.png)
+
+*Screenshots from the Windows 1.0.0 application.*
+
+<details>
+<summary>English — Quick start</summary>
 
 1. Download the Windows ZIP from **[Releases](https://github.com/Johnreese157/Afterimage/releases)**.
-2. Extract the ZIP to a local folder, then run **`Afterimage.exe`**.
-3. On first use, read the disclaimer, actively check the acknowledgement box and confirm to continue.
+2. Extract it to a local folder and run **`Afterimage.exe`**.
+3. On first use, read the disclaimer, check the acknowledgement box and confirm to continue.
 
-Microsoft Edge WebView2 Runtime must already be installed. It is not bundled. The executable is unsigned. The application and its music work offline.
+Requires **Windows x64** and an installed **Microsoft Edge WebView2 Runtime**. WebView2 is not bundled; the executable is unsigned. The application and its music work offline.
 
-New users start with the black theme; existing theme preferences are preserved. Settings and user saves are created automatically under `%LOCALAPPDATA%/AFTERIMAGE/savedat` and are not included in the download. You do not need to create this folder.
+Settings and saves are created automatically under `%LOCALAPPDATA%/AFTERIMAGE/savedat`. New users start with the black theme; existing theme preferences are preserved.
 
-## 中文
+</details>
 
-1. 前往 **[Releases 下载页](https://github.com/Johnreese157/Afterimage/releases)**，选择 `Afterimage-1.0.0-windows-x64.zip`。
-2. 将 ZIP 解压到本地文件夹，双击 **`Afterimage.exe`**。
-3. 首次使用时阅读免责声明，主动勾选确认框，再点击确认继续。
+<details>
+<summary>中文 — 快速开始</summary>
 
-需要 **Windows x64** 和已安装的 **Microsoft Edge WebView2 Runtime**。本包不包含 WebView2，程序未做数字签名。软件、音乐和随附资源均可离线使用。
+1. 从 **[Releases 下载页](https://github.com/Johnreese157/Afterimage/releases)** 下载 Windows ZIP。
+2. 解压到本地文件夹，双击 **`Afterimage.exe`**。
+3. 首次使用时阅读免责声明，主动勾选确认框，再确认继续。
 
-设置和用户存档会自动创建在 `%LOCALAPPDATA%/AFTERIMAGE/savedat`，无需手动建立文件夹。新用户默认使用黑色主题，已有用户的主题选择会保留。
+需要 **Windows x64** 和已安装的 **Microsoft Edge WebView2 Runtime**。本包不包含 WebView2，程序未做数字签名。软件及音乐均可离线使用。
 
-请下载发行页 **Assets** 中的 Windows 包；**Code → Download ZIP** 和 **Source code (zip)** 是供开发者使用的源码包。
+设置和存档会自动创建在 `%LOCALAPPDATA%/AFTERIMAGE/savedat`，无需手动建立文件夹。新用户默认使用黑色主题，已有主题选择会保留。
 
-## 日本語
+</details>
 
-1. **[Releases のダウンロードページ](https://github.com/Johnreese157/Afterimage/releases)**で `Afterimage-1.0.0-windows-x64.zip` を選びます。
-2. ZIP をローカルフォルダーに展開し、**`Afterimage.exe`** を実行します。
+<details>
+<summary>日本語 — クイックスタート</summary>
+
+1. **[Releases のダウンロードページ](https://github.com/Johnreese157/Afterimage/releases)** から Windows 用 ZIP をダウンロードします。
+2. ローカルフォルダーに展開し、**`Afterimage.exe`** を実行します。
 3. 初回使用時に免責事項を読み、自分で確認欄にチェックを入れてから、確認して続行します。
 
-**Windows x64** と、あらかじめインストールされた **Microsoft Edge WebView2 Runtime** が必要です。WebView2 は同梱しておらず、実行ファイルにはデジタル署名がありません。ソフトウェア、音楽、同梱リソースはオフラインで利用できます。
+**Windows x64** と、インストール済みの **Microsoft Edge WebView2 Runtime** が必要です。WebView2 は同梱しておらず、実行ファイルにはデジタル署名がありません。ソフトウェアと音楽はオフラインで利用できます。
 
-設定とユーザーのセーブデータは `%LOCALAPPDATA%/AFTERIMAGE/savedat` に自動作成されます。フォルダーを手動で作成する必要はありません。新規ユーザーの既定テーマは黒で、既存のテーマ設定は維持されます。
+設定とセーブデータは `%LOCALAPPDATA%/AFTERIMAGE/savedat` に自動作成されます。フォルダーを手動で作成する必要はありません。新規ユーザーの既定テーマは黒で、既存のテーマ設定は維持されます。
 
-リリースページの **Assets** から Windows 用 ZIP を選んでください。**Code → Download ZIP** と **Source code (zip)** は開発者向けのソースコードです。
+</details>
 
 ## Package and download verification
 

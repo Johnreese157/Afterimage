@@ -342,7 +342,9 @@ def environment():
 
 def inventory(repo):
     result = {}
-    for name in repo.names():
+    # Generated entries may be gitignored in source-only distributions, but
+    # existing copies still need the same drift checks as tracked entries.
+    for name in sorted(set(repo.names()) | HTML):
         if output_file(name):
             continue
         path = safe_file(repo.root, name)
@@ -411,7 +413,10 @@ def development_checkpoint(root, pointer, seen=None):
     for path in HTML:
         if sha(snapshot.parent / path) != result['builtReleaseSha256']:
             raise ValueError('Previous built HTML changed')
-        inputs[path] = result['builtReleaseSha256']
+        # Always verify built evidence above; only retain actual input entries.
+        # A source-only checkout need not acquire generated working-tree files.
+        if path in inputs:
+            inputs[path] = result['builtReleaseSha256']
     expected = {p[7:]: h for p, h in inputs.items() if source_input(p)}
     if source_hashes(snapshot) != expected:
         raise ValueError('Previous run inputs changed')

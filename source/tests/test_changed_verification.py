@@ -306,6 +306,45 @@ class RepositoryTests(unittest.TestCase):
         log.write_text('fixture execution', encoding='utf-8')
         return {'status': 'PASSED', 'exitCode': 0}
 
+    def test_ignored_generated_entries_still_reject_manual_edits(self):
+        self.repo.git('rm', '--cached', *sorted(cv.HTML))
+        with (self.root/'.gitignore').open('a', encoding='utf-8') as f:
+            f.write('\n'+'\n'.join('/'+p for p in sorted(cv.HTML))+'\n')
+        self.repo.git('add', '.gitignore')
+        self.repo.git('commit', '-qm', 'Synthetic source-only layout')
+        self.assertTrue(cv.HTML <= cv.inventory(self.repo).keys())
+        (self.root/cv.ENTRY).write_bytes(b'hand edited ignored entry')
+        with patch('build.render_html', return_value='fixture html'):
+            plan=cv.make_plan(self.repo)
+        self.assertIn('Generated HTML differs from source: '+cv.ENTRY, plan['blocked'])
+        with self.assertRaises(ValueError): cv.run_plan(self.repo, plan)
+
+    def test_source_only_checkpoint_does_not_invent_working_tree_inputs(self):
+        self.repo.git('rm', '--cached', *sorted(cv.HTML))
+        with (self.root/'.gitignore').open('a', encoding='utf-8') as f:
+            f.write('\n'+'\n'.join('/'+p for p in sorted(cv.HTML))+'\n')
+        for name in cv.HTML: (self.root/name).unlink()
+        self.repo.git('add', '.gitignore')
+        self.repo.git('commit', '-qm', 'Synthetic fresh source checkout')
+        def build_and_execute(command, cwd, log, timeout):
+            for name in cv.HTML:
+                target=cwd.parent/name;target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(b'fixture html')
+            return self.fake_execute(command, cwd, log, timeout)
+        with patch.object(cv, 'find_baseline', return_value=None):
+            plan=cv.make_plan(self.repo)
+        self.assertEqual(plan['scope'], 'full')
+        self.assertFalse(plan['blocked'])
+        with patch.object(cv, 'execute', side_effect=build_and_execute):
+            result=cv.run_plan(self.repo, plan)
+        self.assertEqual(result['status'], 'PASSED', result)
+        self.assertFalse(any((self.root/name).exists() for name in cv.HTML))
+        self.assertEqual(cv.make_plan(self.repo)['scope'], 'none')
+        self.assertFalse(cv.make_plan(self.repo)['blocked'])
+        built=self.root/cv.RUNS/result['run']/'worktree'/cv.ENTRY
+        built.write_bytes(b'tampered generated evidence')
+        self.assertEqual(cv.make_plan(self.repo)['scope'], 'full')
+
     def related_plan(self):
         (self.root / 'source/src/lcd.js').write_text('const sample=4;\n', encoding='utf-8')
         return cv.make_plan(self.repo)

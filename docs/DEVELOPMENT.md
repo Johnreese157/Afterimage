@@ -45,7 +45,17 @@ From `source/`, inspect the impact plan before running checks:
 python verify_changed.py --plan
 ```
 
-The full verification entry is:
+Run the selected checks in an isolated source copy:
+
+```powershell
+python verify_changed.py
+```
+
+The full verifier now builds Optical Lab first, then the main HTML, through the existing `desktop/build.py --html-only` entry. A clean checkout does not need pre-generated `optics-lab/dist/manifest.json`; no native executable is compiled. The impact runner keeps generated HTML and test evidence inside its isolated checkpoint.
+
+Checkpoint-only outputs do not become required working-tree inputs. If generated HTML is present locally, the selector checks it against source even when Git ignores it; manually edited or stale output still blocks verification.
+
+For a deliberate full run directly in the current checkout (which writes its generated HTML and test evidence), use:
 
 ```powershell
 python verify.py --jobs 3 --timeout 600
@@ -59,12 +69,12 @@ The initial source import does not contain private certified Git ancestry, so th
 
 This repository began with a curated source snapshot at commit `285e12f850b6b60ce3b709ef1f67a42d5eb6ca5f`, tagged `desktop-v1.0.0`. Product source, build scripts, test assertions, lockfiles, bundled assets and required historical test fixtures were retained; private Git history, caches and non-delivery audit files were not imported. Development history remains documented in [CHANGELOG.md](../CHANGELOG.md).
 
-- [SOURCE-MANIFEST.json](../SOURCE-MANIFEST.json) records the original imported file identities. It is a historical snapshot, not a moving checksum list for later documentation commits.
+- [SOURCE-MANIFEST.json](../SOURCE-MANIFEST.json) records the original imported file identities. It is a historical snapshot, not a moving checksum list for later maintenance commits.
 - [RELEASE-IDENTITY.json](../RELEASE-IDENTITY.json) identifies the unchanged Windows 1.0.0 package and its original implementation/verification revisions.
 - [SHA256SUMS.txt](../SHA256SUMS.txt) contains the Windows ZIP and extracted EXE hashes. Download the matching copy with the release.
 - [PUBLICATION.md](PUBLICATION.md) describes source preparation, actual checks and their limitations.
 
-Later README or guide updates may advance `main` without moving the release tag or changing its ZIP. Use the tag for the source associated with that release and the Git history for subsequent changes. Do not move an existing release tag to make it match a documentation-only commit.
+Later documentation or verification-tool updates may advance `main` without moving the release tag or changing its ZIP. Use the tag for the source associated with that release and the Git history for subsequent changes. Do not move an existing release tag to make it match a later maintenance commit.
 
 ## Compatibility boundaries
 

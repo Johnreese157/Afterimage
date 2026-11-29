@@ -38,7 +38,9 @@ def main():
     args = parser.parse_args()
     if args.timeout <= 0: parser.error('timeout must be positive')
     def run(command): run_owned(command, cwd=ROOT, check=True, timeout=args.timeout)
-    run([sys.executable, 'build.py', '--sync-entry'])
+    # Fresh checkouts omit generated Optical resources required by the main builder.
+    # Reuse the ordered HTML build; this never compiles or packages the native app.
+    run([sys.executable, str(ROOT.parent/'desktop'/'build.py'), '--html-only'])
     release = ROOT/'release'/json.loads((ROOT/'project.json').read_text(encoding='utf-8'))['entryFile']
     results = ROOT/'test-results'
     results.mkdir(exist_ok=True)
