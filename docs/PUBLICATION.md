@@ -43,4 +43,4 @@ The executable is unsigned and requires preinstalled WebView2. Real Windows DPI 
 
 The source scan checks selected files for local developer paths and recognizable credential/private-key patterns, with manually reviewed synthetic security-test literals. It is not a mathematical proof that every possible secret or defect is absent. Hashes identify files; they are not a code signature or a safety guarantee.
 
-The release is prepared as a private draft. Repository visibility and publication are separate steps; changing either requires deliberate release action.
+The repository is public and [Windows 1.0.0](https://github.com/Johnreese157/Afterimage/releases/tag/desktop-v1.0.0) is published as the latest release. The release was prepared and reviewed privately before publication. Its tag and original package identities are unchanged. Anonymous downloads of all three release assets were verified against their SHA-256 identities after publication.

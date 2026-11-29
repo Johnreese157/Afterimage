@@ -6698,3 +6698,12 @@ python source/artifacts.py run node C:/Users/USER\Downloads\Codex\LE-9000\optics
 - 本条所在提交基于 `a58e12c`；根 `LICENSE.txt` 仅保留原有标准 MIT 英文正文及 Copyright (c) 2026 V。原三语完整许可证逐字节保留到 `docs/LICENSE-GUIDE.txt`，包括第三方素材适用范围；README 增加说明链接。授权条款、署名和翻译内容未改写。
 - 文档专项核对标准原文、三语内容字节身份、相对链接和变更范围；执行现有影响分析，发布文档仍归为未登记输入而要求 full。本轮未重新执行完整产品回归，不修改选择规则或测试断言，不声称新的产品验证基线。
 - 现有 1.0.0 ZIP 内的三语 LICENSE、EXE、SHA-256 清单、Release 标签及附件保持原样；GitHub 自动识别结果与远端同步在本次提交上传后核对。原始来源清单仍描述最初快照。
+
+
+### Windows 1.0.0 GitHub 正式公开发布
+
+- 用户明确授权公开此前审查过的 `Johnreese157/Afterimage` 仓库及现有 Release 草稿；发布时 main 为 `0a25606`，仓库已设为 Public，`desktop-v1.0.0` 已发布并设为 latest，非预发行。
+- 发行标签仍指向最初审查快照 `285e12f8`；原 ZIP、EXE、三份用户文档及三个附件全部保持原字节。没有推送私有早期历史、移动标签、重新编译、封包或替换附件。
+- 使用无登录凭据的请求实际获取公开仓库、latest Release，并下载 ZIP、SHA256SUMS.txt、RELEASE-IDENTITY.json；附件摘要及 ZIP 内全部四项成员均与既有发行身份一致。ZIP SHA-256：`b664f2edb03e7c3367de2de09d7bfdbf54b4fc407e9232ce11fea3b5d592855e`。
+- 本条所在提交同步当前发布状态与更新记录。未重跑产品回归；既有原生/完整回归保留原执行日期和适用范围。未签名、预装 WebView2 及既有人工兼容性验收边界不变。
+- [正式下载页](https://github.com/Johnreese157/Afterimage/releases/tag/desktop-v1.0.0)。
